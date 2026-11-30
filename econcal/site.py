@@ -27,7 +27,7 @@ def page_url(rec):
     return site_url() + "e/%s.html" % rec["uid"]
 
 
-def _shell(title, body, depth=0, desc=""):
+def _shell(title, body, depth=0, desc="", page=""):
     up = "../" * depth
     return """<!doctype html>
 <html lang="en">
@@ -36,7 +36,8 @@ def _shell(title, body, depth=0, desc=""):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>%(title)s</title>
 <meta name="description" content="%(desc)s">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141518">
 <link rel="icon" href="%(up)sicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="%(up)sstyle.css">
 </head>
@@ -45,19 +46,20 @@ def _shell(title, body, depth=0, desc=""):
   <div class="wrap bar-in">
     <a class="brand" href="%(up)sindex.html">Econ Calendar</a>
     <nav>
-      <a href="%(up)sindex.html">Calendar</a>
-      <a href="%(up)ssubscribe.html">Subscribe</a>
+      <a href="%(up)sindex.html"%(cur_cal)s>Calendar</a>
+      <a href="%(up)ssubscribe.html"%(cur_sub)s>Subscribe</a>
     </nav>
   </div>
 </header>
 <main class="wrap">
 %(body)s
 </main>
-<footer class="wrap foot">Figures come from official statistics agencies and central banks; summaries are written automatically from those releases. Not investment advice.</footer>
+<footer class="wrap foot">Figures come from official statistics agencies and central banks. Summaries are written automatically from each release. Not investment advice.</footer>
 <script src="%(up)sapp.js"></script>
 </body>
 </html>
-""" % {"title": escape(title), "desc": escape(desc), "up": up, "body": body}
+""" % {"title": escape(title), "desc": escape(desc), "up": up, "body": body,
+       "cur_cal": ' aria-current="page"' if page == "cal" else "", "cur_sub": ' aria-current="page"' if page == "sub" else ""}
 
 
 def _dot(region):
@@ -89,10 +91,10 @@ def event_page(rec, history):
         prev = "%s <small>rev. %s</small>" % (escape(prev or "n/a"), escape(head["previous_revised"]))
     else:
         prev = escape(prev or "–")
-    stats = """<div class="stats">
-  <div class="stat"><span>Actual</span><b class="%s">%s</b></div>
-  <div class="stat"><span>Forecast</span><b>%s</b></div>
-  <div class="stat"><span>Previous</span><b>%s</b></div>
+    stats = """<div class="figures">
+  <div class="fig main"><span>Actual</span><b class="%s">%s</b></div>
+  <div class="fig"><span>Forecast</span><b>%s</b></div>
+  <div class="fig"><span>Previous</span><b>%s</b></div>
 </div>""" % ("v-" + direction if direction else "", escape(head.get("actual") or "–"),
              escape(head.get("forecast") or "–"), prev)
     extra = ""
@@ -118,7 +120,6 @@ def event_page(rec, history):
         rows = "".join("<tr><th>%s</th>%s%s</tr>" % (escape(r["label"]), cell(r["d5"], r["unit"]), cell(r["d60"], r["unit"]))
                        for r in m["rows"])
         mk = """<section><h2>Market reaction</h2>
-<p class="muted">Change from the minute before the release. Futures for stock indexes; yields in basis points.</p>
 <table class="grid num"><thead><tr><th></th><th>+5 min</th><th>+60 min</th></tr></thead><tbody>%s</tbody></table></section>""" % rows
     hist = ""
     past = [h for h in history if h["uid"] != rec["uid"] and h["status"] == "confirmed"][:12]
@@ -159,7 +160,7 @@ def event_page(rec, history):
         "period": period, "summary": summary, "mk": mk, "hist": hist, "src": src, "uid": rec["uid"],
         "webcal": "webcal://" + site_url().split("://", 1)[1] + reg["file"], "cal": escape(reg["cal"]),
     }
-    return _shell("%s · %s" % (rec["title"], local_date_of(rec).strftime("%-d %b %Y")), body, depth=1,
+    return _shell("%s, %s" % (rec["title"], local_date_of(rec).strftime("%-d %b %Y")), body, depth=1,
                   desc=ev["why"])
 
 
@@ -173,7 +174,7 @@ def index_page():
   </div>
   <div class="nav-week">
     <button class="btn ghost sq" id="prev" aria-label="Previous week">&lsaquo;</button>
-    <button class="btn ghost" id="today">This week</button>
+    <button class="btn ghost" id="today">Today</button>
     <button class="btn ghost sq" id="next" aria-label="Next week">&rsaquo;</button>
   </div>
 </section>
@@ -185,7 +186,7 @@ def index_page():
   </div>
 </section>
 <section id="days" aria-live="polite"><p class="muted">Loading…</p></section>""" % regions
-    return _shell("Econ Calendar", body, desc="US, Australia, China, UK and Euro area economic releases with results and market reaction.")
+    return _shell("Econ Calendar", body, desc="US, Australia, China, UK and euro area economic releases with results and market reaction.", page="cal")
 
 
 def subscribe_page():
@@ -193,21 +194,21 @@ def subscribe_page():
     for k, v in REGIONS.items():
         https = site_url() + v["file"]
         rows += """<li class="sub">
-  <div class="sub-name">%s<div><b>%s</b><span class="muted">%s</span></div></div>
+  <div class="sub-name">%s%s</div>
   <div class="sub-act">
     <a class="btn" href="webcal://%s">Subscribe</a>
     <button class="btn ghost copy" data-copy="%s">Copy link</button>
   </div>
-</li>""" % (_dot(k), escape(v["cal"]), escape(v["name"]) + " releases", escape(https.split("://", 1)[1]), escape(https))
+</li>""" % (_dot(k), escape(v["cal"]), escape(https.split("://", 1)[1]), escape(https))
     body = """<section class="prose">
 <h1>Add to Apple Calendar</h1>
-<p>Each region is its own calendar, so you can give each one a colour. Click <b>Subscribe</b> on your Mac or iPhone and Calendar opens with the link filled in. Pick iCloud as the location so it syncs to all your devices.</p>
+<p>Each region is a separate calendar with its own colour. Click <b>Subscribe</b> on a Mac or iPhone and Calendar opens with the link filled in. Choose iCloud as the location to sync it to every device.</p>
 <ul class="subs">%s</ul>
-<h2>Keep it fresh</h2>
-<p>Results, summaries and market moves are added to each event's notes after the release. In Calendar on the Mac, choose the calendar, open <b>Get Info</b>, and set <b>Auto-refresh</b> to <b>Every 15 minutes</b>.</p>
-<p class="muted">Times are stored in UTC, so they show in your local time and follow daylight saving automatically.</p>
+<h2>Refresh interval</h2>
+<p>Results, summaries and market moves reach each event's notes after the release. In Calendar on the Mac, select the calendar, choose <b>Get Info</b> and set <b>Auto-refresh</b> to <b>Every 15 minutes</b>.</p>
+<p>Times show in your local timezone and follow daylight saving.</p>
 </section>""" % rows
-    return _shell("Subscribe · Econ Calendar", body, desc="Subscribe to the economic calendar in Apple Calendar.")
+    return _shell("Subscribe, Econ Calendar", body, desc="Subscribe to the economic calendar in Apple Calendar.", page="sub")
 
 
 def slim(rec):

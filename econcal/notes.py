@@ -98,7 +98,7 @@ def notes_text(rec, page_url):
         lines += [p + "\n" for p in rec["summary"]]
     m = rec.get("markets")
     if m and m.get("rows"):
-        lines.append("Market reaction (release > +5 min > +60 min)")
+        lines.append("Market reaction, +5 min / +60 min")
         for r in m["rows"]:
             lines.append("  %s  %s  /  %s" % (r["label"], fmt(r["d5"], r["unit"]), fmt(r["d60"], r["unit"])))
         lines.append("")

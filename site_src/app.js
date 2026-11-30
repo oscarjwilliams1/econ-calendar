@@ -63,7 +63,7 @@
     var thisWeek = monday(now).getTime() === start.getTime();
     document.getElementById("week-label").textContent = thisWeek ? "This week" :
       fShort.format(start) + " – " + fShort.format(addDays(start, 6)) + " " + addDays(start, 6).getFullYear();
-    document.getElementById("tz-label").textContent = "Times in your timezone (" + tzName(now) + ")";
+    document.getElementById("tz-label").textContent = "Times in " + tzName(now);
     var list = events.filter(function (e) {
       return e.when >= start && e.when < end && state.regions.indexOf(e.r) >= 0 && e.m >= state.impact;
     });

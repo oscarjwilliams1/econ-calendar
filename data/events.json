@@ -1,0 +1,6285 @@
+{
+ "events": [
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "us_ism_mfg",
+   "fields": [
+    {
+     "actual": "55.5",
+     "forecast": null,
+     "label": "ISM manufacturing",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": "75.2",
+     "forecast": null,
+     "label": "Prices paid",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": null,
+   "period": "October 2026",
+   "region": "US",
+   "source_kind": "official",
+   "source_name": "Institute for Supply Management (via PR Newswire)",
+   "source_url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-5-october-2026-ism-manufacturing-pmi-report-302925617.html",
+   "start": "2026-11-02T15:00:00Z",
+   "status": "confirmed",
+   "summary": [
+    "U.S. manufacturing activity expanded for the tenth consecutive month in October, with the ISM Manufacturing PMI registering 55.5 percent. This headline figure represents a 1-percentage-point increase compared to the September reading of 54.5 percent and marks the continued growth of the broader economy for the 24th month in a row.",
+    "Among the core subindexes, the Production Index rose 2.3 percentage points to 59 percent, reaching its highest level since November 2021. The New Orders Index also crept higher, up 0.2 percentage point to 55.5 percent, while the Employment Index dipped 0.3 percentage point to 52.4 percent. Meanwhile, raw material price pressures persisted as the Prices Index registered 75.2 percent, retreating 2.7 percentage points from September's reading of 77.9 percent.",
+    "Of the six largest manufacturing industries, five reported expansion during the month, led by sectors such as Machinery, Computer and Electronic Products, and Transportation Equipment. However, supply chain executives continued to flag ongoing challenges related to pricing volatility, lead times, tariffs, and geopolitical conflicts impacting raw material inputs."
+   ],
+   "time_source": "calendar",
+   "title": "US ISM Manufacturing PMI",
+   "uid": "us_ism_mfg-20261102",
+   "updated": "2026-11-30T04:25:19Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": "7.5 million",
+     "forecast": null,
+     "label": "Job openings",
+     "previous": null,
+     "previous_revised": "7.2 million"
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": null,
+   "period": "September 2026",
+   "region": "US",
+   "source_kind": "official",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+   "start": "2026-11-03T15:00:00Z",
+   "status": "confirmed",
+   "summary": [
+    "U.S. job openings stood at 7.5 million in September, remaining little changed compared to the prior reading. Meanwhile, the previous month's job openings figure for August underwent an upward revision to 7.2 million.",
+    "Across sectors, job openings saw an increase specifically within state and local government, excluding education, which added 104,000 openings. Total hires across the nonfarm sector remained little changed at 5.4 million over the month, while total separations also held relatively steady at 5.3 million.",
+    "Within separations, total quits edged up to 3.4 million, driven by an increase in accommodation and food services, whereas layoffs and discharges remained little changed at 1.6 million overall."
+   ],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20261103",
+   "updated": "2026-11-30T04:25:21Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "ea_cpi",
+   "fields": [
+    {
+     "actual": "4.0%",
+     "forecast": null,
+     "label": "CPI flash y/y",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": "2.5%",
+     "forecast": null,
+     "label": "Core CPI flash y/y",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": null,
+   "period": "October 2026",
+   "region": "EA",
+   "source_kind": "official",
+   "source_name": "Eurostat",
+   "source_url": "https://ec.europa.eu/eurostat/product?code=2-04112026-ap",
+   "start": "2026-11-04T10:00:00Z",
+   "status": "confirmed",
+   "summary": [
+    "Euro area annual inflation is expected to reach 4.0% in October 2026, accelerating from the 3.8% rate recorded in September according to Eurostat's flash estimate. Meanwhile, the core measure tracking all-items excluding energy, food, alcohol, and tobacco stood at an estimated 2.5% for October, matching the revised reading from the prior month.",
+    "Among the main components, energy is projected to post the highest annual rate at 20.8%, picking up from 18.9% in September. Services inflation also ticked higher to 3.3% compared to 3.2% previously. Food, alcohol & tobacco rose to 1.6% from 1.3%, while non-energy industrial goods inched up to 1.2% from 1.1% in the prior month."
+   ],
+   "time_source": "calendar",
+   "title": "EA Inflation Rate Flash",
+   "uid": "ea_cpi-20261104",
+   "updated": "2026-11-30T04:25:27Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "us_ism_services",
+   "fields": [
+    {
+     "actual": "54.5",
+     "forecast": null,
+     "label": "ISM services",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": null,
+   "period": "October 2026",
+   "region": "US",
+   "source_kind": "official",
+   "source_name": "Institute for Supply Management (via PR Newswire)",
+   "source_url": "https://www.prnewswire.com/news-releases/services-pmi-at-54-5-october-2026-ism-services-pmi-report-302928112.html",
+   "start": "2026-11-04T15:00:00Z",
+   "status": "confirmed",
+   "summary": [
+    "{'paragraph': \"Economic activity in the U.S. services sector continued to expand in October 2026, marking the 28th consecutive month in growth territory. The headline Services PMI registered 54.5 percent, dipping 0.4 percentage point from September's reading of 54.9 percent. Despite the slight decrease, the index remained well above the 50 percent threshold and exceeded its 12-month average of 54.3 percent.\"}",
+    "{'paragraph': 'Key underlying components showed mixed results during the month. The Business Activity Index dropped 2.7 percentage points to 53.8 percent, and the New Orders Index fell 3.9 percentage points to 55.9 percent. Conversely, the Employment Index increased by 1.3 percentage points to 51.4 percent, expanding for the second consecutive month. Meanwhile, the Supplier Deliveries Index rose 3.5 percentage points to 56.7 percent, pointing to slower delivery performance.'}",
+    "{'paragraph': \"Price pressures remained prominent, with the Prices Index registering 73 percent, which is down 1 percentage point from September's 74 percent reading. Fifteen industries reported growth during the month, led by Transportation & Warehousing and Wholesale Trade, while two industries—Construction and Health Care & Social Assistance—reported contraction.\"}"
+   ],
+   "time_source": "calendar",
+   "title": "US ISM Services PMI",
+   "uid": "us_ism_services-20261104",
+   "updated": "2026-11-30T04:25:29Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "uk_boe",
+   "fields": [
+    {
+     "actual": "4.00%",
+     "forecast": null,
+     "label": "Bank Rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": 0.16,
+      "d60": 0.1,
+      "label": "GBP/USD",
+      "symbol": "GBPUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.12,
+      "d60": -0.0,
+      "label": "FTSE 100",
+      "symbol": "^FTSE",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.0,
+      "d60": -0.1,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.05,
+      "d60": -0.41,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.03,
+      "d60": 0.04,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.0,
+      "d60": -0.02,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.18,
+      "d60": -0.33,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.31,
+      "d60": -0.11,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.06,
+      "d60": 0.72,
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.21,
+      "d60": -0.9,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "November 2026",
+   "region": "UK",
+   "source_kind": "official",
+   "source_name": "Bank of England",
+   "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+   "start": "2026-11-05T12:00:00Z",
+   "status": "confirmed",
+   "summary": [
+    "At its meeting concluding on 4 November 2026, the Bank of England's Monetary Policy Committee voted by a majority of 8-1 to increase Bank Rate by 0.25 percentage points to 4%. One member preferred a larger increase of 0.5 percentage points to 4.25%. The decision follows ongoing global energy price pressures stemming from protracted conflict in the Middle East, with UK CPI inflation having increased to 3.5% in September and projected to rise to around 5% by the middle of next year before falling back.",
+    "While direct energy effects have contributed significantly to inflation, the Committee noted that evidence of broader indirect and second-round effects on prices and wages has remained limited so far. However, stronger-than-expected recent domestic activity and pipeline cost pressures warranted a modestly tighter monetary stance. Committee members emphasized that monetary policy is not on a pre-set path and future adjustments will depend on the evolution of pay, pricing behavior, spare capacity, and the transmission of energy shocks."
+   ],
+   "time_source": "calendar",
+   "title": "GB BoE Interest Rate Decision",
+   "uid": "uk_boe-20261105",
+   "updated": "2026-11-30T04:30:16Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": "165K",
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": "0.4%",
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": "2026-11-30T04:31:54Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": -0.09,
+      "d60": -0.3,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.04,
+      "d60": 0.06,
+      "label": "USD/JPY",
+      "symbol": "JPY=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.03,
+      "d60": -0.09,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.03,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.1,
+      "d60": -0.35,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 1.9,
+      "d60": 1.4,
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": 1.4,
+      "d60": -0.4,
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.5,
+      "d60": -2.0,
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.07,
+      "d60": 0.28,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.25,
+      "d60": -0.69,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.23,
+      "d60": -0.19,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.45,
+      "d60": 0.52,
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.16,
+      "d60": -0.54,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
+   "region": "US",
+   "source_kind": "official",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "start": "2026-11-06T13:30:00Z",
+   "status": "confirmed",
+   "summary": [
+    "Total nonfarm payroll employment rose by 165,000 in October, while the unemployment rate remained little changed at 4.1 percent. The prior reading for August was revised up by 53,000 to 186,000, and September was revised up by 31,000 to 60,000, bringing combined employment for those two months to 84,000 higher than previously reported.",
+    "Job growth in October was led by professional and business services, which added 70,000 jobs, alongside increases in health care (+42,000), transportation and warehousing (+25,000), and manufacturing (+19,000). Other major sectors showed little overall change during the month.",
+    "Average hourly earnings for all employees on private nonfarm payrolls increased by 0.4 percent over the month to $38.00, representing a 3.1 percent increase over the past 12 months. Meanwhile, the average workweek for all employees on private nonfarm payrolls held steady at 34.4 hours."
+   ],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20261106",
+   "updated": "2026-11-30T04:31:56Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": "4.1%",
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": -0.09,
+      "d60": -0.3,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.04,
+      "d60": 0.06,
+      "label": "USD/JPY",
+      "symbol": "JPY=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.03,
+      "d60": -0.09,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.03,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.1,
+      "d60": -0.35,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 1.9,
+      "d60": 1.4,
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": 1.4,
+      "d60": -0.4,
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.5,
+      "d60": -2.0,
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.07,
+      "d60": 0.28,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.25,
+      "d60": -0.69,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.23,
+      "d60": -0.19,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.45,
+      "d60": 0.52,
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.16,
+      "d60": -0.54,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
+   "region": "US",
+   "source_kind": "official",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "start": "2026-11-06T13:30:00Z",
+   "status": "confirmed",
+   "summary": [
+    "The U.S. unemployment rate held steady at 4.1 percent in October, remaining within the narrow range of 4.1 percent to 4.3 percent maintained since March. Total nonfarm payroll employment rose by 165,000 during the month, which is higher than the average monthly gain of 48,000 observed over the prior 12 months. Meanwhile, the number of unemployed individuals was little changed at 7.1 million.",
+    "Job gains were led by several key sectors. Professional and business services added 70,000 jobs, health care increased by 42,000, and transportation and warehousing grew by 25,000. Manufacturing also trended upward with an increase of 19,000 jobs. Other major industries showed little overall change over the month.",
+    "Average hourly earnings for all employees on private nonfarm payrolls rose by 14 cents, or 0.4 percent, reaching $38.00, bringing the 12-month increase to 3.1 percent. The labor force participation rate remained largely unchanged at 61.9 percent, and the employment-population ratio stayed at 59.3 percent. Additionally, payroll figures for prior months saw upward revisions."
+   ],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20261106",
+   "updated": "2026-11-30T04:30:21Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "au_westpac",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Consumer sentiment",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": -0.02,
+      "d60": -0.06,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.0,
+      "d60": 0.43,
+      "label": "ASX 200",
+      "symbol": "^AXJO",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.0,
+      "d60": 0.01,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.04,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.0,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.07,
+      "d60": -0.34,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.2,
+      "d60": 0.17,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.1,
+      "d60": -0.2,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": null,
+   "region": "AU",
+   "source_name": "Westpac",
+   "source_url": null,
+   "start": "2026-11-09T23:30:00Z",
+   "status": "unconfirmed",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU Westpac Consumer Confidence",
+   "uid": "au_westpac-20261110",
+   "updated": "2026-11-30T04:31:56Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": "0.4%",
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": "0.3%",
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": -0.35,
+      "d60": -0.45,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.13,
+      "d60": 0.25,
+      "label": "USD/JPY",
+      "symbol": "JPY=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.47,
+      "d60": -0.74,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.81,
+      "d60": -0.67,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.36,
+      "d60": -0.8,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 5.5,
+      "d60": 8.0,
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": 3.7,
+      "d60": 7.0,
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 1.6,
+      "d60": 5.8,
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.24,
+      "d60": 0.22,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.67,
+      "d60": -0.48,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.81,
+      "d60": -0.67,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 3.75,
+      "d60": 5.44,
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.52,
+      "d60": -0.78,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
+   "region": "US",
+   "source_kind": "official",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "start": "2026-11-10T13:30:00Z",
+   "status": "confirmed",
+   "summary": [
+    "The U.S. Consumer Price Index for All Urban Consumers increased by 0.4 percent month-over-month on a seasonally adjusted basis in October 2026, slowing from a 0.6 percent gain in September. Annual headline inflation figures were unavailable for the month because data was not collected in October 2025 due to a lapse in federal government appropriations.",
+    "The core CPI, which excludes food and energy items, rose 0.3 percent in October, matching the monthly increases registered in both August and September. Shelter costs rose 0.3 percent, accounting for more than thirty percent of the headline increase. Other component gains included recreation at 0.8 percent, motor vehicle insurance at 0.7 percent, medical care at 0.3 percent, and new vehicles at 0.2 percent. Conversely, prices for used cars and trucks fell 1.2 percent and communication dropped 0.1 percent.",
+    "Energy costs increased 0.7 percent in October, moderating after a 5.2 percent surge in September. Within the energy sector, gasoline rose 1.0 percent and electricity advanced 0.9 percent, while natural gas prices declined 0.8 percent. The food index rose 0.5 percent over the month, with grocery store prices climbing 0.4 percent and dining out increasing 0.5 percent."
+   ],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20261110",
+   "updated": "2026-11-30T04:30:27Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "cn_cpi",
+   "fields": [
+    {
+     "actual": "0.7%",
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI y/y",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": -0.03,
+      "d60": -0.06,
+      "label": "USD/CNH",
+      "symbol": "CNH=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.01,
+      "d60": 0.03,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Hang Seng",
+      "symbol": "^HSI",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Shanghai Composite",
+      "symbol": "000001.SS",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.1,
+      "d60": 0.03,
+      "label": "Copper",
+      "symbol": "HG=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.06,
+      "d60": 0.12,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.04,
+      "d60": 0.17,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.08,
+      "d60": 0.06,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.02,
+      "d60": -0.03,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.21,
+      "d60": 0.2,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.05,
+      "d60": 0.27,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.02,
+      "d60": -0.58,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
+   "region": "CN",
+   "source_kind": "official",
+   "source_name": "National Bureau of Statistics of China",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261111_1965808.html",
+   "start": "2026-11-11T01:30:00Z",
+   "status": "confirmed",
+   "summary": [
+    "China's Consumer Price Index (CPI) increased by 0.7% year on year in October 2026, matching the urban area increase of 0.7% and the rural area increase of 0.7%. On a month-on-month basis, the headline CPI remained unchanged at 0.0%, with urban prices flat and rural prices dropping by 0.1%. From January to October, the average year-on-year CPI growth stood at 0.9%.",
+    "Across the major basket components, food prices decreased by 2.9% year on year and dropped by 1.0% month on month. Within food, fresh vegetables saw a sharp year-on-year decline of 16.9%, while eggs increased by 10.1%. Non-food prices rose by 1.5% year on year and 0.2% month on month. Among the non-food categories, transportation and telecommunication grew by 5.5% year on year, health care and medical services increased by 2.4%, and residence decreased by 0.3%."
+   ],
+   "time_source": "calendar",
+   "title": "CN Inflation Rate",
+   "uid": "cn_cpi-20261111",
+   "updated": "2026-11-30T04:30:31Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "us_existing",
+   "fields": [
+    {
+     "actual": "3.75 million",
+     "forecast": null,
+     "label": "Existing home sales",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": -0.05,
+      "d60": -0.08,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.0,
+      "d60": 0.02,
+      "label": "USD/JPY",
+      "symbol": "JPY=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.12,
+      "d60": 0.41,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.26,
+      "d60": 0.63,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.03,
+      "d60": 0.39,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.0,
+      "d60": -0.4,
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.0,
+      "d60": -0.4,
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.2,
+      "d60": -0.3,
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.03,
+      "d60": 0.06,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.02,
+      "d60": 0.01,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.13,
+      "d60": -0.01,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 1.26,
+      "d60": -3.95,
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.24,
+      "d60": 0.09,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
+   "region": "US",
+   "source_kind": "news",
+   "source_name": "National Association of Realtors",
+   "source_url": "https://news.google.com/rss/search?q=NAR%20existing-home%20sales%20november%202026&hl=en-US&gl=US&ceid=US:en",
+   "start": "2026-11-12T15:00:00Z",
+   "status": "confirmed",
+   "summary": [
+    "US existing home sales fell to a seasonally adjusted annual rate of 3.75 million in October, marking a significant decrease of 5.5%. This drop brought sales to their slowest pace since 2010, hitting a new cycle low.",
+    "Reporting indicates that the sharp decline was driven primarily by soaring mortgage rates that derailed prospective deals and pushed activity down to multi-year lows, overshadowing slight improvements in housing inventory."
+   ],
+   "time_source": "calendar",
+   "title": "US Existing Home Sales",
+   "uid": "us_existing-20261112",
+   "updated": "2026-11-30T04:30:33Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": "0.3%",
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": "0.5%",
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": 0.15,
+      "d60": -0.04,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.08,
+      "d60": 0.03,
+      "label": "USD/JPY",
+      "symbol": "JPY=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.32,
+      "d60": 0.0,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.47,
+      "d60": -0.14,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.29,
+      "d60": 0.1,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -4.0,
+      "d60": 0.9,
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": -3.4,
+      "d60": 1.3,
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -2.6,
+      "d60": 0.7,
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.1,
+      "d60": 0.06,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.63,
+      "d60": 0.2,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.27,
+      "d60": 0.98,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -2.65,
+      "d60": -0.17,
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.95,
+      "d60": -0.15,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
+   "region": "US",
+   "source_kind": "official",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "start": "2026-11-13T13:30:00Z",
+   "status": "confirmed",
+   "summary": [
+    "The Producer Price Index for final demand rose 0.3 percent in October on a seasonally adjusted basis, following a 1.4 percent increase in September and a 0.4 percent advance in August. On an unadjusted basis, final demand prices increased 6.5 percent for the 12 months ended in October, marking the largest annual rise since November 2022. Meanwhile, the index for final demand less foods, energy, and trade services—often tracked as a core measure—advanced 0.5 percent during October, matching the 0.5 percent increase recorded in September.",
+    "Component data show that the October rise in final demand was driven by a 0.5 percent increase in goods prices, while services prices moved up 0.2 percent. Within final demand goods, food prices advanced 1.3 percent and goods less foods and energy rose 0.5 percent, whereas energy prices edged down 0.1 percent. For services, transportation and warehousing services jumped 2.0 percent, while trade services margins decreased by 0.2 percent."
+   ],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20261113",
+   "updated": "2026-11-30T04:30:36Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "cn_ip",
+   "fields": [
+    {
+     "actual": "4.8%",
+     "forecast": null,
+     "label": "Industrial production y/y",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": -0.0,
+      "d60": -0.0,
+      "label": "USD/CNH",
+      "symbol": "CNH=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.06,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.13,
+      "d60": 0.44,
+      "label": "Hang Seng",
+      "symbol": "^HSI",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.21,
+      "label": "Shanghai Composite",
+      "symbol": "000001.SS",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.03,
+      "d60": -0.1,
+      "label": "Copper",
+      "symbol": "HG=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.06,
+      "d60": -0.07,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.14,
+      "d60": 0.06,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.03,
+      "d60": -0.15,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.02,
+      "d60": -0.07,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.0,
+      "d60": 0.11,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.19,
+      "d60": -0.11,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.17,
+      "d60": -0.39,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
+   "region": "CN",
+   "source_kind": "official",
+   "source_name": "National Bureau of Statistics of China",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261117_1965883.html",
+   "start": "2026-11-17T02:00:00Z",
+   "status": "confirmed",
+   "summary": [
+    "China's industrial production, measured as the total value added of enterprises above the designated size, increased by 4.8% year on year in real terms for October 2026. On a month-on-month basis, industrial value added grew by 0.21%. For the broader January to October period, the total value added registered a 5.3% increase compared to the same period of the previous year.",
+    "Across the three primary sectors in October, the mining industry expanded by 0.7% year on year, the manufacturing industry grew by 5.4%, and the production and supply of electricity, heat power, gas and water increased by 4.4%. High-technology manufacturing stood out with a robust 17.6% increase. Among economic types, state-holding enterprises grew by 2.1%, share-holding enterprises by 5.2%, foreign-invested enterprises by 3.0%, and private enterprises by 3.2%."
+   ],
+   "time_source": "calendar",
+   "title": "CN Industrial Production YoY",
+   "uid": "cn_ip-20261117",
+   "updated": "2026-11-30T04:30:40Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "cn_retail",
+   "fields": [
+    {
+     "actual": "0.4%",
+     "forecast": null,
+     "label": "Retail sales y/y",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": -0.0,
+      "d60": -0.0,
+      "label": "USD/CNH",
+      "symbol": "CNH=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.06,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.13,
+      "d60": 0.44,
+      "label": "Hang Seng",
+      "symbol": "^HSI",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.21,
+      "label": "Shanghai Composite",
+      "symbol": "000001.SS",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.03,
+      "d60": -0.1,
+      "label": "Copper",
+      "symbol": "HG=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.06,
+      "d60": -0.07,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.14,
+      "d60": 0.06,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.03,
+      "d60": -0.15,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.02,
+      "d60": -0.07,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.0,
+      "d60": 0.11,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.19,
+      "d60": -0.11,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.17,
+      "d60": -0.39,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
+   "region": "CN",
+   "source_kind": "official",
+   "source_name": "National Bureau of Statistics of China",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261117_1965878.html",
+   "start": "2026-11-17T02:00:00Z",
+   "status": "confirmed",
+   "summary": [
+    "In October 2026, China's total retail sales of consumer goods increased by 0.4% year-on-year, reaching 4,646.3 billion yuan. For the broader January to October period, total retail sales expanded by 1.0% to hit 41,646.4 billion yuan. Excluding automobiles, retail sales grew by 2.5% in October to 4,316.2 billion yuan, and rose 2.8% over the ten-month period.",
+    "Analyzing by location, urban consumer goods retail sales reached 4,009.8 billion yuan in October, marking a 0.2% year-on-year increase, while rural sales grew at a faster pace of 1.5% to total 636.5 billion yuan. By consumption pattern, retail sales of goods rose 0.3% in October to 4,122.8 billion yuan, and the catering industry income increased by 0.7% to 523.5 billion yuan. Across specific retail categories, telecommunication equipment posted strong growth of 6.5%, whereas motor vehicles experienced a sharp decline of 21.4%."
+   ],
+   "time_source": "calendar",
+   "title": "CN Retail Sales YoY",
+   "uid": "cn_retail-20261117",
+   "updated": "2026-11-30T04:30:43Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": "0.2%",
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": "0.8%"
+    },
+    {
+     "actual": "0.6%",
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": "1.1%"
+    }
+   ],
+   "impact": 3,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": -0.08,
+      "d60": 0.09,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.07,
+      "d60": -0.03,
+      "label": "USD/JPY",
+      "symbol": "JPY=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.1,
+      "d60": -0.2,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.2,
+      "d60": -0.26,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.07,
+      "d60": -0.23,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 2.7,
+      "d60": 2.9,
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": 1.8,
+      "d60": 2.0,
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.8,
+      "d60": 1.3,
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.12,
+      "d60": -0.03,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.14,
+      "d60": 0.1,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.02,
+      "d60": 0.38,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.96,
+      "d60": 0.13,
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.1,
+      "d60": -0.2,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
+   "region": "US",
+   "source_kind": "official",
+   "source_name": "U.S. Census Bureau",
+   "source_url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
+   "start": "2026-11-17T13:30:00Z",
+   "status": "confirmed",
+   "summary": [
+    "Advance estimates for U.S. retail and food services sales in October 2026 rose 0.2 percent after adjusting for seasonal variation and holiday and trading-day differences, reaching $748.2 billion. The prior month's preliminary growth rate for September 2026 remained unrevised at 0.8 percent, matching the earlier reported figure of $746.6 billion. Total retail and food services sales for the three-month period from August through October 2026 climbed 6.4 percent compared to the same period a year earlier.",
+    "Among major retail categories, nonstore retailers grew 1.2 percent in October, while gasoline stations advanced 1.5 percent. Miscellaneous store retailers recorded a strong monthly increase of 4.7 percent. Conversely, motor vehicle and parts dealers declined 1.6 percent, furniture and home furnishings stores decreased 2.3 percent, and clothing and clothing accessories stores dropped 0.7 percent.",
+    "On an unadjusted basis, total retail and food services sales for October 2026 stood at $761.378 billion, following a revised September total of $728.961 billion. Year-over-year unadjusted sales for October 2026 increased by 6.8 percent compared to October 2025."
+   ],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20261117",
+   "updated": "2026-11-30T04:30:46Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "uk_cpi",
+   "fields": [
+    {
+     "actual": "3.6%",
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": "2.8%",
+     "forecast": null,
+     "label": "Core CPI y/y",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": -0.11,
+      "d60": -0.16,
+      "label": "GBP/USD",
+      "symbol": "GBPUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "FTSE 100",
+      "symbol": "^FTSE",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.04,
+      "d60": 0.36,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.05,
+      "d60": 0.6,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.04,
+      "d60": 0.17,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.06,
+      "d60": 0.08,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.15,
+      "d60": -0.08,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.21,
+      "d60": -0.21,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.11,
+      "d60": 0.42,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
+   "region": "UK",
+   "source_kind": "official",
+   "source_name": "Office for National Statistics",
+   "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/latest",
+   "start": "2026-11-18T07:00:00Z",
+   "status": "confirmed",
+   "summary": [
+    "The UK Consumer Prices Index (CPI) rose by 3.6% in the 12 months to October 2026, ticking up from a reading of 3.5% in the previous month. On a monthly basis, the consumer prices index increased by 0.5%. Meanwhile, the core consumer prices index, which excludes energy, food, alcohol, and tobacco, stood at 2.8% for the 12-month period to October 2026, remaining little changed compared to the previous month.",
+    "Across the main components, transport made the largest upward contribution to the annual inflation rate, pushed higher by motor fuels where average petrol prices reached 174.7 pence per litre and diesel reached 199.5 pence per litre. Alcohol and tobacco also drove increases due to tobacco duties. Conversely, downward offsets came from restaurants and hotels, alongside a decline in food and non-alcoholic beverages inflation down to 0.9%, driven notably by lower prices in the chocolate subclass."
+   ],
+   "time_source": "calendar",
+   "title": "GB Inflation Rate",
+   "uid": "uk_cpi-20261118",
+   "updated": "2026-11-30T04:30:48Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "cn_lpr",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "1-year LPR",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "5-year LPR",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": -0.04,
+      "d60": -0.12,
+      "label": "USD/CNH",
+      "symbol": "CNH=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.05,
+      "d60": -0.06,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Hang Seng",
+      "symbol": "^HSI",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Shanghai Composite",
+      "symbol": "000001.SS",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.93,
+      "d60": -1.5,
+      "label": "Copper",
+      "symbol": "HG=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.11,
+      "d60": -0.21,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.12,
+      "d60": -0.3,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.14,
+      "d60": -0.11,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.02,
+      "d60": 0.06,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.09,
+      "d60": -1.01,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.36,
+      "d60": -0.05,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.05,
+      "d60": -0.91,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": null,
+   "region": "CN",
+   "source_name": "People's Bank of China",
+   "source_url": null,
+   "start": "2026-11-20T01:00:00Z",
+   "status": "unconfirmed",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "CN Loan Prime Rate",
+   "uid": "cn_lpr-20261120",
+   "updated": "2026-11-30T04:31:56Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "au_cpi_monthly",
+   "fields": [
+    {
+     "actual": "4.9%",
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": 0.33,
+      "d60": 0.1,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.25,
+      "d60": -0.13,
+      "label": "ASX 200",
+      "symbol": "^AXJO",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.01,
+      "d60": 0.06,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.04,
+      "d60": 0.11,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.0,
+      "d60": 0.03,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.21,
+      "d60": -0.02,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.09,
+      "d60": -0.28,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.12,
+      "d60": -0.13,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
+   "region": "AU",
+   "source_kind": "official",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+   "start": "2026-11-25T00:30:00Z",
+   "status": "confirmed",
+   "summary": [
+    "Australia's Consumer Price Index rose 4.9% in the 12 months to October 2026, accelerating from the 4.3% annual increase recorded in September 2026. Additionally, annual trimmed mean inflation picked up to 3.8% compared with 3.6% in the previous month. On a monthly basis, the all-groups CPI rose 0.5% in original terms and 0.7% on a seasonally adjusted basis.",
+    "Across expenditure groups, annual price growth was driven higher by transport, which surged 10.6% largely due to a 32.5% jump in automotive fuel prices stemming from higher world oil prices. Housing costs also exerted significant upward pressure, increasing 6.4% over the year, underpinned by a 25.2% spike in electricity prices following the expiration of government rebates, alongside steady gains in new dwellings up 5.1% and rents up 3.5%. Food and non-alcoholic beverages increased by 3.5%, led by meals out and takeaway food alongside a 7.5% jump in fruit and vegetables.",
+    "Regionally, annual inflation across the eight capital cities varied, ranging from a low of 4.4% in Melbourne to a high of 6.0% in Hobart, while Sydney recorded an annual increase of 5.1%."
+   ],
+   "time_source": "calendar",
+   "title": "AU Monthly CPI",
+   "uid": "au_cpi_monthly-20261125",
+   "updated": "2026-11-30T04:30:55Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "event_id": "au_spending",
+   "fields": [
+    {
+     "actual": "0.1%",
+     "forecast": "0.3%",
+     "label": "Household spending m/m",
+     "previous": "0.6%",
+     "previous_revised": "0.5%"
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": -0.01,
+      "d60": -0.05,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.07,
+      "d60": 0.15,
+      "label": "ASX 200",
+      "symbol": "^AXJO",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.02,
+      "d60": 0.13,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.04,
+      "d60": 0.21,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.0,
+      "d60": 0.06,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.0,
+      "d60": 0.1,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.22,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.04,
+      "d60": -0.28,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.02,
+      "d60": 0.02,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
+   "region": "AU",
+   "source_kind": "official",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/latest-release",
+   "start": "2026-11-30T00:30:00Z",
+   "status": "confirmed",
+   "summary": [
+    "Australian household spending rose 0.1% month-on-month on a seasonally adjusted, current price basis in October 2026. This figure followed an upwardly revised 0.5% increase in September and came in below the market forecast of 0.3%. Through the year, total household spending advanced 5.4% compared with October 2025.",
+    "Across the nine major categories, spending increased in three sectors. Recreation and culture posted the largest gain with a 1.7% rise, while alcoholic beverages and tobacco grew 0.5%. Conversely, declines were led by transport (-0.5%) and hotels, cafes and restaurants (-0.5%). Discretionary spending was flat at 0.0%, whereas non-discretionary spending edged up 0.1%.",
+    "Regionally, spending rose across five of the eight states and territories. The Northern Territory recorded the strongest growth at 1.0%, followed by Tasmania up 0.6% and Victoria up 0.2%. The Australian Capital Territory experienced the largest decline, dropping 0.6%."
+   ],
+   "time_source": "feed",
+   "title": "AU Household Spending MoM",
+   "uid": "au_spending-20261130",
+   "updated": "2026-11-30T04:30:57Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hash": null,
+   "doc_hashes": {
+    "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html": "9438b871d5e88a92543edf3b085422c3c84c9ada"
+   },
+   "event_id": "cn_nbs_pmi",
+   "fields": [
+    {
+     "actual": "49.4",
+     "forecast": "49.4",
+     "label": "Manufacturing PMI",
+     "previous": "49.3",
+     "previous_revised": null
+    },
+    {
+     "actual": "49.7",
+     "forecast": "49.6",
+     "label": "Non-manufacturing PMI",
+     "previous": "49.7",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-11-30T04:24:58Z",
+   "markets": {
+    "computed": "2026-11-30T04:24:58Z",
+    "rows": [
+     {
+      "d5": 0.03,
+      "d60": -0.0,
+      "label": "USD/CNH",
+      "symbol": "CNH=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.02,
+      "d60": 0.07,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Hang Seng",
+      "symbol": "^HSI",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Shanghai Composite",
+      "symbol": "000001.SS",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.33,
+      "d60": -0.22,
+      "label": "Copper",
+      "symbol": "HG=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.02,
+      "d60": 0.03,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.07,
+      "d60": -0.28,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.03,
+      "d60": 0.17,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.01,
+      "d60": -0.07,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.14,
+      "d60": -0.53,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.2,
+      "d60": 0.51,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.17,
+      "d60": 0.09,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "November 2026",
+   "region": "CN",
+   "source_kind": "news",
+   "source_name": "National Bureau of Statistics of China",
+   "source_url": "https://news.google.com/rss/search?q=NBS%20Manufacturing%20PMI%20November%202026&hl=en-US&gl=US&ceid=US:en",
+   "start": "2026-11-30T01:30:00Z",
+   "status": "confirmed",
+   "summary": [
+    "China's official manufacturing sector purchasing managers' index edged up slightly to 49.4 in November. Reports noted that this uptick occurred alongside falling price gauges dropping below the 50 threshold, while the high-tech manufacturing sector managed to expand for the 22nd consecutive month.",
+    "Meanwhile, the non-manufacturing purchasing managers' index steadied at 49.7 for the month. Overall, the mixed Chinese PMI readings prompted a subdued reaction in broader markets, with regional currency performance remaining under pressure following the data release."
+   ],
+   "time_source": "feed",
+   "title": "CN NBS Manufacturing PMI",
+   "uid": "cn_nbs_pmi-20261130",
+   "updated": "2026-11-30T04:31:01Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "cn_rd_pmi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "51.5",
+     "label": "Manufacturing PMI",
+     "previous": "52.0",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "CN",
+   "source_name": "S&P Global / RatingDog",
+   "source_url": null,
+   "start": "2026-12-01T01:45:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "CN RatingDog Manufacturing PMI",
+   "uid": "cn_rd_pmi-20261201",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "ea_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "3.8%",
+     "label": "CPI flash y/y",
+     "previous": "4.0%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": "2.6%",
+     "label": "Core CPI flash y/y",
+     "previous": "2.5%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "EA",
+   "source_name": "Eurostat",
+   "source_url": null,
+   "start": "2026-12-01T10:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "EA Inflation Rate Flash",
+   "uid": "ea_cpi-20261201",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_ism_mfg",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "55.2",
+     "label": "ISM manufacturing",
+     "previous": "55.5",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": "71.1",
+     "label": "Prices paid",
+     "previous": "75.2",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Institute for Supply Management (via PR Newswire)",
+   "source_url": null,
+   "start": "2026-12-01T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "US ISM Manufacturing PMI",
+   "uid": "us_ism_mfg-20261201",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "7.49M",
+     "label": "Job openings",
+     "previous": "7.52M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2026-12-01T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20261201",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_gdp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "0.5%",
+     "label": "GDP q/q",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2026-12-02T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "AU GDP Growth Rate QoQ",
+   "uid": "au_gdp-20261202",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_ism_services",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "54.6",
+     "label": "ISM services",
+     "previous": "54.5",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Institute for Supply Management (via PR Newswire)",
+   "source_url": null,
+   "start": "2026-12-03T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "US ISM Services PMI",
+   "uid": "us_ism_services-20261203",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "92K",
+     "label": "Non-farm payrolls",
+     "previous": "165K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": "0.3%",
+     "label": "Avg hourly earnings m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2026-12-04T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20261204",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "4.1%",
+     "label": "Unemployment rate",
+     "previous": "4.1%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2026-12-04T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20261204",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_umich",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "53.1",
+     "label": "Consumer sentiment",
+     "previous": "51.0",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "1y inflation expectations",
+     "previous": "4.3%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "University of Michigan Surveys of Consumers",
+   "source_url": null,
+   "start": "2026-12-04T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "US Michigan Consumer Sentiment",
+   "uid": "us_umich-20261204",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_rba",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Cash rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": null,
+   "start": "2026-12-08T03:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU RBA Interest Rate Decision",
+   "uid": "au_rba-20261208",
+   "updated": "2026-11-30T04:21:32Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_rate",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Fed funds rate (upper)",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2026-12-09T19:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Interest Rate Decision",
+   "uid": "us_fed_rate-20261209",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_presser",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Press conference",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2026-12-09T19:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Press Conference",
+   "uid": "us_fed_presser-20261209",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2026-12-10T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20261210",
+   "updated": "2026-11-30T04:21:23Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_gdp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "GDP m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Office for National Statistics",
+   "source_url": null,
+   "start": "2026-12-11T07:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB GDP MoM",
+   "uid": "uk_gdp-20261211",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Claimant count change",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Office for National Statistics",
+   "source_url": null,
+   "start": "2026-12-15T07:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB Unemployment Rate",
+   "uid": "uk_unemp-20261215",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2026-12-15T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20261215",
+   "updated": "2026-11-30T04:21:23Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI y/y",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Office for National Statistics",
+   "source_url": null,
+   "start": "2026-12-16T07:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB Inflation Rate",
+   "uid": "uk_cpi-20261216",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Employment change",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2026-12-17T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU Unemployment Rate",
+   "uid": "au_unemp-20261217",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_boe",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Bank Rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Bank of England",
+   "source_url": null,
+   "start": "2026-12-17T12:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB BoE Interest Rate Decision",
+   "uid": "uk_boe-20261217",
+   "updated": "2026-11-30T04:21:35Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "ea_ecb",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Deposit facility rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Main refi rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "EA",
+   "source_name": "European Central Bank",
+   "source_url": null,
+   "start": "2026-12-17T13:15:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "EA ECB Interest Rate Decision",
+   "uid": "ea_ecb-20261217",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Office for National Statistics",
+   "source_url": null,
+   "start": "2026-12-18T07:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB Retail Sales MoM",
+   "uid": "uk_retail-20261218",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "cn_lpr",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "1-year LPR",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "5-year LPR",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "CN",
+   "source_name": "People's Bank of China",
+   "source_url": null,
+   "start": "2026-12-21T01:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "CN Loan Prime Rate",
+   "uid": "cn_lpr-20261221",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_pce",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PCE m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Personal spending m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Personal income m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": null,
+   "start": "2026-12-23T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Core PCE & Personal Spending",
+   "uid": "us_pce-20261223",
+   "updated": "2026-11-30T04:21:29Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_gdp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "GDP q/q (annualised)",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Economic Analysis",
+   "source_url": null,
+   "start": "2026-12-23T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US GDP Growth Rate QoQ",
+   "uid": "us_gdp-20261223",
+   "updated": "2026-11-30T04:21:29Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_ism_mfg",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "ISM manufacturing",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Prices paid",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Institute for Supply Management (via PR Newswire)",
+   "source_url": null,
+   "start": "2027-01-04T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "US ISM Manufacturing PMI",
+   "uid": "us_ism_mfg-20270104",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_ism_services",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "ISM services",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Institute for Supply Management (via PR Newswire)",
+   "source_url": null,
+   "start": "2027-01-06T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "US ISM Services PMI",
+   "uid": "us_ism_services-20270106",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_trade",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Trade balance",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2027-01-11T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU Balance of Trade",
+   "uid": "au_trade-20270111",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_spending",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Household spending m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2027-01-12T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU Household Spending MoM",
+   "uid": "au_spending-20270112",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-01-15T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20270115",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "cn_lpr",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "1-year LPR",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "5-year LPR",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "CN",
+   "source_name": "People's Bank of China",
+   "source_url": null,
+   "start": "2027-01-20T01:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "CN Loan Prime Rate",
+   "uid": "cn_lpr-20270120",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_housing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Building permits",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Housing starts",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-01-20T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Building Permits & Housing Starts",
+   "uid": "us_housing-20270120",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Employment change",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2027-01-21T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU Unemployment Rate",
+   "uid": "au_unemp-20270121",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_cpi_q",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI q/q",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Trimmed mean CPI q/q",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2027-01-27T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU Inflation Rate QoQ",
+   "uid": "au_cpi_q-20270127",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_cpi_monthly",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2027-01-27T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU Monthly CPI",
+   "uid": "au_cpi_monthly-20270127",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-01-27T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20270127",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_rate",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Fed funds rate (upper)",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-01-27T19:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Interest Rate Decision",
+   "uid": "us_fed_rate-20270127",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_presser",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Press conference",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-01-27T19:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Press Conference",
+   "uid": "us_fed_presser-20270127",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI q/q",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2027-01-29T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU PPI QoQ",
+   "uid": "au_ppi-20270129",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_ism_mfg",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "ISM manufacturing",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Prices paid",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Institute for Supply Management (via PR Newswire)",
+   "source_url": null,
+   "start": "2027-02-01T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "US ISM Manufacturing PMI",
+   "uid": "us_ism_mfg-20270201",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_ism_services",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "ISM services",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Institute for Supply Management (via PR Newswire)",
+   "source_url": null,
+   "start": "2027-02-03T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "US ISM Services PMI",
+   "uid": "us_ism_services-20270203",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_boe",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Bank Rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Bank of England",
+   "source_url": null,
+   "start": "2027-02-04T12:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB BoE Interest Rate Decision",
+   "uid": "uk_boe-20270204",
+   "updated": "2026-11-30T04:21:35Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "ea_ecb",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Deposit facility rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Main refi rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "EA",
+   "source_name": "European Central Bank",
+   "source_url": null,
+   "start": "2027-02-04T13:15:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "EA ECB Interest Rate Decision",
+   "uid": "ea_ecb-20270204",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_rba",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Cash rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": null,
+   "start": "2027-02-09T03:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU RBA Interest Rate Decision",
+   "uid": "au_rba-20270209",
+   "updated": "2026-11-30T04:21:32Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-02-17T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20270217",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Employment change",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2027-02-18T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU Unemployment Rate",
+   "uid": "au_unemp-20270218",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_housing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Building permits",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Housing starts",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-02-18T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Building Permits & Housing Starts",
+   "uid": "us_housing-20270218",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "cn_lpr",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "1-year LPR",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "5-year LPR",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "CN",
+   "source_name": "People's Bank of China",
+   "source_url": null,
+   "start": "2027-02-22T01:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "CN Loan Prime Rate",
+   "uid": "cn_lpr-20270222",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_cpi_monthly",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2027-02-24T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU Monthly CPI",
+   "uid": "au_cpi_monthly-20270224",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-02-25T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20270225",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_spending",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Household spending m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2027-02-26T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU Household Spending MoM",
+   "uid": "au_spending-20270226",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_ism_mfg",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "ISM manufacturing",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Prices paid",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Institute for Supply Management (via PR Newswire)",
+   "source_url": null,
+   "start": "2027-03-01T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "US ISM Manufacturing PMI",
+   "uid": "us_ism_mfg-20270301",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_ism_services",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "ISM services",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Institute for Supply Management (via PR Newswire)",
+   "source_url": null,
+   "start": "2027-03-03T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "US ISM Services PMI",
+   "uid": "us_ism_services-20270303",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-03-16T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20270316",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_housing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Building permits",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Housing starts",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-03-17T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Building Permits & Housing Starts",
+   "uid": "us_housing-20270317",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_rate",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Fed funds rate (upper)",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-03-17T18:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Interest Rate Decision",
+   "uid": "us_fed_rate-20270317",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_presser",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Press conference",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-03-17T18:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Press Conference",
+   "uid": "us_fed_presser-20270317",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_boe",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Bank Rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Bank of England",
+   "source_url": null,
+   "start": "2027-03-18T12:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB BoE Interest Rate Decision",
+   "uid": "uk_boe-20270318",
+   "updated": "2026-11-30T04:21:35Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "ea_ecb",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Deposit facility rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Main refi rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "EA",
+   "source_name": "European Central Bank",
+   "source_url": null,
+   "start": "2027-03-18T13:15:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "EA ECB Interest Rate Decision",
+   "uid": "ea_ecb-20270318",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "cn_lpr",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "1-year LPR",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "5-year LPR",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "CN",
+   "source_name": "People's Bank of China",
+   "source_url": null,
+   "start": "2027-03-22T01:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "CN Loan Prime Rate",
+   "uid": "cn_lpr-20270322",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_rba",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Cash rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": null,
+   "start": "2027-03-23T03:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU RBA Interest Rate Decision",
+   "uid": "au_rba-20270323",
+   "updated": "2026-11-30T04:21:32Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-03-25T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20270325",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_ism_mfg",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "ISM manufacturing",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Prices paid",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Institute for Supply Management (via PR Newswire)",
+   "source_url": null,
+   "start": "2027-04-01T14:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "US ISM Manufacturing PMI",
+   "uid": "us_ism_mfg-20270401",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_ism_services",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "ISM services",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Institute for Supply Management (via PR Newswire)",
+   "source_url": null,
+   "start": "2027-04-05T14:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "US ISM Services PMI",
+   "uid": "us_ism_services-20270405",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-04-16T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20270416",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "cn_lpr",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "1-year LPR",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "5-year LPR",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "CN",
+   "source_name": "People's Bank of China",
+   "source_url": null,
+   "start": "2027-04-20T01:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "estimate",
+   "title": "CN Loan Prime Rate",
+   "uid": "cn_lpr-20270420",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_housing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Building permits",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Housing starts",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-04-20T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Building Permits & Housing Starts",
+   "uid": "us_housing-20270420",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-04-27T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20270427",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_rate",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Fed funds rate (upper)",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-04-28T18:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Interest Rate Decision",
+   "uid": "us_fed_rate-20270428",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_presser",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Press conference",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-04-28T18:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Press Conference",
+   "uid": "us_fed_presser-20270428",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_boe",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Bank Rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Bank of England",
+   "source_url": null,
+   "start": "2027-04-29T11:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB BoE Interest Rate Decision",
+   "uid": "uk_boe-20270429",
+   "updated": "2026-11-30T04:21:35Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "ea_ecb",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Deposit facility rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Main refi rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "EA",
+   "source_name": "European Central Bank",
+   "source_url": null,
+   "start": "2027-04-29T12:15:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "EA ECB Interest Rate Decision",
+   "uid": "ea_ecb-20270429",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI q/q",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2027-04-30T01:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU PPI QoQ",
+   "uid": "au_ppi-20270430",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_rba",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Cash rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": null,
+   "start": "2027-05-04T04:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU RBA Interest Rate Decision",
+   "uid": "au_rba-20270504",
+   "updated": "2026-11-30T04:21:32Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-05-14T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20270514",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_housing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Building permits",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Housing starts",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-05-18T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Building Permits & Housing Starts",
+   "uid": "us_housing-20270518",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-05-27T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20270527",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_rate",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Fed funds rate (upper)",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-06-09T18:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Interest Rate Decision",
+   "uid": "us_fed_rate-20270609",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_presser",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Press conference",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-06-09T18:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Press Conference",
+   "uid": "us_fed_presser-20270609",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "ea_ecb",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Deposit facility rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Main refi rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "EA",
+   "source_name": "European Central Bank",
+   "source_url": null,
+   "start": "2027-06-10T12:15:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "EA ECB Interest Rate Decision",
+   "uid": "ea_ecb-20270610",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-06-16T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20270616",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_boe",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Bank Rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Bank of England",
+   "source_url": null,
+   "start": "2027-06-17T11:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB BoE Interest Rate Decision",
+   "uid": "uk_boe-20270617",
+   "updated": "2026-11-30T04:21:35Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_housing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Building permits",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Housing starts",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-06-17T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Building Permits & Housing Starts",
+   "uid": "us_housing-20270617",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_rba",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Cash rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": null,
+   "start": "2027-06-22T04:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU RBA Interest Rate Decision",
+   "uid": "au_rba-20270622",
+   "updated": "2026-11-30T04:21:32Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-06-25T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20270625",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-07-16T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20270716",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_housing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Building permits",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Housing starts",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-07-20T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Building Permits & Housing Starts",
+   "uid": "us_housing-20270720",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "ea_ecb",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Deposit facility rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Main refi rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "EA",
+   "source_name": "European Central Bank",
+   "source_url": null,
+   "start": "2027-07-22T12:15:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "EA ECB Interest Rate Decision",
+   "uid": "ea_ecb-20270722",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-07-28T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20270728",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_rate",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Fed funds rate (upper)",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-07-28T18:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Interest Rate Decision",
+   "uid": "us_fed_rate-20270728",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_presser",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Press conference",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-07-28T18:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Press Conference",
+   "uid": "us_fed_presser-20270728",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_boe",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Bank Rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Bank of England",
+   "source_url": null,
+   "start": "2027-07-29T11:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB BoE Interest Rate Decision",
+   "uid": "uk_boe-20270729",
+   "updated": "2026-11-30T04:21:35Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI q/q",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2027-07-30T01:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU PPI QoQ",
+   "uid": "au_ppi-20270730",
+   "updated": "2026-11-30T04:21:26Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_rba",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Cash rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": null,
+   "start": "2027-08-10T04:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU RBA Interest Rate Decision",
+   "uid": "au_rba-20270810",
+   "updated": "2026-11-30T04:21:32Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-08-16T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20270816",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_housing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Building permits",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Housing starts",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-08-17T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Building Permits & Housing Starts",
+   "uid": "us_housing-20270817",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-08-25T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20270825",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "ea_ecb",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Deposit facility rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Main refi rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "EA",
+   "source_name": "European Central Bank",
+   "source_url": null,
+   "start": "2027-09-09T12:15:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "EA ECB Interest Rate Decision",
+   "uid": "ea_ecb-20270909",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_rate",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Fed funds rate (upper)",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-09-15T18:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Interest Rate Decision",
+   "uid": "us_fed_rate-20270915",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_presser",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Press conference",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-09-15T18:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Press Conference",
+   "uid": "us_fed_presser-20270915",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_boe",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Bank Rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Bank of England",
+   "source_url": null,
+   "start": "2027-09-16T11:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB BoE Interest Rate Decision",
+   "uid": "uk_boe-20270916",
+   "updated": "2026-11-30T04:21:35Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-09-16T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20270916",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_housing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Building permits",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Housing starts",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-09-21T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Building Permits & Housing Starts",
+   "uid": "us_housing-20270921",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-09-27T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20270927",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_rba",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Cash rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": null,
+   "start": "2027-09-28T04:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU RBA Interest Rate Decision",
+   "uid": "au_rba-20270928",
+   "updated": "2026-11-30T04:21:32Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-10-15T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20271015",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_housing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Building permits",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Housing starts",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-10-19T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Building Permits & Housing Starts",
+   "uid": "us_housing-20271019",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-10-27T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20271027",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_rate",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Fed funds rate (upper)",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-10-27T18:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Interest Rate Decision",
+   "uid": "us_fed_rate-20271027",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_presser",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Press conference",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-10-27T18:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Press Conference",
+   "uid": "us_fed_presser-20271027",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "ea_ecb",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Deposit facility rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Main refi rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "EA",
+   "source_name": "European Central Bank",
+   "source_url": null,
+   "start": "2027-10-28T12:15:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "EA ECB Interest Rate Decision",
+   "uid": "ea_ecb-20271028",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_rba",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Cash rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": null,
+   "start": "2027-11-02T03:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU RBA Interest Rate Decision",
+   "uid": "au_rba-20271102",
+   "updated": "2026-11-30T04:21:32Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_boe",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Bank Rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Bank of England",
+   "source_url": null,
+   "start": "2027-11-04T12:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB BoE Interest Rate Decision",
+   "uid": "uk_boe-20271104",
+   "updated": "2026-11-30T04:21:35Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-11-16T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20271116",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_housing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Building permits",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Housing starts",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-11-17T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Building Permits & Housing Starts",
+   "uid": "us_housing-20271117",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_rate",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Fed funds rate (upper)",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-11-17T19:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Interest Rate Decision",
+   "uid": "us_fed_rate-20271117",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_fed_presser",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Press conference",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2027-11-17T19:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Fed Press Conference",
+   "uid": "us_fed_presser-20271117",
+   "updated": "2026-11-30T04:25:06Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-11-24T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20271124",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "au_rba",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Cash rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": null,
+   "start": "2027-12-14T03:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU RBA Interest Rate Decision",
+   "uid": "au_rba-20271214",
+   "updated": "2026-11-30T04:21:32Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core retail sales m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-12-15T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Retail Sales MoM",
+   "uid": "us_retail-20271215",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "uk_boe",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Bank Rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Bank of England",
+   "source_url": null,
+   "start": "2027-12-16T12:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB BoE Interest Rate Decision",
+   "uid": "uk_boe-20271216",
+   "updated": "2026-11-30T04:21:35Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "ea_ecb",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Deposit facility rate",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Main refi rate",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "EA",
+   "source_name": "European Central Bank",
+   "source_url": null,
+   "start": "2027-12-16T13:15:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "EA ECB Interest Rate Decision",
+   "uid": "ea_ecb-20271216",
+   "updated": "2026-11-30T04:21:39Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_housing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Building permits",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Housing starts",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-12-16T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Building Permits & Housing Starts",
+   "uid": "us_housing-20271216",
+   "updated": "2026-11-30T04:24:59Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hash": null,
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core durable goods m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2027-12-22T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20271222",
+   "updated": "2026-11-30T04:24:59Z"
+  }
+ ],
+ "meta": {
+  "failures": 0,
+  "feed_checked": "2026-11-30T04:21:39Z",
+  "last_run": "2026-11-30T04:31:54Z",
+  "schedule_refreshed": "2026-11-30T04:25:16Z",
+  "site_hash": "1f719124c55bac12cd1e511019769080adf165486c1ec0d05fa5669fdb31669a"
+ }
+}

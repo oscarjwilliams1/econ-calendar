@@ -27,6 +27,15 @@ def page_url(rec):
     return site_url() + "e/%s.html" % rec["uid"]
 
 
+# The mark: a calendar page with a release line crossing it, ending in the moment a number lands.
+MARK = ('<svg class="mark" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">'
+        '<rect x="3" y="4.5" width="18" height="16.5" rx="4.5" stroke="currentColor" stroke-width="1.5"/>'
+        '<path d="M8 2.75v3.5M16 2.75v3.5" stroke="currentColor" stroke-width="1.5"/>'
+        '<path class="acc" d="M6.75 17.25l3.5-3.75 3 2.25 3.25-4.25" stroke-width="1.75"/>'
+        '<circle class="acc-dot" cx="16.5" cy="11.5" r="1.75"/>'
+        '</svg>')
+
+
 def _shell(title, body, depth=0, desc="", page=""):
     up = "../" * depth
     return """<!doctype html>
@@ -44,7 +53,7 @@ def _shell(title, body, depth=0, desc="", page=""):
 <body>
 <header class="bar">
   <div class="wrap bar-in">
-    <a class="brand" href="%(up)sindex.html">Econ Calendar</a>
+    <a class="brand" href="%(up)sindex.html" aria-label="Econ Calendar home">%(mark)s<span class="wm"><b>Econ</b> Calendar</span></a>
     <nav>
       <a href="%(up)sindex.html"%(cur_cal)s>Calendar</a>
       <a href="%(up)ssubscribe.html"%(cur_sub)s>Subscribe</a>
@@ -58,7 +67,7 @@ def _shell(title, body, depth=0, desc="", page=""):
 <script src="%(up)sapp.js"></script>
 </body>
 </html>
-""" % {"title": escape(title), "desc": escape(desc), "up": up, "body": body,
+""" % {"title": escape(title), "desc": escape(desc), "up": up, "body": body, "mark": MARK,
        "cur_cal": ' aria-current="page"' if page == "cal" else "", "cur_sub": ' aria-current="page"' if page == "sub" else ""}
 
 

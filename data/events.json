@@ -2348,32 +2348,148 @@
    "updated": "2026-11-30T04:31:01Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "cn_rd_pmi",
    "fields": [
     {
      "actual": null,
-     "forecast": "51.5",
+     "forecast": "51.4",
      "label": "Manufacturing PMI",
      "previous": "52.0",
      "previous_revised": null
     }
    ],
    "impact": 2,
-   "last_attempt": null,
-   "markets": null,
+   "last_attempt": "2026-12-01T06:56:24Z",
+   "markets": {
+    "computed": "2026-12-01T06:56:24Z",
+    "rows": [
+     {
+      "d5": -0.01,
+      "d60": 0.01,
+      "label": "USD/CNH",
+      "symbol": "CNH=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.0,
+      "d60": 0.15,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.16,
+      "d60": -0.14,
+      "label": "Hang Seng",
+      "symbol": "^HSI",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.11,
+      "d60": -0.05,
+      "label": "Shanghai Composite",
+      "symbol": "000001.SS",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.24,
+      "d60": 0.71,
+      "label": "Copper",
+      "symbol": "HG=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.01,
+      "d60": 0.12,
+      "label": "S&P 500 futures",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.01,
+      "d60": 0.37,
+      "label": "Nasdaq 100 futures",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.02,
+      "d60": 0.02,
+      "label": "Dow futures",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 5y yield",
+      "symbol": "^FVX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y yield",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 30y yield",
+      "symbol": "^TYX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.0,
+      "d60": -0.02,
+      "label": "Dollar index",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.24,
+      "d60": 0.26,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.12,
+      "d60": 0.47,
+      "label": "Oil (WTI)",
+      "symbol": "CL=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "VIX",
+      "symbol": "^VIX",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.2,
+      "d60": 1.43,
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "CN",
    "source_name": "S&P Global / RatingDog",
    "source_url": null,
    "start": "2026-12-01T01:45:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "CN RatingDog Manufacturing PMI",
    "uid": "cn_rd_pmi-20261201",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-01T06:56:25Z"
   },
   {
    "attempts": 0,
@@ -2417,14 +2533,14 @@
    "fields": [
     {
      "actual": null,
-     "forecast": "55.2",
+     "forecast": "55.0",
      "label": "ISM manufacturing",
      "previous": "55.5",
      "previous_revised": null
     },
     {
      "actual": null,
-     "forecast": "71.1",
+     "forecast": "71.4",
      "label": "Prices paid",
      "previous": "75.2",
      "previous_revised": null
@@ -2443,7 +2559,7 @@
    "time_source": "feed",
    "title": "US ISM Manufacturing PMI",
    "uid": "us_ism_mfg-20261201",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-01T06:56:24Z"
   },
   {
    "attempts": 0,
@@ -2452,7 +2568,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": "7.49M",
+     "forecast": "7.44M",
      "label": "Job openings",
      "previous": "7.52M",
      "previous_revised": null
@@ -2471,7 +2587,7 @@
    "time_source": "feed",
    "title": "US JOLTs Job Openings",
    "uid": "us_jolts-20261201",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-01T06:56:24Z"
   },
   {
    "attempts": 0,
@@ -2536,7 +2652,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": "92K",
+     "forecast": "94K",
      "label": "Non-farm payrolls",
      "previous": "165K",
      "previous_revised": null
@@ -2562,7 +2678,7 @@
    "time_source": "feed",
    "title": "US Non Farm Payrolls",
    "uid": "us_nfp-20261204",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-01T06:56:24Z"
   },
   {
    "attempts": 0,
@@ -2599,7 +2715,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": "53.1",
+     "forecast": "53.4",
      "label": "Consumer sentiment",
      "previous": "51.0",
      "previous_revised": null
@@ -2625,7 +2741,7 @@
    "time_source": "feed",
    "title": "US Michigan Consumer Sentiment",
    "uid": "us_umich-20261204",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-01T06:56:24Z"
   },
   {
    "attempts": 0,
@@ -6277,9 +6393,9 @@
  ],
  "meta": {
   "failures": 0,
-  "feed_checked": "2026-11-30T16:15:49Z",
-  "last_run": "2026-11-30T16:15:49Z",
+  "feed_checked": "2026-12-01T06:56:24Z",
+  "last_run": "2026-12-01T06:56:24Z",
   "schedule_refreshed": "2026-11-30T04:25:16Z",
-  "site_hash": "57be9823005c3a9172f3d70bd2d1c045aa53c14d8b98d353fcb79996c07596e5"
+  "site_hash": "a3d11fcbe52822c7a8c784bc248f211fe5126fbf114e9a8c3edcb3953855e851"
  }
 }

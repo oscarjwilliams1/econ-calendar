@@ -13,6 +13,10 @@ class GeminiError(Exception):
     pass
 
 
+class GeminiQuota(GeminiError):
+    """Free-tier quota used up: stop calling for the rest of this run."""
+
+
 def _models():
     first = os.environ.get("GEMINI_MODEL") or "gemini-flash-lite-latest"
     out = [first]
@@ -35,18 +39,23 @@ def ask_json(prompt, pdf_bytes=None, temperature=0.2, max_tokens=4096):
     body = {"contents": [{"parts": parts}],
             "generationConfig": {"temperature": temperature, "maxOutputTokens": max_tokens,
                                  "responseMimeType": "application/json"}}
-    last = None
-    for model in _models():
-        for attempt in range(3):
+    last, quota = None, 0
+    models = _models()
+    for model in models:
+        for attempt in range(2):
             try:
-                r = requests.post(URL % model, headers={"x-goog-api-key": key}, json=body, timeout=120)
+                r = requests.post(URL % model, headers={"x-goog-api-key": key}, json=body, timeout=60)
             except requests.RequestException as e:
                 last = "%s: %s" % (model, e)
                 time.sleep(4 * (attempt + 1))
                 continue
-            if r.status_code in (429, 500, 503):
+            if r.status_code == 429:
+                last = "%s: HTTP 429 quota" % model
+                quota += 1
+                break  # next model; quota errors don't clear in seconds
+            if r.status_code in (500, 503):
                 last = "%s: HTTP %s %s" % (model, r.status_code, r.text[:200])
-                time.sleep(6 * (attempt + 1))
+                time.sleep(5 * (attempt + 1))
                 continue
             if r.status_code != 200:
                 last = "%s: HTTP %s %s" % (model, r.status_code, r.text[:300])
@@ -58,4 +67,6 @@ def ask_json(prompt, pdf_bytes=None, temperature=0.2, max_tokens=4096):
             except (KeyError, IndexError, ValueError) as e:
                 last = "%s: unparseable response (%s)" % (model, e)
                 break
+    if quota == len(models):
+        raise GeminiQuota(last)
     raise GeminiError(last or "no model answered")

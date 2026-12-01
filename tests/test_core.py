@@ -30,17 +30,17 @@ class Surprise(unittest.TestCase):
 
     def test_inflation_hotter(self):
         text, d = notes.surprise(self.rec("us_cpi", "0.4%", "0.3%"))
-        self.assertIn("hotter", text)
+        self.assertTrue(text.startswith("Hotter than expected"))
         self.assertEqual(d, "up")
 
     def test_unemployment_inverted(self):
         text, d = notes.surprise(self.rec("us_unemp", "4.3%", "4.1%"))
-        self.assertIn("weaker", text)
+        self.assertTrue(text.startswith("Weaker than expected"))
         self.assertEqual(d, "down")
 
     def test_payrolls_units(self):
         text, _ = notes.surprise(self.rec("us_nfp", "140K", "92K"))
-        self.assertTrue(text.startswith("+48K"))
+        self.assertTrue(text.endswith("+48K"), text)
 
     def test_missing(self):
         self.assertEqual(notes.surprise(self.rec("us_cpi", None, "0.3%")), (None, None))
@@ -126,3 +126,67 @@ class ScheduleRules(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ReviewerFixes(unittest.TestCase):
+    def test_whole_number_does_not_match_decimal(self):
+        self.assertFalse(resolve._digits_in("3%", "rose 3.6 per cent"))
+        self.assertFalse(resolve._digits_in("4.00%", "rate of 4.35 percent"))
+
+    def test_trailing_zero_needs_unit(self):
+        self.assertFalse(resolve._digits_in("2.0%", "See Table 2 for detail"))
+        self.assertTrue(resolve._digits_in("2.0%", "prices rose 2 percent"))
+
+    def test_sign_must_be_supported(self):
+        self.assertFalse(resolve._digits_in("-0.2%", "sales rose 0.2 percent"))
+        self.assertTrue(resolve._digits_in("-0.2%", "sales fell 0.2 percent"))
+        self.assertTrue(resolve._digits_in("−0.2%", "a change of −0.2%"))
+
+    def test_summary_numbers_checked(self):
+        src = "Prices rose 0.4 percent in October after 0.6 percent in September 2026."
+        self.assertTrue(resolve._summary_ok(["Prices rose 0.4% in October, after 0.6% in September 2026."], src))
+        self.assertFalse(resolve._summary_ok(["Prices rose 0.5% in October."], src))
+
+    def test_ics_strips_carriage_return(self):
+        self.assertNotIn("\r", ics._esc("a\rURL:http://x"))
+
+    def test_minus_parsing(self):
+        self.assertEqual(notes.parse_num("−0.1%"), (-0.1, "%"))
+
+
+class NewFeatures(unittest.TestCase):
+    def test_period_labels(self):
+        rec = {"event_id": "us_cpi", "start": "2026-12-10T13:30:00Z", "period": None}
+        self.assertEqual(notes.period_label(rec), "Nov")
+        rec = {"event_id": "au_gdp", "start": "2026-12-02T00:30:00Z", "period": None}
+        self.assertEqual(notes.period_label(rec), "Q3")
+        rec = {"event_id": "us_cpi", "start": "2026-12-10T13:30:00Z", "period": "November 2026"}
+        self.assertEqual(notes.period_label(rec, long=True), "Nov 2026")
+        self.assertIsNone(notes.period_label({"event_id": "us_fed_rate", "start": "2026-12-09T19:00:00Z"}))
+
+    def test_nyse_2026(self):
+        from econcal import holidays
+        days = {d: k for d, k, _ in holidays.nyse(2026)}
+        self.assertEqual(days[dt.date(2026, 11, 26)], "closed")   # Thanksgiving
+        self.assertEqual(days[dt.date(2026, 11, 27)], "early")    # day after
+        self.assertEqual(days[dt.date(2026, 12, 25)], "closed")
+        self.assertEqual(days[dt.date(2026, 4, 3)], "closed")     # Good Friday
+        self.assertEqual(holidays.easter(2027), dt.date(2027, 3, 28))
+
+    def test_kalshi_tickers(self):
+        from econcal import odds
+        self.assertEqual(odds._event_date("KXCBDECISIONEU-26DEC17"), (2026, 12, 17))
+        self.assertEqual(odds._event_date("KXFEDDECISION-26DEC"), (2026, 12, None))
+        self.assertEqual(odds._bucket("Fed maintains rate"), "hold")
+        self.assertEqual(odds._bucket("Cut more than 25bps"), "cut")
+        self.assertTrue(odds._matches((2026, 12, 7), dt.date(2026, 12, 8)))
+
+    def test_earnings_money(self):
+        from econcal import earnings
+        self.assertEqual(earnings._money("($0.32)"), "-0.32")
+        self.assertEqual(earnings._money("$2.41"), "2.41")
+        self.assertIsNone(earnings._money("N/A"))
+
+    def test_aest(self):
+        t = dt.datetime(2026, 12, 4, 13, 30, tzinfo=UTC)
+        self.assertEqual(notes.aest(t), "Fri 4 Dec, 11:30 pm AEST")

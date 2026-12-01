@@ -4,33 +4,27 @@ from urllib.parse import quote
 
 import requests
 
-COMMON = [
-    ("S&P 500 futures", "ES=F", "pct"),
-    ("Nasdaq 100 futures", "NQ=F", "pct"),
-    ("Dow futures", "YM=F", "pct"),
-    ("US 5y yield", "^FVX", "bp"),
-    ("US 10y yield", "^TNX", "bp"),
-    ("US 30y yield", "^TYX", "bp"),
-    ("Dollar index", "DX-Y.NYB", "pct"),
-    ("Gold", "GC=F", "pct"),
-    ("Oil (WTI)", "CL=F", "pct"),
-    ("VIX", "^VIX", "pct"),
-    ("Bitcoin", "BTC-USD", "pct"),
-]
-EXTRA = {
-    "US": [("AUD/USD", "AUDUSD=X", "pct"), ("USD/JPY", "JPY=X", "pct")],
-    "AU": [("AUD/USD", "AUDUSD=X", "pct"), ("ASX 200", "^AXJO", "pct")],
-    "CN": [("USD/CNH", "CNH=X", "pct"), ("AUD/USD", "AUDUSD=X", "pct"), ("Hang Seng", "^HSI", "pct"),
-           ("Shanghai Composite", "000001.SS", "pct"), ("Copper", "HG=F", "pct")],
-    "UK": [("GBP/USD", "GBPUSD=X", "pct"), ("FTSE 100", "^FTSE", "pct")],
-    "EA": [("EUR/USD", "EURUSD=X", "pct"), ("Euro Stoxx 50", "^STOXX50E", "pct"), ("DAX", "^GDAXI", "pct")],
+# Kept short on purpose: the markets that actually move on each region's data.
+SP = ("S&P 500", "ES=F", "pct")
+NDX = ("Nasdaq 100", "NQ=F", "pct")
+DOW = ("Dow", "YM=F", "pct")
+UST10 = ("US 10y", "^TNX", "bp")
+DXY = ("US dollar", "DX-Y.NYB", "pct")
+GOLD = ("Gold", "GC=F", "pct")
+AUD = ("AUD/USD", "AUDUSD=X", "pct")
+SETS = {
+    "US": [SP, NDX, DOW, UST10, DXY, GOLD, AUD],
+    "AU": [AUD, ("ASX 200", "^AXJO", "pct"), SP, GOLD],
+    "CN": [("USD/CNH", "CNH=X", "pct"), AUD, ("Hang Seng", "^HSI", "pct"), ("Copper", "HG=F", "pct")],
+    "UK": [("GBP/USD", "GBPUSD=X", "pct"), ("FTSE 100", "^FTSE", "pct"), SP, UST10],
+    "EA": [("EUR/USD", "EURUSD=X", "pct"), ("DAX", "^GDAXI", "pct"), SP, UST10],
 }
 
 CHART = "https://query1.finance.yahoo.com/v8/finance/chart/%s?interval=1m&period1=%d&period2=%d"
 
 
 def tickers_for(region):
-    return EXTRA.get(region, []) + COMMON
+    return SETS[region]
 
 
 def bars(symbol, t0, t1):
@@ -93,6 +87,7 @@ def fmt(v, unit):
         return "n/a"
     if v == "closed":
         return "closed"
+    sign = "+" if v > 0 else "\u2212" if v < 0 else ""
     if unit == "bp":
-        return "%+.1fbp" % v if abs(v) < 10 else "%+.0fbp" % v
-    return "%+.2f%%" % v
+        return "%s%sbp" % (sign, ("%.1f" % abs(v)).rstrip("0").rstrip(".") if abs(v) < 10 else "%.0f" % abs(v))
+    return "%s%.2f%%" % (sign, abs(v))

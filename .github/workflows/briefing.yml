@@ -1,0 +1,29 @@
+name: daily-briefing
+
+# 6:30 am AEST (UTC+10, Brisbane) Monday to Friday = 20:30 UTC Sunday to Thursday.
+# Timer and manual runs only: no pull_request trigger, so forks never see the secrets.
+on:
+  schedule:
+    - cron: "30 20 * * 0-4"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Send briefing
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python -m econcal.briefing

@@ -5,7 +5,8 @@ Event record:
   time_source ("feed" | "calendar" | "default"), status ("scheduled" | "pending" |
   "confirmed" | "unconfirmed" | "postponed"), fields [{label, forecast, previous,
   actual, previous_revised}], period, summary [paragraphs], source_name, source_url,
-  markets {rows:[{label, d5, d60, unit}], computed}, attempts, last_attempt, doc_hash,
+  markets {rows:[{label, d5, d60, unit}], computed}, odds {cut, hold, hike, as_of, history},
+  attempts, last_attempt, doc_hashes {url: sha1 of the text last judged stale},
   updated (UTC ISO; only bumped when something visible changes)
 """
 import datetime as dt
@@ -55,7 +56,7 @@ def new_record(event_id, start_utc, time_source):
         "fields": [{"label": f["label"], "forecast": None, "previous": None,
                     "actual": None, "previous_revised": None} for f in ev["fields"]],
         "period": None, "summary": [], "source_name": ev["src"].get("name"), "source_url": None,
-        "markets": None, "attempts": 0, "last_attempt": None, "doc_hash": None,
+        "markets": None, "attempts": 0, "last_attempt": None, "doc_hashes": {},
         "updated": iso(now_utc()),
     }
 
@@ -68,22 +69,23 @@ class Store:
         if os.path.exists(path):
             with open(path) as f:
                 blob = json.load(f)
-            self.events = {e["uid"]: e for e in blob.get("events", [])}
+            loaded = blob.get("events", [])
+            # an event dropped from the catalogue must not break the build
+            self.events = {e["uid"]: e for e in loaded if e.get("event_id") in BY_ID}
+            dropped = len(loaded) - len(self.events)
+            if dropped:
+                print("store: ignoring %d records for events no longer in the catalogue" % dropped)
             self.meta = blob.get("meta", {})
-        self.changed = False
 
     def touch(self, rec):
         rec["updated"] = iso(now_utc())
-        self.changed = True
 
     def upsert_schedule(self, event_id, start_utc, time_source):
         """Add a scheduled occurrence, or update its time. Never touches released data."""
         rec = new_record(event_id, start_utc, time_source)
         cur = self.events.get(rec["uid"])
         if cur is None:
-            # same event within +/-1 day already stored (timezone edge) -> treat as same
             self.events[rec["uid"]] = rec
-            self.changed = True
             return rec
         rank = {"estimate": 0, "calendar": 1, "feed": 2}
         if cur["status"] in ("scheduled", "postponed") and rank[time_source] >= rank.get(cur["time_source"], 0):
@@ -98,7 +100,6 @@ class Store:
         cur = self.events.get(uid)
         if cur and cur["status"] == "scheduled" and cur["time_source"] != "feed":
             del self.events[uid]
-            self.changed = True
             return True
         return False
 

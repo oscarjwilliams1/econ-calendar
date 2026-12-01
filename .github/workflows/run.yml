@@ -48,21 +48,21 @@ jobs:
         run: |
           git config user.name "econ-calendar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/events.json
+          git add data/events.json data/holidays.json data/earnings.json 2>/dev/null || git add data/
           if ! git diff --cached --quiet; then
             git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
             git pull --rebase --quiet origin main
             git push --quiet
           fi
       - name: Package site
-        if: steps.run.outputs.changed == 'true'
+        if: always() && steps.run.outputs.changed == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
   deploy:
     needs: update
-    if: needs.update.outputs.changed == 'true'
+    if: always() && needs.update.outputs.changed == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write

@@ -69,6 +69,8 @@ def apply_feed(store, rows):
             rec = store.upsert_schedule(event_id, t, "feed")
             kept.add(rec["uid"])
             n += 1
+            if rec["status"] not in ("scheduled", "pending"):
+                continue  # released: forecast and previous are frozen as they were at release
             for f in rec["fields"]:
                 if f["label"] in vals:
                     fc, pv = vals[f["label"]]

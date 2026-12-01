@@ -254,6 +254,71 @@ EVENTS = [
        "link": r"Monetary policy decisions"}),
 ]
 
+# ---------------- added 1 Dec 2026: releases Oscar's old calendar was missing ----------------
+EVENTS += [
+    E("us_claims", "US", "US Initial Jobless Claims", 2, "data",
+      "New unemployment claims last week. The fastest read on layoffs.",
+      [("Initial claims", r"^Unemployment Claims")], "08:30",
+      {"name": "U.S. Department of Labor", "url": "https://www.dol.gov/ui/data.pdf"}),
+    E("us_adp", "US", "US ADP Employment Change", 2, "data",
+      "Private payrolls from ADP, two days before the official jobs report.",
+      [("ADP employment", r"^ADP Non-Farm Employment Change")], "08:15",
+      {"name": "ADP", "news": "ADP private payrolls report {Month} {yyyy}"}),
+    E("us_cb_conf", "US", "US CB Consumer Confidence", 2, "data",
+      "Conference Board survey of household confidence and job prospects.",
+      [("Consumer confidence", r"^CB Consumer Confidence")], "10:00",
+      {"name": "The Conference Board", "news": "Conference Board consumer confidence index {Month} {yyyy}"}),
+    E("us_pmi", "US", "US S&P Global Flash PMIs", 2, "data",
+      "Early survey read on US factories and services. Above 50 means expansion.",
+      [("Flash manufacturing PMI", r"^Flash Manufacturing PMI"), ("Flash services PMI", r"^Flash Services PMI")], "09:45",
+      {"name": "S&P Global", "news": "S&P Global US flash PMI {Month} {yyyy}"}),
+    E("us_fed_speak", "US", "US Fed Chair Speaks", 3, "text",
+      "Scheduled remarks from the Fed Chair. Any hint on the next move shifts rate odds.",
+      [("Speech", r"^Fed Chair \w+ Speaks")], "10:00",
+      {"name": "Federal Reserve", "news": "Fed Chair speech remarks {Month} {yyyy}"}, settle_hours=12),
+    E("au_wpi", "AU", "AU Wage Price Index QoQ", 3, "data",
+      "Quarterly wage growth. The RBA watches it closely for inflation pressure.",
+      [("Wage price index q/q", r"^Wage Price Index q/q")], "11:30",
+      {"name": "Australian Bureau of Statistics",
+       "url": ABS + "economy/price-indexes-and-inflation/wage-price-index-australia/latest-release"}),
+    E("au_rba_gov", "AU", "AU RBA Governor Speaks", 3, "text",
+      "Scheduled remarks from the RBA Governor. Moves the Aussie dollar when guidance shifts.",
+      [("Speech", r"^RBA Gov \w+ Speaks")], "10:00",
+      {"name": "Reserve Bank of Australia", "news": "RBA Governor speech {Month} {yyyy}"}, settle_hours=12),
+    E("uk_pmi", "UK", "GB S&P Global Flash PMIs", 2, "data",
+      "Early survey read on UK factories and services. Above 50 means expansion.",
+      [("Flash manufacturing PMI", r"^Flash Manufacturing PMI"), ("Flash services PMI", r"^Flash Services PMI")], "09:30",
+      {"name": "S&P Global", "news": "S&P Global UK flash PMI {Month} {yyyy}"}),
+    E("ea_pmi", "EA", "EA HCOB Flash PMIs", 2, "data",
+      "Early survey read on euro area factories and services. Above 50 means expansion.",
+      [("Flash manufacturing PMI", r"^Flash Manufacturing PMI"), ("Flash services PMI", r"^Flash Services PMI")], "10:00",
+      {"name": "S&P Global / HCOB", "news": "HCOB eurozone flash PMI {Month} {yyyy}"}),
+    E("de_ifo", "EA", "DE Ifo Business Climate", 2, "data",
+      "Survey of German business sentiment, the euro area's biggest economy.",
+      [("Ifo business climate", r"^German Ifo Business Climate")], "10:00",
+      {"name": "ifo Institute", "news": "Ifo business climate Germany {Month} {yyyy}"}),
+    E("ea_ecb_presser", "EA", "EA ECB Press Conference", 3, "text",
+      "The ECB President explains the decision. Guidance on the next meeting moves the euro.",
+      [("Press conference", r"^ECB Press Conference")], "14:45",
+      {"name": "European Central Bank", "news": "ECB press conference interest rates {Month} {yyyy}"}, settle_hours=12),
+]
+
+# Which period a release covers, worked out from its release date until the release itself says:
+#   ("m", n) = the month of (release date - n days);  ("q", n) = the quarter of (release date - n days)
+PERIOD = {
+    "us_cpi": ("m", 25), "us_ppi": ("m", 25), "us_pce": ("m", 25), "us_nfp": ("m", 25), "us_unemp": ("m", 25),
+    "us_jolts": ("m", 50), "us_ism_mfg": ("m", 25), "us_ism_services": ("m", 25), "us_retail": ("m", 25),
+    "us_durables": ("m", 25), "us_housing": ("m", 25), "us_existing": ("m", 25), "us_umich": ("m", 0),
+    "us_gdp": ("q", 70), "us_adp": ("m", 25), "us_cb_conf": ("m", 0), "us_pmi": ("m", 0),
+    "au_cpi_monthly": ("m", 25), "au_cpi_q": ("q", 70), "au_ppi": ("q", 70), "au_unemp": ("m", 25),
+    "au_trade": ("m", 40), "au_pmi": ("m", 0), "au_westpac": ("m", 0), "au_nab": ("m", 25), "au_mi_infl": ("m", 0),
+    "au_gdp": ("q", 70), "au_spending": ("m", 40), "au_wpi": ("q", 70),
+    "cn_nbs_pmi": ("m", 0), "cn_rd_pmi": ("m", 25), "cn_cpi": ("m", 25), "cn_trade": ("m", 25), "cn_gdp": ("q", 70),
+    "cn_retail": ("m", 25), "cn_ip": ("m", 25),
+    "uk_cpi": ("m", 25), "uk_unemp": ("m", 50), "uk_gdp": ("m", 50), "uk_retail": ("m", 25), "uk_pmi": ("m", 0),
+    "ea_cpi": ("m", 10), "ea_gdp": ("q", 70), "ea_pmi": ("m", 0), "de_ifo": ("m", 0),
+}
+
 BY_ID = {e["id"]: e for e in EVENTS}
 
 

@@ -1,11 +1,13 @@
 """Fetching official pages: HTTP with browser headers, HTML -> text, link finding."""
+import io
 import re
 import subprocess
 from html import unescape
 from html.parser import HTMLParser
-from urllib.parse import quote, urljoin
+from urllib.parse import quote, urljoin, urlparse
 
 import requests
+from pypdf import PdfReader
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -28,11 +30,12 @@ class FetchError(Exception):
 
 def _curl(url, timeout):
     """Some agencies (BLS) reject python-requests' TLS fingerprint but accept curl."""
-    args = ["curl", "-s", "-L", "--compressed", "--max-time", str(timeout), "-w", "\n%{http_code}"]
+    args = ["curl", "-s", "-L", "--compressed", "--max-time", str(timeout), "-w", "\n%{http_code}",
+            "--proto", "=https", "--proto-redir", "=https"]
     for k, v in HEADERS.items():
         args += ["-H", "%s: %s" % (k, v)]
     try:
-        out = subprocess.run(args + [url], capture_output=True, timeout=timeout + 10).stdout
+        out = subprocess.run(args + ["--", url], capture_output=True, timeout=timeout + 10).stdout
     except (OSError, subprocess.SubprocessError) as e:
         raise FetchError("%s: curl failed: %s" % (url, e))
     body, _, code = out.rpartition(b"\n")
@@ -41,9 +44,16 @@ def _curl(url, timeout):
     return body
 
 
+CURL_FIRST = ("www.bls.gov",)
+
+
 def fetch(url, timeout=40):
     """Return (content_type, bytes). Raises FetchError on non-200."""
     ctype, content = "", None
+    if urlparse(url).hostname in CURL_FIRST:
+        content = _curl(url, timeout)
+        ctype = "application/pdf" if content[:5] == b"%PDF-" else "text/html"
+        return ctype, content
     try:
         r = requests.get(url, headers=HEADERS, timeout=timeout, allow_redirects=True)
         if r.status_code == 200:
@@ -126,7 +136,9 @@ def candidate_urls(src, local_date):
     if "listing" in src:
         listing = _fmt(src["listing"], local_date)
         _, raw = fetch(listing)
-        links = html_links(raw, listing)
+        site = (urlparse(listing).hostname or "").split(".")[-2:]
+        links = [(t, h) for t, h in html_links(raw, listing)
+                 if urlparse(h).scheme == "https" and (urlparse(h).hostname or "").split(".")[-2:] == site]
         if "href" in src:
             rx = re.compile(src["href"])
             hits = [(rx.search(h).group(1), h) for _, h in links if rx.search(h)]
@@ -160,16 +172,37 @@ def news_text(query, local_date, limit=15):
         raise FetchError("news: HTTP %s" % r.status_code)
     items = re.findall(r"<item>.*?<title>(.*?)</title>.*?<pubDate>(.*?)</pubDate>", r.text, re.S)
     lines = []
-    for title, date in items[:limit]:
+    for title, date in items[:limit * 2]:
         title = unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", title)).strip()
+        if PREVIEW.search(title):
+            continue  # previews quote forecasts, not results
         lines.append("- %s (%s)" % (title, date.strip()[5:16]))
+        if len(lines) >= limit:
+            break
     return "\n".join(lines), url
 
 
+def pdf_text(raw):
+    try:
+        reader = PdfReader(io.BytesIO(raw))
+        return "\n".join((page.extract_text() or "") for page in reader.pages)
+    except Exception as e:  # pypdf raises many types on odd files
+        raise FetchError("could not read PDF text: %s" % e)
+
+
 def get_document(url, max_chars=90000):
-    """Fetch a release document. Returns dict(kind='text'|'pdf', text|data, url)."""
+    """Fetch a release document. Returns dict(kind='text'|'pdf', text, data (pdf only), url).
+
+    PDFs keep their bytes (sent to Gemini) AND their extracted text (used to verify every number).
+    """
     ctype, raw = fetch(url)
     if ctype == "application/pdf":
-        return {"kind": "pdf", "data": raw, "url": url}
+        text = pdf_text(raw)
+        if len(text.strip()) < 300:
+            raise FetchError("PDF has too little text to verify figures: %s" % url)
+        return {"kind": "pdf", "data": raw, "text": text, "url": url}
     text = html_to_text(raw)
     return {"kind": "text", "text": text[:max_chars], "url": url}
+
+
+PREVIEW = re.compile(r"\b(expected|expects|seen|forecast|forecasts|preview|poll|ahead of|could|may|likely|week ahead|what to watch|to watch)\b", re.I)

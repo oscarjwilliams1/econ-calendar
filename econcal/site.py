@@ -1,25 +1,25 @@
-"""Static website + feeds, built from the events store into an output folder (GitHub Pages)."""
+"""Static website + feeds, built from the stores into an output folder (GitHub Pages). All times AEST."""
 import datetime as dt
 import hashlib
 import json
 import os
 import shutil
 from html import escape
-from zoneinfo import ZoneInfo
 
 from .catalogue import BY_ID, REGIONS
-from .ics import region_feeds, single
+from .ics import EXTRA_FEEDS, earnings_feed, holidays_feed, region_feeds, single
 from .markets import fmt
-from .notes import surprise
+from .notes import AEST, display_title, odds_change, period_label, surprise
 from .store import local_date_of, parse_iso
 
-SRC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "site_src")
-SYD = ZoneInfo("Australia/Sydney")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, "site_src")
 PAGE_PAST_DAYS = 400
+DECISIONS = [("us_fed_rate", "Fed"), ("au_rba", "RBA"), ("uk_boe", "BoE"), ("ea_ecb", "ECB")]
 
 
 def site_url():
-    u = os.environ.get("SITE_URL", "https://oscarjwilliams1.github.io/econ-calendar/")
+    u = os.environ.get("SITE_URL") or "https://oscarjwilliams1.github.io/econ-calendar/"
     return u if u.endswith("/") else u + "/"
 
 
@@ -38,6 +38,9 @@ MARK = ('<svg class="mark" viewBox="0 0 24 24" aria-hidden="true" fill="none" st
 
 def _shell(title, body, depth=0, desc="", page=""):
     up = "../" * depth
+    nav = "".join('<a href="%s%s"%s>%s</a>' % (up, href, ' aria-current="page"' if page == key else "", label)
+                  for key, href, label in (("cal", "index.html", "Calendar"), ("earn", "earnings.html", "Earnings"),
+                                           ("sub", "subscribe.html", "Subscribe")))
     return """<!doctype html>
 <html lang="en">
 <head>
@@ -47,48 +50,72 @@ def _shell(title, body, depth=0, desc="", page=""):
 <meta name="description" content="%(desc)s">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#141518">
+<meta name="apple-mobile-web-app-title" content="Econ Calendar">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="icon" href="%(up)sicon.svg" type="image/svg+xml">
+<link rel="icon" href="%(up)sicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="%(up)sapple-touch-icon.png">
+<link rel="manifest" href="%(up)smanifest.webmanifest">
 <link rel="stylesheet" href="%(up)sstyle.css">
 </head>
 <body>
 <header class="bar">
   <div class="wrap bar-in">
     <a class="brand" href="%(up)sindex.html" aria-label="Econ Calendar home">%(mark)s<span class="wm"><b>Econ</b> Calendar</span></a>
-    <nav>
-      <a href="%(up)sindex.html"%(cur_cal)s>Calendar</a>
-      <a href="%(up)ssubscribe.html"%(cur_sub)s>Subscribe</a>
-    </nav>
+    <nav>%(nav)s</nav>
   </div>
 </header>
 <main class="wrap">
 %(body)s
 </main>
-<footer class="wrap foot">Figures come from official statistics agencies and central banks. Summaries are written automatically from each release. Not investment advice.</footer>
+<footer class="wrap foot">Figures come from official statistics agencies and central banks. Summaries are written automatically from each release. Rate odds are Kalshi market prices. Times are AEST (Brisbane). Not investment advice.</footer>
 <script src="%(up)sapp.js"></script>
 </body>
 </html>
-""" % {"title": escape(title), "desc": escape(desc), "up": up, "body": body, "mark": MARK,
-       "cur_cal": ' aria-current="page"' if page == "cal" else "", "cur_sub": ' aria-current="page"' if page == "sub" else ""}
+""" % {"title": escape(title), "desc": escape(desc), "up": up, "body": body, "mark": MARK, "nav": nav}
 
 
 def _dot(region):
     return '<span class="dot r-%s" aria-hidden="true"></span>' % region.lower()
 
 
-def _impact(n):
-    return '<span class="imp" title="%s impact">%s</span>' % (
-        "High" if n == 3 else "Medium", "".join('<i class="on"></i>' if i < n else "<i></i>" for i in range(3)))
+def _aest_long(rec):
+    t = parse_iso(rec["start"]).astimezone(AEST)
+    return "%s, %s AEST" % (t.strftime("%A %-d %B %Y"), t.strftime("%-I:%M %p").lower())
 
 
-def _when(rec):
-    t = parse_iso(rec["start"])
-    syd = t.astimezone(SYD)
-    return '<time class="lt" datetime="%s" data-fmt="full">%s</time>' % (
-        rec["start"], escape(syd.strftime("%A %-d %B %Y, %-I:%M %p")) + " Sydney")
-
-
-STATUS = {"scheduled": "Upcoming", "pending": "Released, waiting for figures", "confirmed": "Confirmed",
+STATUS = {"scheduled": "Upcoming", "pending": "Released, waiting for figures", "confirmed": "Released",
           "unconfirmed": "Unconfirmed", "postponed": "Postponed"}
+
+
+def odds_block(o, released):
+    if not o:
+        return ""
+    seg = "".join('<span class="o-%s" style="width:%d%%"></span>' % (k, max(o[k], 0)) for k in ("cut", "hold", "hike"))
+    legend = "".join('<li><i class="o-%s"></i>%s <b>%d%%</b></li>' % (k, k.capitalize(), o[k]) for k in ("hike", "hold", "cut"))
+    ch = odds_change(o)
+    asof = dt.date.fromisoformat(o["as_of"]).strftime("%-d %b")
+    return """<section class="odds"><h2>Rate odds</h2>
+<div class="obar" role="img" aria-label="Hike %d%%, hold %d%%, cut %d%%">%s</div>
+<ul class="olegend">%s</ul>
+<p class="muted small">%s Kalshi market prices, %s.%s</p></section>""" % (
+        o["hike"], o["hold"], o["cut"], seg, legend, "Last prices before the decision." if released else "",
+        asof, " " + escape(ch) + "." if ch else "")
+
+
+def markets_block(m):
+    if not (m and m.get("rows")):
+        return ""
+
+    def val(v, unit):
+        cls = "" if not isinstance(v, (int, float)) else ("pos" if v > 0 else "neg" if v < 0 else "")
+        return '<span class="%s">%s</span>' % (cls, escape(fmt(v, unit)))
+    tiles = "".join('<li><span class="ml">%s</span><span class="mv">%s</span><span class="mv2">%s</span></li>' % (
+        escape(r["label"]), val(r["d60"], r["unit"]), val(r["d5"], r["unit"])) for r in m["rows"])
+    return """<section><h2>Market reaction</h2>
+<ul class="mtiles">%s</ul>
+<p class="muted small">One hour after the release; the smaller figure is the first five minutes.</p></section>""" % tiles
 
 
 def event_page(rec, history):
@@ -100,7 +127,10 @@ def event_page(rec, history):
         prev = "%s <small>rev. %s</small>" % (escape(prev or "n/a"), escape(head["previous_revised"]))
     else:
         prev = escape(prev or "–")
-    stats = """<div class="figures">
+    released = rec["status"] in ("confirmed", "unconfirmed")
+    figures = ""
+    if ev["kind"] != "text":
+        figures = """<div class="figures">
   <div class="fig main"><span>Actual</span><b class="%s">%s</b></div>
   <div class="fig"><span>Forecast</span><b>%s</b></div>
   <div class="fig"><span>Previous</span><b>%s</b></div>
@@ -118,43 +148,34 @@ def event_page(rec, history):
     elif rec["status"] in ("scheduled", "pending"):
         summary = "<p>%s</p>" % escape(ev["why"])
     else:
-        summary = "<p>We could not verify the figures for this release automatically. Check the official source.</p>"
-    period = '<p class="muted">Period: %s</p>' % escape(rec["period"]) if rec.get("period") else ""
-    mk = ""
-    m = rec.get("markets")
-    if m and m.get("rows"):
-        def cell(v, unit):
-            cls = "" if not isinstance(v, (int, float)) else ("pos" if v > 0 else "neg" if v < 0 else "")
-            return '<td class="%s">%s</td>' % (cls, escape(fmt(v, unit)))
-        rows = "".join("<tr><th>%s</th>%s%s</tr>" % (escape(r["label"]), cell(r["d5"], r["unit"]), cell(r["d60"], r["unit"]))
-                       for r in m["rows"])
-        mk = """<section><h2>Market reaction</h2>
-<table class="grid num"><thead><tr><th></th><th>+5 min</th><th>+60 min</th></tr></thead><tbody>%s</tbody></table></section>""" % rows
+        summary = "<p>The figures could not be confirmed automatically. Check the official release.</p>"
     hist = ""
-    past = [h for h in history if h["uid"] != rec["uid"] and h["status"] == "confirmed"][:12]
+    past = [h for h in history if h["uid"] != rec["uid"] and h["status"] == "confirmed" and ev["kind"] != "text"][:12]
     if past:
         rows = "".join('<tr><th><a href="%s.html">%s</a></th><td>%s</td><td>%s</td><td>%s</td></tr>' % (
-            h["uid"], escape(parse_iso(h["start"]).astimezone(SYD).strftime("%-d %b %Y")),
+            h["uid"], escape(period_label(h, long=True) or local_date_of(h).strftime("%-d %b %Y")),
             escape(h["fields"][0].get("actual") or "–"), escape(h["fields"][0].get("forecast") or "–"),
             escape(h["fields"][0].get("previous") or "–")) for h in past)
         hist = """<section><h2>Past releases</h2>
-<table class="grid num"><thead><tr><th>Date</th><th>Actual</th><th>Forecast</th><th>Previous</th></tr></thead><tbody>%s</tbody></table></section>""" % rows
+<table class="grid"><thead><tr><th>Period</th><th>Actual</th><th>Forecast</th><th>Previous</th></tr></thead><tbody>%s</tbody></table></section>""" % rows
     src = ""
     if rec.get("source_kind") == "news":
         src = '<p class="muted">Source: news reports (the official %s release could not be read automatically).</p>' % escape(rec.get("source_name") or "")
     elif rec.get("source_url"):
         src = '<p class="muted">Source: <a href="%s" rel="noopener">%s</a></p>' % (escape(rec["source_url"]), escape(rec.get("source_name") or rec["source_url"]))
     est = ' <span class="pill">date estimated</span>' if rec.get("time_source") == "estimate" and rec["status"] == "scheduled" else ""
+    per = period_label(rec, long=True)
     reg = REGIONS[rec["region"]]
     body = """<p class="crumb"><a href="../index.html">&larr; Calendar</a></p>
 <article class="event">
-  <p class="meta">%(dot)s %(region)s · %(when)s</p>
+  <p class="meta">%(dot)s %(region)s<span class="sep"></span>%(when)s</p>
   <h1>%(title)s</h1>
-  <p class="status s-%(st)s">%(status)s%(est)s</p>
-  %(stats)s
+  <p class="status s-%(st)s">%(status)s%(per)s%(est)s</p>
+  %(figures)s
   %(sur)s
   %(extra)s
-  <section class="summary">%(period)s%(summary)s</section>
+  <section class="summary">%(summary)s</section>
+  %(odds)s
   %(mk)s
   %(hist)s
   %(src)s
@@ -163,23 +184,45 @@ def event_page(rec, history):
     <a class="btn ghost" href="%(webcal)s">Subscribe to %(cal)s</a>
   </div>
 </article>""" % {
-        "dot": _dot(rec["region"]), "region": escape(reg["name"]), "when": _when(rec),
-        "title": escape(rec["title"]), "st": rec["status"], "status": STATUS[rec["status"]], "est": est,
-        "stats": stats, "sur": '<p class="surprise">%s</p>' % escape(sur) if sur else "", "extra": extra,
-        "period": period, "summary": summary, "mk": mk, "hist": hist, "src": src, "uid": rec["uid"],
-        "webcal": "webcal://" + site_url().split("://", 1)[1] + reg["file"], "cal": escape(reg["cal"]),
+        "dot": _dot(rec["region"]), "region": escape(reg["name"]), "when": escape(_aest_long(rec)),
+        "title": escape(rec["title"]), "st": rec["status"], "status": STATUS[rec["status"]],
+        "per": ", covers %s" % escape(per) if per else "", "est": est, "figures": figures,
+        "sur": '<p class="surprise">%s</p>' % escape(sur) if sur else "", "extra": extra, "summary": summary,
+        "odds": odds_block(rec.get("odds"), released), "mk": markets_block(rec.get("markets")), "hist": hist,
+        "src": src, "uid": rec["uid"], "webcal": "webcal://" + site_url().split("://", 1)[1] + reg["file"],
+        "cal": escape(reg["cal"]),
     }
-    return _shell("%s, %s" % (rec["title"], local_date_of(rec).strftime("%-d %b %Y")), body, depth=1,
-                  desc=ev["why"])
+    return _shell("%s, %s" % (display_title(rec), local_date_of(rec).strftime("%-d %b %Y")), body, depth=1, desc=ev["why"])
 
 
-def index_page():
+def next_decisions(events, now):
+    items = []
+    for eid, name in DECISIONS:
+        nxt = next((r for r in events if r["event_id"] == eid and r["status"] in ("scheduled", "pending")
+                    and parse_iso(r["start"]) >= now - dt.timedelta(hours=2)), None)
+        if not nxt:
+            continue
+        t = parse_iso(nxt["start"]).astimezone(AEST)
+        o = nxt.get("odds")
+        if o:
+            k = max(("hike", "hold", "cut"), key=lambda x: o[x])
+            odds = '<span class="dlead o-t-%s">%s %d%%</span>' % (k, k.capitalize(), o[k])
+        else:
+            odds = '<span class="muted">No market yet</span>'
+        items.append('<li><a href="e/%s.html">%s<b>%s</b><span class="muted">%s</span>%s</a></li>' % (
+            nxt["uid"], _dot(nxt["region"]), name, escape(t.strftime("%a %-d %b")), odds))
+    if not items:
+        return ""
+    return '<section class="decisions" aria-label="Next rate decisions"><ul>%s</ul></section>' % "".join(items)
+
+
+def index_page(events, now):
     regions = "".join('<button class="chip on" data-region="%s" aria-pressed="true">%s%s</button>' % (
         k, _dot(k), escape(v["name"])) for k, v in REGIONS.items())
     body = """<section class="toolbar">
   <div class="week">
     <h1 id="week-label">This week</h1>
-    <p class="muted" id="tz-label"></p>
+    <p class="muted">Times in AEST</p>
   </div>
   <div class="nav-week">
     <button class="btn ghost sq" id="prev" aria-label="Previous week">&lsaquo;</button>
@@ -187,35 +230,56 @@ def index_page():
     <button class="btn ghost sq" id="next" aria-label="Next week">&rsaquo;</button>
   </div>
 </section>
+%s
 <section class="filters" aria-label="Filters">
-  <div class="chips">%s</div>
+  <div class="chips">%s<button class="chip on" data-region="HOL" aria-pressed="true">Holidays</button></div>
   <div class="seg" role="group" aria-label="Impact">
     <button data-impact="2" class="on" aria-pressed="true">All</button>
     <button data-impact="3" aria-pressed="false">High impact</button>
   </div>
 </section>
-<section id="days" aria-live="polite"><p class="muted">Loading…</p></section>""" % regions
-    return _shell("Econ Calendar", body, desc="US, Australia, China, UK and euro area economic releases with results and market reaction.", page="cal")
+<section id="days" aria-live="polite"><p class="muted">Loading…</p></section>""" % (next_decisions(events, now), regions)
+    return _shell("Econ Calendar", body, desc="US, Australia, China, UK and euro area economic releases with results, rate odds and market reaction.", page="cal")
+
+
+def earnings_page():
+    body = """<section class="toolbar">
+  <div class="week">
+    <h1 id="week-label">This week</h1>
+    <p class="muted">Large US companies. Report times in AEST</p>
+  </div>
+  <div class="nav-week">
+    <button class="btn ghost sq" id="prev" aria-label="Previous week">&lsaquo;</button>
+    <button class="btn ghost" id="today">Today</button>
+    <button class="btn ghost sq" id="next" aria-label="Next week">&rsaquo;</button>
+  </div>
+</section>
+<section id="earn" aria-live="polite" data-earnings="1"><p class="muted">Loading…</p></section>"""
+    return _shell("Earnings, Econ Calendar", body, desc="Large US company earnings with EPS estimates, results and the stock's move.", page="earn")
 
 
 def subscribe_page():
+    cals = [(k, v["cal"], v["file"]) for k, v in REGIONS.items()] + [
+        (None, EXTRA_FEEDS["holidays"][0], EXTRA_FEEDS["holidays"][1]), (None, EXTRA_FEEDS["earnings"][0], EXTRA_FEEDS["earnings"][1])]
     rows = ""
-    for k, v in REGIONS.items():
-        https = site_url() + v["file"]
+    for k, name, fname in cals:
+        https = site_url() + fname
         rows += """<li class="sub">
   <div class="sub-name">%s%s</div>
   <div class="sub-act">
     <a class="btn" href="webcal://%s">Subscribe</a>
     <button class="btn ghost copy" data-copy="%s">Copy link</button>
   </div>
-</li>""" % (_dot(k), escape(v["cal"]), escape(https.split("://", 1)[1]), escape(https))
+</li>""" % (_dot(k) if k else '<span class="dot r-none" aria-hidden="true"></span>', escape(name),
+            escape(https.split("://", 1)[1]), escape(https))
     body = """<section class="prose">
 <h1>Add to Apple Calendar</h1>
-<p>Each region is a separate calendar with its own colour. Click <b>Subscribe</b> on a Mac or iPhone and Calendar opens with the link filled in. Choose iCloud as the location to sync it to every device.</p>
+<p>Each calendar is separate, with its own colour. Click <b>Subscribe</b> on a Mac or iPhone and Calendar opens with the link filled in. Choose iCloud as the location to sync it to every device.</p>
 <ul class="subs">%s</ul>
 <h2>Refresh interval</h2>
-<p>Results, summaries and market moves reach each event's notes after the release. In Calendar on the Mac, select the calendar, choose <b>Get Info</b> and set <b>Auto-refresh</b> to <b>Every 15 minutes</b>.</p>
-<p>Times show in your local timezone and follow daylight saving.</p>
+<p>Results, summaries, rate odds and market moves reach each event's notes after the release. In Calendar on the Mac, select the calendar, choose <b>Get Info</b> and set <b>Auto-refresh</b>. Every 5 or 15 minutes both work; the feeds update every 15 minutes.</p>
+<h2>Keep this page handy</h2>
+<p>In Chrome, press <b>Cmd D</b> to bookmark it, or open the menu and choose <b>Cast, save and share</b>, then <b>Install page as app</b> to give it its own window and Dock icon. On iPhone, tap Share, then <b>Add to Home Screen</b>.</p>
 </section>""" % rows
     return _shell("Subscribe, Econ Calendar", body, desc="Subscribe to the economic calendar in Apple Calendar.", page="sub")
 
@@ -223,23 +287,49 @@ def subscribe_page():
 def slim(rec):
     h = rec["fields"][0]
     _, direction = surprise(rec)
-    return {"u": rec["uid"], "r": rec["region"], "t": rec["title"], "m": rec["impact"], "s": rec["start"],
-            "st": rec["status"], "a": h.get("actual"), "f": h.get("forecast"), "p": h.get("previous"),
-            "d": direction, "e": rec.get("time_source") == "estimate"}
+    o = rec.get("odds")
+    lead = None
+    if o:
+        k = max(("hike", "hold", "cut"), key=lambda x: o[x])
+        lead = [k, o[k]]
+    return {"u": rec["uid"], "r": rec["region"], "t": rec["title"], "p": period_label(rec), "m": rec["impact"],
+            "s": rec["start"], "st": rec["status"], "a": h.get("actual"), "f": h.get("forecast"),
+            "pv": h.get("previous"), "d": direction, "e": rec.get("time_source") == "estimate", "o": lead}
 
 
-def build(store, out_dir, now):
+def slim_holiday(h):
+    from .holidays import title
+    return {"k": "hol", "u": h["uid"], "r": h["region"], "t": title(h), "date": h["date"], "m": 3,
+            "n": h["name"], "kind": h["kind"]}
+
+
+def slim_earning(e):
+    from .earnings import start_time
+    t = start_time(e)
+    return {"u": e["uid"], "sym": e["symbol"], "name": e["name"], "date": e["date"], "time": e["time"],
+            "s": t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if t else None,
+            "est": e.get("eps_forecast"), "eps": e.get("eps"), "sur": e.get("surprise"), "mv": e.get("move"),
+            "cap": round((e.get("market_cap") or 0) / 1e9), "fq": e.get("fiscal_q")}
+
+
+def build(store, out_dir, now, holidays=None, earnings=None):
     """Write the whole site to out_dir. Returns a hash of the visible output."""
-    if os.path.isdir(out_dir):
-        shutil.rmtree(out_dir)
-    os.makedirs(os.path.join(out_dir, "e"))
+    out_abs = os.path.abspath(out_dir)
+    if os.path.dirname(out_abs) != ROOT or out_abs == ROOT:
+        raise ValueError("refusing to build into %s: use a folder directly inside the repo" % out_abs)
+    if os.path.isdir(out_abs):
+        shutil.rmtree(out_abs)
+    os.makedirs(os.path.join(out_abs, "e"))
     for name in os.listdir(SRC):
-        shutil.copy(os.path.join(SRC, name), os.path.join(out_dir, name))
+        shutil.copy(os.path.join(SRC, name), os.path.join(out_abs, name))
+    holidays = holidays or []
+    earnings = earnings or {}
     events = store.sorted()
     cutoff = now - dt.timedelta(days=PAGE_PAST_DAYS)
     by_event = {}
     for r in sorted(events, key=lambda e: e["start"], reverse=True):
         by_event.setdefault(r["event_id"], []).append(r)
+    stamp = max([r["updated"] for r in events] + ["2026-12-01T00:00:00Z"])
     files = {}
     for r in events:
         if parse_iso(r["start"]) < cutoff:
@@ -247,15 +337,19 @@ def build(store, out_dir, now):
         files["e/%s.html" % r["uid"]] = event_page(r, by_event[r["event_id"]])
         files["e/%s.ics" % r["uid"]] = single(r, page_url(r))
     files.update(region_feeds(events, page_url, now))
-    files["index.html"] = index_page()
+    files.update(holidays_feed(holidays, stamp, site_url()))
+    files.update(earnings_feed(earnings, site_url()))
+    files["index.html"] = index_page(events, now)
+    files["earnings.html"] = earnings_page()
     files["subscribe.html"] = subscribe_page()
-    files["events.json"] = json.dumps([slim(r) for r in events if parse_iso(r["start"]) >= cutoff],
-                                      separators=(",", ":"), ensure_ascii=False)
+    files["events.json"] = json.dumps([slim(r) for r in events if parse_iso(r["start"]) >= cutoff] +
+                                      [slim_holiday(h) for h in holidays], separators=(",", ":"), ensure_ascii=False)
+    files["earnings.json"] = json.dumps(sorted((slim_earning(e) for e in earnings.values()), key=lambda x: (x["date"], -x["cap"])),
+                                        separators=(",", ":"), ensure_ascii=False)
     files[".nojekyll"] = ""
     h = hashlib.sha256()
     for name in sorted(files):
-        path = os.path.join(out_dir, name)
-        with open(path, "w", encoding="utf-8", newline="") as f:
+        with open(os.path.join(out_abs, name), "w", encoding="utf-8", newline="") as f:
             f.write(files[name])
         h.update(name.encode() + b"\0" + files[name].encode("utf-8"))
     for name in sorted(os.listdir(SRC)):

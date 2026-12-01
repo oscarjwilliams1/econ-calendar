@@ -12,7 +12,7 @@ import re
 from zoneinfo import ZoneInfo
 
 from .catalogue import BY_ID, event_tz
-from .gemini import GeminiError, ask_json
+from .gemini import GeminiError, GeminiQuota, ask_json
 from .sources import FetchError, fetch, html_to_text
 from .store import UTC, iso, local_start, now_utc
 
@@ -80,7 +80,7 @@ def census_dates(today):
 
 
 def _date_visible(d, text):
-    """The date must be written on the page in some common form."""
+    """The date must be written on the page in some common form (whole numbers only: '2 Jan' is not '26 Jan')."""
     forms = [d.strftime("%d %B %Y"), d.strftime("%B %d, %Y"), d.strftime("%Y-%m-%d"), d.strftime("%d/%m/%Y"),
              "%d %s %d" % (d.day, d.strftime("%B"), d.year), "%s %d, %d" % (d.strftime("%B"), d.day, d.year),
              "%d %s" % (d.day, d.strftime("%B")), "%s %d" % (d.strftime("%B"), d.day),
@@ -90,7 +90,7 @@ def _date_visible(d, text):
     forms += ["%s %d-%d" % (d.strftime("%B"), prev.day, d.day), "%d-%d %s" % (prev.day, d.day, d.strftime("%B")),
               "%s %d-%d" % (d.strftime("%b"), prev.day, d.day)]
     low = re.sub(r"\s*[\u2013\u2014-]\s*", "-", re.sub(r"\s+", " ", text.lower()))
-    return any(f.lower() in low for f in forms)
+    return any(re.search(r"(?<![\d])%s(?![\d])" % re.escape(f.lower()), low) for f in forms)
 
 
 def page_dates(page, today, log=print):
@@ -107,8 +107,11 @@ Return JSON only: {"dates": [{"id": "<id from the list>", "date": "YYYY-MM-DD", 
 PAGE:
 %s""" % (today.isoformat(), ids, text)
     ans = ask_json(prompt, max_tokens=8192)
+    ans = ans if isinstance(ans, dict) else {}
     out = []
-    for row in (ans or {}).get("dates", []):
+    for row in ans.get("dates") or []:
+        if not isinstance(row, dict):
+            continue
         try:
             eid, d = row["id"], dt.date.fromisoformat(row["date"])
         except (KeyError, TypeError, ValueError):
@@ -119,7 +122,8 @@ PAGE:
             log("  schedule: dropped %s %s (date not on page)" % (eid, d))
             continue
         t = row.get("time")
-        out.append((eid, d, t if t and re.match(r"^\d{2}:\d{2}$", t) else None))
+        t = t if isinstance(t, str) and re.match(r"^([01]\d|2[0-3]):[0-5]\d$", t) else None
+        out.append((eid, d, t))
     return out
 
 
@@ -146,7 +150,7 @@ def us_holidays(year):
             _nth_weekday(year, 11, 3, 4), _observed(dt.date(year, 12, 25))}
 
 
-NEXT_RELEASE = ["au_cpi_monthly", "au_ppi", "au_unemp", "au_trade", "au_gdp", "au_spending",
+NEXT_RELEASE = ["au_cpi_monthly", "au_ppi", "au_unemp", "au_trade", "au_gdp", "au_spending", "au_wpi",
                 "uk_cpi", "uk_unemp", "uk_gdp", "uk_retail"]
 
 
@@ -200,15 +204,28 @@ def rule_dates(today, months=6):
         while lpr.weekday() >= 5:
             lpr += dt.timedelta(days=1)
         out.append(("cn_lpr", lpr, None))
+        hol = us_holidays(y)
+        d = dt.date(y, m, 1)
+        while d.month == m:  # DOL publishes jobless claims every Thursday (Wednesday in a holiday week)
+            if d.weekday() == 3:
+                out.append(("us_claims", d - dt.timedelta(days=1) if d in hol else d, None))
+            d += dt.timedelta(days=1)
         m += 1
         if m == 13:
             y, m = y + 1, 1
     return [(e, d, t) for e, d, t in out if _in_window(d, today)]
 
 
+FOLLOWS = {"ea_ecb_presser": "ea_ecb"}  # the ECB press conference follows each decision by 30 minutes
+
+
 def refresh(store, log=print, use_gemini=True):
-    """Pull every calendar source into the store. Returns {source: count|error}."""
-    today = now_utc().astimezone(ZoneInfo("Australia/Sydney")).date()
+    """Pull every calendar source into the store. Returns {source: count|error}.
+
+    The refresh is stamped even if something fails, so a broken source can't cause
+    Gemini calls every 15 minutes. Failures are reported to the caller via the return value.
+    """
+    today = now_utc().astimezone(ZoneInfo("Australia/Brisbane")).date()
     report = {}
 
     def add(rows, source, kind):
@@ -219,21 +236,29 @@ def refresh(store, log=print, use_gemini=True):
                 continue
             store.upsert_schedule(eid, start, kind)
             n += 1
+            for follower, leader in FOLLOWS.items():
+                if leader == eid:
+                    store.upsert_schedule(follower, local_start(follower, d).astimezone(UTC), kind)
         report[source] = n
 
-    for name, fn in (("bls", bls_dates), ("census", census_dates), ("next-release", next_release_dates)):
-        try:
-            add(fn(today), name, "calendar")
-        except (FetchError, ValueError) as e:
-            report[name] = "error: %s" % e
-            log("  schedule %s failed: %s" % (name, e))
-    if use_gemini:
-        for page in PAGES:
+    try:
+        for name, fn in (("bls", bls_dates), ("census", census_dates), ("next-release", next_release_dates)):
             try:
-                add(page_dates(page, today, log), page["url"], "calendar")
-            except (FetchError, GeminiError, ValueError) as e:
-                report[page["url"]] = "error: %s" % e
-                log("  schedule %s failed: %s" % (page["url"], e))
-    add(rule_dates(today), "rules", "estimate")
-    store.meta["schedule_refreshed"] = iso(now_utc())
+                add(fn(today) if name != "next-release" else fn(today, log), name, "calendar")
+            except Exception as e:
+                report[name] = "error: %s" % e
+                log("  schedule %s failed: %s" % (name, e))
+        if use_gemini:
+            for page in PAGES:
+                try:
+                    add(page_dates(page, today, log), page["url"], "calendar")
+                except GeminiQuota as e:
+                    report[page["url"]] = "error: gemini quota: %s" % e
+                    break
+                except Exception as e:
+                    report[page["url"]] = "error: %s" % e
+                    log("  schedule %s failed: %s" % (page["url"], e))
+        add(rule_dates(today), "rules", "estimate")
+    finally:
+        store.meta["schedule_refreshed"] = iso(now_utc())
     return report

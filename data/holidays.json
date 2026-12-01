@@ -1,0 +1,524 @@
+[
+ {
+  "uid": "hol-asx-2026-12-24",
+  "date": "2026-12-24",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "early",
+  "name": "Last Business day before Christmas Day, closes 2:10 pm AEST",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2026-12-24",
+  "date": "2026-12-24",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "early",
+  "name": "Christmas Eve, closes 12:30 pm London",
+  "note": ""
+ },
+ {
+  "uid": "hol-nyse-2026-12-24",
+  "date": "2026-12-24",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "early",
+  "name": "Christmas Eve, closes 1:00 pm ET",
+  "note": ""
+ },
+ {
+  "uid": "hol-xetra-2026-12-24",
+  "date": "2026-12-24",
+  "region": "EA",
+  "market": "Xetra",
+  "kind": "closed",
+  "name": "Christmas Eve",
+  "note": ""
+ },
+ {
+  "uid": "hol-asx-2026-12-25",
+  "date": "2026-12-25",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "closed",
+  "name": "Christmas Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-hkex-2026-12-25",
+  "date": "2026-12-25",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "Christmas Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2026-12-25",
+  "date": "2026-12-25",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "closed",
+  "name": "Christmas Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-nyse-2026-12-25",
+  "date": "2026-12-25",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "closed",
+  "name": "Christmas Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-xetra-2026-12-25",
+  "date": "2026-12-25",
+  "region": "EA",
+  "market": "Xetra",
+  "kind": "closed",
+  "name": "Christmas Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-asx-2026-12-28",
+  "date": "2026-12-28",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "closed",
+  "name": "Boxing Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2026-12-28",
+  "date": "2026-12-28",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "closed",
+  "name": "Boxing Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-asx-2026-12-31",
+  "date": "2026-12-31",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "early",
+  "name": "Last Business day of the Year, closes 2:10 pm AEST",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2026-12-31",
+  "date": "2026-12-31",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "early",
+  "name": "New Year's Eve, closes 12:30 pm London",
+  "note": ""
+ },
+ {
+  "uid": "hol-xetra-2026-12-31",
+  "date": "2026-12-31",
+  "region": "EA",
+  "market": "Xetra",
+  "kind": "closed",
+  "name": "New Year's Eve",
+  "note": ""
+ },
+ {
+  "uid": "hol-hkex-2027-01-01",
+  "date": "2027-01-01",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "New Year's Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2027-01-01",
+  "date": "2027-01-01",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "closed",
+  "name": "New Year’s Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-nyse-2027-01-01",
+  "date": "2027-01-01",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "closed",
+  "name": "New Year's Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-shanghai-2027-01-01",
+  "date": "2027-01-01",
+  "region": "CN",
+  "market": "Shanghai",
+  "kind": "closed",
+  "name": "New Year's Day",
+  "note": "Mainland closures often run for several days around this date; check the SSE notice."
+ },
+ {
+  "uid": "hol-xetra-2027-01-01",
+  "date": "2027-01-01",
+  "region": "EA",
+  "market": "Xetra",
+  "kind": "closed",
+  "name": "New Year's Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-nyse-2027-01-18",
+  "date": "2027-01-18",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "closed",
+  "name": "Martin Luther King Jr. Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-hkex-2027-02-08",
+  "date": "2027-02-08",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "Second day of Lunar New Year",
+  "note": ""
+ },
+ {
+  "uid": "hol-hkex-2027-02-09",
+  "date": "2027-02-09",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "Third day of Lunar New Year",
+  "note": ""
+ },
+ {
+  "uid": "hol-nyse-2027-02-15",
+  "date": "2027-02-15",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "closed",
+  "name": "Washington's Birthday",
+  "note": ""
+ },
+ {
+  "uid": "hol-hkex-2027-03-26",
+  "date": "2027-03-26",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "Good Friday",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2027-03-26",
+  "date": "2027-03-26",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "closed",
+  "name": "Good Friday",
+  "note": ""
+ },
+ {
+  "uid": "hol-nyse-2027-03-26",
+  "date": "2027-03-26",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "closed",
+  "name": "Good Friday",
+  "note": ""
+ },
+ {
+  "uid": "hol-xetra-2027-03-26",
+  "date": "2027-03-26",
+  "region": "EA",
+  "market": "Xetra",
+  "kind": "closed",
+  "name": "Good Friday",
+  "note": ""
+ },
+ {
+  "uid": "hol-hkex-2027-03-29",
+  "date": "2027-03-29",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "Easter Monday",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2027-03-29",
+  "date": "2027-03-29",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "closed",
+  "name": "Easter Monday",
+  "note": ""
+ },
+ {
+  "uid": "hol-xetra-2027-03-29",
+  "date": "2027-03-29",
+  "region": "EA",
+  "market": "Xetra",
+  "kind": "closed",
+  "name": "Easter Monday",
+  "note": ""
+ },
+ {
+  "uid": "hol-hkex-2027-04-05",
+  "date": "2027-04-05",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "Ching Ming Festival",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2027-05-03",
+  "date": "2027-05-03",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "closed",
+  "name": "Early May bank holiday",
+  "note": ""
+ },
+ {
+  "uid": "hol-hkex-2027-05-13",
+  "date": "2027-05-13",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "Buddha's Birthday",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2027-05-31",
+  "date": "2027-05-31",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "closed",
+  "name": "Spring bank holiday",
+  "note": ""
+ },
+ {
+  "uid": "hol-nyse-2027-05-31",
+  "date": "2027-05-31",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "closed",
+  "name": "Memorial Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-hkex-2027-06-09",
+  "date": "2027-06-09",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "Dragon Boat Festival",
+  "note": ""
+ },
+ {
+  "uid": "hol-shanghai-2027-06-09",
+  "date": "2027-06-09",
+  "region": "CN",
+  "market": "Shanghai",
+  "kind": "closed",
+  "name": "Dragon Boat Festival",
+  "note": "Mainland closures often run for several days around this date; check the SSE notice."
+ },
+ {
+  "uid": "hol-nyse-2027-06-18",
+  "date": "2027-06-18",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "closed",
+  "name": "Juneteenth",
+  "note": ""
+ },
+ {
+  "uid": "hol-hkex-2027-07-01",
+  "date": "2027-07-01",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "Hong Kong Special Administrative Region Establishment Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-nyse-2027-07-05",
+  "date": "2027-07-05",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "closed",
+  "name": "Independence Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2027-08-30",
+  "date": "2027-08-30",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "closed",
+  "name": "Summer bank holiday",
+  "note": ""
+ },
+ {
+  "uid": "hol-nyse-2027-09-06",
+  "date": "2027-09-06",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "closed",
+  "name": "Labor Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-shanghai-2027-09-15",
+  "date": "2027-09-15",
+  "region": "CN",
+  "market": "Shanghai",
+  "kind": "closed",
+  "name": "Mid-Autumn Festival",
+  "note": "Mainland closures often run for several days around this date; check the SSE notice."
+ },
+ {
+  "uid": "hol-hkex-2027-09-16",
+  "date": "2027-09-16",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "Day following the Mid-Autumn Festival",
+  "note": ""
+ },
+ {
+  "uid": "hol-hkex-2027-10-01",
+  "date": "2027-10-01",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "National Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-shanghai-2027-10-01",
+  "date": "2027-10-01",
+  "region": "CN",
+  "market": "Shanghai",
+  "kind": "closed",
+  "name": "National Day",
+  "note": "Mainland closures often run for several days around this date; check the SSE notice."
+ },
+ {
+  "uid": "hol-hkex-2027-10-08",
+  "date": "2027-10-08",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "Chung Yeung Festival",
+  "note": ""
+ },
+ {
+  "uid": "hol-nyse-2027-11-25",
+  "date": "2027-11-25",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "closed",
+  "name": "Thanksgiving Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-nyse-2027-11-26",
+  "date": "2027-11-26",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "early",
+  "name": "Day after Thanksgiving, closes 1:00 pm ET",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2027-12-24",
+  "date": "2027-12-24",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "early",
+  "name": "Christmas Eve, closes 12:30 pm London",
+  "note": ""
+ },
+ {
+  "uid": "hol-nyse-2027-12-24",
+  "date": "2027-12-24",
+  "region": "US",
+  "market": "NYSE",
+  "kind": "closed",
+  "name": "Christmas Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-xetra-2027-12-24",
+  "date": "2027-12-24",
+  "region": "EA",
+  "market": "Xetra",
+  "kind": "closed",
+  "name": "Christmas Eve",
+  "note": ""
+ },
+ {
+  "uid": "hol-hkex-2027-12-27",
+  "date": "2027-12-27",
+  "region": "CN",
+  "market": "HKEX",
+  "kind": "closed",
+  "name": "Boxing Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2027-12-27",
+  "date": "2027-12-27",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "closed",
+  "name": "Christmas Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2027-12-28",
+  "date": "2027-12-28",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "closed",
+  "name": "Boxing Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2027-12-31",
+  "date": "2027-12-31",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "early",
+  "name": "New Year's Eve, closes 12:30 pm London",
+  "note": ""
+ },
+ {
+  "uid": "hol-xetra-2027-12-31",
+  "date": "2027-12-31",
+  "region": "EA",
+  "market": "Xetra",
+  "kind": "closed",
+  "name": "New Year's Eve",
+  "note": ""
+ },
+ {
+  "uid": "hol-lse-2028-01-03",
+  "date": "2028-01-03",
+  "region": "UK",
+  "market": "LSE",
+  "kind": "closed",
+  "name": "New Year’s Day",
+  "note": ""
+ }
+]

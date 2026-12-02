@@ -2492,7 +2492,7 @@
    "updated": "2026-12-01T08:07:16Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "au_rba_gov",
    "fields": [
@@ -2505,34 +2505,70 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
-   "markets": null,
-   "period": null,
+   "last_attempt": "2026-12-02T04:13:30Z",
+   "markets": {
+    "computed": "2026-12-02T04:13:30Z",
+    "rows": [
+     {
+      "d5": -0.01,
+      "d60": 0.13,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "ASX 200",
+      "symbol": "^AXJO",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.02,
+      "d60": 0.02,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.02,
+      "d60": 0.29,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "December 2026",
    "region": "AU",
+   "source_kind": "news",
    "source_name": "Reserve Bank of Australia",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=RBA%20Governor%20speech%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-01T08:15:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The Reserve Bank governor delivered a significant address, emphasizing a resolute commitment to combating uncomfortably high inflation. During the speech, the central bank chief stated she possesses the necessary resolve to fight persistent price pressures.",
+    "Reporting indicates that the Governor warned Australians to expect further economic pain as authorities work to bring inflation down to target levels. The remarks underscore the central bank's ongoing focus on tightening measures to address sustained inflationary risks."
+   ],
    "time_source": "feed",
    "title": "AU RBA Governor Speaks",
    "uid": "au_rba_gov-20261201",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-02T04:13:39Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "ea_cpi",
    "fields": [
     {
-     "actual": null,
+     "actual": "3.7%",
      "forecast": "3.8%",
      "label": "CPI flash y/y",
      "previous": "4.0%",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "2.4%",
      "forecast": "2.6%",
      "label": "Core CPI flash y/y",
      "previous": "2.5%",
@@ -2540,22 +2576,58 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
-   "markets": null,
-   "period": null,
+   "last_attempt": "2026-12-02T04:13:30Z",
+   "markets": {
+    "computed": "2026-12-02T04:13:30Z",
+    "rows": [
+     {
+      "d5": 0.01,
+      "d60": 0.03,
+      "label": "EUR/USD",
+      "symbol": "EURUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.12,
+      "d60": 0.26,
+      "label": "DAX",
+      "symbol": "^GDAXI",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.14,
+      "d60": 0.27,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     }
+    ]
+   },
+   "period": "November 2026",
    "region": "EA",
+   "source_kind": "official",
    "source_name": "Eurostat",
-   "source_url": null,
+   "source_url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap",
    "start": "2026-12-01T10:00:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Euro area annual inflation is expected to reach 3.7% in November 2026 according to the latest flash estimate from Eurostat. This reading decreases from the previous month rate of 4.0%. Meanwhile, the core measure excluding energy, food, alcohol and tobacco is estimated at 2.4%, down from 2.6% in October.",
+    "Examining the main components, energy continues to post the highest annual rate at 18.1%, though this eases from 21.0% in October. Services inflation is expected at 3.1% compared with 3.3% previously. Food, alcohol and tobacco stands at 1.7%, up from 1.5%, while non-energy industrial goods registers 1.1%, down slightly from 1.2% in the prior month."
+   ],
    "time_source": "feed",
    "title": "EA Inflation Rate Flash",
    "uid": "ea_cpi-20261201",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-02T04:13:40Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "us_ism_mfg",
    "fields": [
@@ -2575,27 +2647,80 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
-   "markets": null,
+   "last_attempt": "2026-12-02T04:13:30Z",
+   "markets": {
+    "computed": "2026-12-02T04:13:30Z",
+    "rows": [
+     {
+      "d5": -0.2,
+      "d60": 0.07,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.43,
+      "d60": 0.11,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.03,
+      "d60": 0.15,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 2.0,
+      "d60": 4.2,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.17,
+      "d60": 0.12,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.51,
+      "d60": -1.27,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.12,
+      "d60": -0.12,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "US",
    "source_name": "Institute for Supply Management (via PR Newswire)",
    "source_url": null,
    "start": "2026-12-01T15:00:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "US ISM Manufacturing PMI",
    "uid": "us_ism_mfg-20261201",
-   "updated": "2026-12-01T06:56:24Z"
+   "updated": "2026-12-02T04:13:40Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "us_jolts",
    "fields": [
     {
-     "actual": null,
+     "actual": "7.7M",
      "forecast": "7.44M",
      "label": "Job openings",
      "previous": "7.52M",
@@ -2603,27 +2728,84 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
-   "markets": null,
-   "period": null,
+   "last_attempt": "2026-12-02T04:13:30Z",
+   "markets": {
+    "computed": "2026-12-02T04:13:30Z",
+    "rows": [
+     {
+      "d5": -0.2,
+      "d60": 0.07,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.43,
+      "d60": 0.11,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.03,
+      "d60": 0.15,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 2.0,
+      "d60": 4.2,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.17,
+      "d60": 0.12,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.51,
+      "d60": -1.27,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.12,
+      "d60": -0.12,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "October 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": null,
+   "source_url": "https://www.bls.gov/news.release/jolts.nr0.htm",
    "start": "2026-12-01T15:00:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The number of job openings was little changed at 7.7 million in October, compared to the previous month's revised reading of 7.5 million. Total nonfarm job openings increased by 569,000 over the year.",
+    "Job openings increased in finance and insurance by 162,000 and in the federal government by 28,000, but decreased in state and local government, excluding education, by 69,000. Meanwhile, hires were little changed at 5.4 million, and total separations were little changed at 5.2 million for the month."
+   ],
    "time_source": "feed",
    "title": "US JOLTs Job Openings",
    "uid": "us_jolts-20261201",
-   "updated": "2026-12-01T06:56:24Z"
+   "updated": "2026-12-02T04:13:40Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "au_gdp",
    "fields": [
     {
-     "actual": null,
+     "actual": "0.3%",
      "forecast": "0.5%",
      "label": "GDP q/q",
      "previous": "0.4%",
@@ -2631,19 +2813,56 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
-   "markets": null,
-   "period": null,
+   "last_attempt": "2026-12-02T04:13:30Z",
+   "markets": {
+    "computed": "2026-12-02T04:13:30Z",
+    "rows": [
+     {
+      "d5": -0.17,
+      "d60": -0.08,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.13,
+      "label": "ASX 200",
+      "symbol": "^AXJO",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.02,
+      "d60": -0.03,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.07,
+      "d60": -0.29,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "September 2026",
    "region": "AU",
+   "source_kind": "official",
    "source_name": "Australian Bureau of Statistics",
-   "source_url": null,
+   "source_url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release",
    "start": "2026-12-02T00:30:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The Australian economy grew 0.3% in seasonally adjusted chain volume measures during the September quarter, coming in below the 0.5% forecast and slowing from the 0.5% expansion recorded in the previous quarter. Through the year, Gross Domestic Product increased 1.9%. Nominal GDP rose 2.1%.",
+    "Growth was supported by domestic final demand, which contributed 1.2 percentage points to GDP. Private investment rose 3.9% and contributed 0.8 percentage points, driven by business investment and data centre activity. Household consumption grew 0.5%, adding 0.3 percentage points, led by essential spending on items like food, rent, and electricity. Public demand added 0.2 percentage points.",
+    "Conversely, net trade detracted 0.9 percentage points from GDP as imports rose 3.0% while exports remained relatively flat at 0.1%. Across industries, gross value added rose in 12 out of 19 sectors, with construction acting as the largest contributor, while agriculture was the largest detractor. The household saving to income ratio fell to 5.1% from 5.3%."
+   ],
    "time_source": "feed",
    "title": "AU GDP Growth Rate QoQ",
    "uid": "au_gdp-20261202",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-02T04:13:41Z"
   },
   {
    "attempts": 0,
@@ -2680,7 +2899,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": "190K",
+     "forecast": "192K",
      "label": "Initial claims",
      "previous": "189K",
      "previous_revised": null
@@ -2699,7 +2918,7 @@
    "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261203",
-   "updated": "2026-12-01T08:07:16Z"
+   "updated": "2026-12-02T04:13:30Z"
   },
   {
    "attempts": 0,
@@ -2736,7 +2955,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": "94K",
+     "forecast": "92K",
      "label": "Non-farm payrolls",
      "previous": "165K",
      "previous_revised": null
@@ -2762,7 +2981,7 @@
    "time_source": "feed",
    "title": "US Non Farm Payrolls",
    "uid": "us_nfp-20261204",
-   "updated": "2026-12-01T06:56:24Z"
+   "updated": "2026-12-02T04:13:30Z"
   },
   {
    "attempts": 0,
@@ -2844,13 +3063,19 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "cut": 3,
     "hike": 2,
     "history": [
      {
       "cut": 3,
       "d": "2026-12-01",
+      "hike": 2,
+      "hold": 95
+     },
+     {
+      "cut": 3,
+      "d": "2026-12-02",
       "hike": 2,
       "hold": 95
      }
@@ -2869,7 +3094,7 @@
    "time_source": "calendar",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20261208",
-   "updated": "2026-11-30T17:19:10Z"
+   "updated": "2026-12-02T04:13:41Z"
   },
   {
    "attempts": 0,
@@ -2888,18 +3113,24 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "cut": 2,
-    "hike": 96,
+    "hike": 97,
     "history": [
      {
       "cut": 2,
       "d": "2026-12-01",
       "hike": 96,
       "hold": 2
+     },
+     {
+      "cut": 2,
+      "d": "2026-12-02",
+      "hike": 97,
+      "hold": 1
      }
     ],
-    "hold": 2,
+    "hold": 1,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -2913,7 +3144,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20261209",
-   "updated": "2026-12-01T08:07:16Z"
+   "updated": "2026-12-02T04:13:41Z"
   },
   {
    "attempts": 0,
@@ -3198,13 +3429,19 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "cut": 2,
     "hike": 79,
     "history": [
      {
       "cut": 2,
       "d": "2026-12-01",
+      "hike": 79,
+      "hold": 19
+     },
+     {
+      "cut": 2,
+      "d": "2026-12-02",
       "hike": 79,
       "hold": 19
      }
@@ -3223,7 +3460,7 @@
    "time_source": "calendar",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20261217",
-   "updated": "2026-12-01T08:06:36Z"
+   "updated": "2026-12-02T04:13:41Z"
   },
   {
    "attempts": 0,
@@ -3249,18 +3486,24 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "cut": 2,
-    "hike": 94,
+    "hike": 95,
     "history": [
      {
       "cut": 2,
       "d": "2026-12-01",
       "hike": 94,
       "hold": 4
+     },
+     {
+      "cut": 2,
+      "d": "2026-12-02",
+      "hike": 95,
+      "hold": 3
      }
     ],
-    "hold": 4,
+    "hold": 3,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisioneu"
    },
@@ -3274,7 +3517,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20261217",
-   "updated": "2026-12-01T08:07:17Z"
+   "updated": "2026-12-02T04:13:41Z"
   },
   {
    "attempts": 0,
@@ -3979,18 +4222,24 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-01",
-    "cut": 4,
-    "hike": 55,
+    "as_of": "2026-12-02",
+    "cut": 6,
+    "hike": 58,
     "history": [
      {
       "cut": 4,
       "d": "2026-12-01",
       "hike": 55,
       "hold": 41
+     },
+     {
+      "cut": 6,
+      "d": "2026-12-02",
+      "hike": 58,
+      "hold": 36
      }
     ],
-    "hold": 41,
+    "hold": 36,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -4004,7 +4253,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270127",
-   "updated": "2026-12-01T08:07:16Z"
+   "updated": "2026-12-02T04:13:41Z"
   },
   {
    "attempts": 0,
@@ -4821,18 +5070,24 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "cut": 6,
-    "hike": 55,
+    "hike": 57,
     "history": [
      {
       "cut": 6,
       "d": "2026-12-01",
       "hike": 55,
       "hold": 39
+     },
+     {
+      "cut": 6,
+      "d": "2026-12-02",
+      "hike": 57,
+      "hold": 38
      }
     ],
-    "hold": 39,
+    "hold": 38,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -4846,7 +5101,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270317",
-   "updated": "2026-12-01T08:07:16Z"
+   "updated": "2026-12-02T04:13:41Z"
   },
   {
    "attempts": 0,
@@ -5453,18 +5708,24 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-01",
-    "cut": 18,
-    "hike": 16,
+    "as_of": "2026-12-02",
+    "cut": 16,
+    "hike": 20,
     "history": [
      {
       "cut": 18,
       "d": "2026-12-01",
       "hike": 16,
       "hold": 66
+     },
+     {
+      "cut": 16,
+      "d": "2026-12-02",
+      "hike": 20,
+      "hold": 64
      }
     ],
-    "hold": 66,
+    "hold": 64,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -5478,7 +5739,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270428",
-   "updated": "2026-11-30T17:19:10Z"
+   "updated": "2026-12-02T04:13:41Z"
   },
   {
    "attempts": 0,
@@ -6015,14 +6276,20 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-01",
-    "cut": 11,
-    "hike": 23,
+    "as_of": "2026-12-02",
+    "cut": 10,
+    "hike": 24,
     "history": [
      {
       "cut": 11,
       "d": "2026-12-01",
       "hike": 23,
+      "hold": 66
+     },
+     {
+      "cut": 10,
+      "d": "2026-12-02",
+      "hike": 24,
       "hold": 66
      }
     ],
@@ -6040,7 +6307,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2026-12-01T08:07:16Z"
+   "updated": "2026-12-02T04:13:41Z"
   },
   {
    "attempts": 0,
@@ -6479,13 +6746,19 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "cut": 11,
     "hike": 2,
     "history": [
      {
       "cut": 11,
       "d": "2026-12-01",
+      "hike": 2,
+      "hold": 87
+     },
+     {
+      "cut": 11,
+      "d": "2026-12-02",
       "hike": 2,
       "hold": 87
      }
@@ -6504,7 +6777,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270728",
-   "updated": "2026-11-30T17:19:10Z"
+   "updated": "2026-12-02T04:13:41Z"
   },
   {
    "attempts": 0,
@@ -6803,13 +7076,19 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "cut": 7,
     "hike": 5,
     "history": [
      {
       "cut": 7,
       "d": "2026-12-01",
+      "hike": 5,
+      "hold": 87
+     },
+     {
+      "cut": 7,
+      "d": "2026-12-02",
       "hike": 5,
       "hold": 87
      }
@@ -6828,7 +7107,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270915",
-   "updated": "2026-12-01T08:07:16Z"
+   "updated": "2026-12-02T04:13:41Z"
   },
   {
    "attempts": 0,
@@ -7141,8 +7420,8 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-01",
-    "cut": 8,
+    "as_of": "2026-12-02",
+    "cut": 9,
     "hike": 3,
     "history": [
      {
@@ -7150,9 +7429,15 @@
       "d": "2026-12-01",
       "hike": 3,
       "hold": 88
+     },
+     {
+      "cut": 9,
+      "d": "2026-12-02",
+      "hike": 3,
+      "hold": 87
      }
     ],
-    "hold": 88,
+    "hold": 87,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -7166,7 +7451,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20271027",
-   "updated": "2026-11-30T17:19:10Z"
+   "updated": "2026-12-02T04:13:41Z"
   },
   {
    "attempts": 0,
@@ -7702,13 +7987,13 @@
   }
  ],
  "meta": {
-  "earnings_full": "2026-11-30T17:18:54Z",
-  "earnings_quick": "2026-12-01T08:07:16Z",
+  "earnings_full": "2026-12-02T04:13:30Z",
+  "earnings_quick": "2026-12-02T04:13:30Z",
   "failures": 0,
-  "feed_checked": "2026-12-01T08:07:16Z",
+  "feed_checked": "2026-12-02T04:13:30Z",
   "holidays_checked": "2026-11-30T17:18:54Z",
-  "odds_checked": "2026-12-01T08:07:17Z",
+  "odds_checked": "2026-12-02T04:13:41Z",
   "schedule_refreshed": "2026-11-30T17:19:09Z",
-  "site_hash": "b1c8e9e27446926a90d2c9a1e914717d1ba8c94a561a6ffdfcf49451ba7ac38b"
+  "site_hash": "5b1525f80d83f755329748c0a03d008deee62fb4584a690d7b841c72ee00c7bc"
  }
 }

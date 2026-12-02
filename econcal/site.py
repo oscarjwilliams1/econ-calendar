@@ -279,6 +279,11 @@ def subscribe_page():
 <h1>Add to Apple Calendar</h1>
 <p>Each calendar is separate, with its own colour. Click <b>Subscribe</b> on a Mac or iPhone and Calendar opens with the link filled in. Choose iCloud as the location to sync it to every device.</p>
 <ul class="subs">%s</ul>
+<h2>Alerts on your iPhone</h2>
+<p>Every event alerts at the moment it happens: the release time, the decision, the earnings report. All-day events (market holidays, and earnings with no confirmed time) alert at 9 am that day. Apple hides alerts from subscribed calendars until you allow them, once per calendar:</p>
+<p><b>On the Mac</b> (calendars subscribed to iCloud): in Calendar, right-click the calendar, choose <b>Get Info</b> and untick <b>Remove: Alerts</b>. It reaches your iPhone through iCloud.</p>
+<p><b>On the iPhone</b> (calendars added on the phone): Settings, Apps, Calendar, Calendar Accounts, Subscribed Calendars, tap the calendar and turn off <b>Remove Alarms</b>.</p>
+<p>Too many? Turn alerts back off for just that calendar the same way, for example Earnings, and keep them for the rest.</p>
 <h2>Refresh interval</h2>
 <p>Results, summaries, rate odds and market moves reach each event's notes after the release. In Calendar on the Mac, select the calendar, choose <b>Get Info</b> and set <b>Auto-refresh</b>. Every 5 or 15 minutes both work; the feeds update every 15 minutes.</p>
 <h2>Keep this page handy</h2>

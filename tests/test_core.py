@@ -278,6 +278,17 @@ class NewFeatures(unittest.TestCase):
         self.assertIsNone(earnings._money("."))
         self.assertIsNone(earnings._money("$"))
 
+    def test_every_event_alerts_at_its_time(self):
+        from econcal import ics
+        t = dt.datetime(2026, 12, 4, 13, 30, tzinfo=dt.timezone.utc)
+        timed = ics._event("u1", "2026-12-01T00:00:00Z", t, t + dt.timedelta(minutes=15), "US CPI", "notes")
+        self.assertIn("TRIGGER:PT0S", timed)
+        self.assertLess(timed.index("BEGIN:VALARM"), timed.index("END:VEVENT"))
+        allday = ics._event("u2", "2026-12-01T00:00:00Z", dt.date(2026, 12, 25), None, "NYSE closed", "", all_day=True)
+        self.assertIn("TRIGGER:PT9H", allday)
+        gone = ics._event("u3", "2026-12-01T00:00:00Z", t, t, "Postponed", "", status="CANCELLED")
+        self.assertNotIn("BEGIN:VALARM", gone)
+
     def test_earnings_money(self):
         from econcal import earnings
         self.assertEqual(earnings._money("($0.32)"), "-0.32")

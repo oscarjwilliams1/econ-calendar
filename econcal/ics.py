@@ -49,7 +49,12 @@ def _event(uid, stamp, start, end, summary, desc, url=None, all_day=False, statu
     lines += ["SUMMARY:%s" % _esc(summary), "DESCRIPTION:%s" % _esc(desc)]
     if url:
         lines.append("URL:%s" % url)
-    lines += ["TRANSP:TRANSPARENT", "STATUS:%s" % status, "END:VEVENT"]
+    lines += ["TRANSP:TRANSPARENT", "STATUS:%s" % status]
+    if status != "CANCELLED":
+        # Alert at the moment of the event; all-day events (holidays, earnings with no time) alert at 9 am that day.
+        lines += ["BEGIN:VALARM", "UID:%s-alert@econ-calendar" % uid, "ACTION:DISPLAY",
+                  "TRIGGER:%s" % ("PT9H" if all_day else "PT0S"), "DESCRIPTION:%s" % _esc(summary), "END:VALARM"]
+    lines.append("END:VEVENT")
     return lines
 
 

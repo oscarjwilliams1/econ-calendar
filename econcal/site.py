@@ -4,8 +4,10 @@ import hashlib
 import json
 import os
 import shutil
+import traceback
 from html import escape
 
+from . import earnings as earn_mod
 from .catalogue import BY_ID, REGIONS
 from .ics import EXTRA_FEEDS, earnings_feed, holidays_feed, region_feeds, single
 from .markets import fmt
@@ -62,7 +64,7 @@ def _shell(title, body, depth=0, desc="", page=""):
 <body>
 <header class="bar">
   <div class="wrap bar-in">
-    <a class="brand" href="%(up)sindex.html" aria-label="Econ Calendar home">%(mark)s<span class="wm"><b>Econ</b> Calendar</span></a>
+    <a class="brand" href="%(up)sindex.html" aria-label="Econ Calendar home">%(mark)s<span class="wm"><b>Econ</b><span class="wm2"> Calendar</span></span></a>
     <nav>%(nav)s</nav>
   </div>
 </header>
@@ -243,10 +245,11 @@ def index_page(events, now):
 
 
 def earnings_page():
-    body = """<section class="toolbar">
+    body = """<section id="season" class="season" aria-label="Earnings season scorecard"></section>
+<section class="toolbar">
   <div class="week">
     <h1 id="week-label">This week</h1>
-    <p class="muted">Large US companies. Report times in AEST</p>
+    <p class="muted">US-listed companies worth US$75B or more, plus a watch list. Times in AEST</p>
   </div>
   <div class="nav-week">
     <button class="btn ghost sq" id="prev" aria-label="Previous week">&lsaquo;</button>
@@ -255,7 +258,7 @@ def earnings_page():
   </div>
 </section>
 <section id="earn" aria-live="polite" data-earnings="1"><p class="muted">Loading…</p></section>"""
-    return _shell("Earnings, Econ Calendar", body, desc="Large US company earnings with EPS estimates, results and the stock's move.", page="earn")
+    return _shell("Earnings, Econ Calendar", body, desc="Earnings season scorecard and big US-listed company reports: estimates, results, growth, beat record and the stock's move.", page="earn")
 
 
 def subscribe_page():
@@ -304,12 +307,17 @@ def slim_holiday(h):
 
 
 def slim_earning(e):
-    from .earnings import start_time
+    from .earnings import eps_growth, rev_growth, season_of, start_time
     t = start_time(e)
-    return {"u": e["uid"], "sym": e["symbol"], "name": e["name"], "date": e["date"], "time": e["time"],
-            "s": t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if t else None,
-            "est": e.get("eps_forecast"), "eps": e.get("eps"), "sur": e.get("surprise"), "mv": e.get("move"),
-            "cap": round((e.get("market_cap") or 0) / 1e9), "fq": e.get("fiscal_q")}
+    hist = [[h["q"], h["sur"]] for h in (e.get("history") or []) if h.get("sur") is not None]
+    out = {"u": e["uid"], "sym": e["symbol"], "name": e["name"], "date": e["date"], "time": e["time"],
+           "s": t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if t else None,
+           "est": e.get("eps_forecast"), "eps": e.get("eps"), "sur": e.get("surprise"), "mv": e.get("move"),
+           "cap": round((e.get("market_cap") or 0) / 1e9), "fq": e.get("fiscal_q"), "sn": season_of(e.get("fiscal_q")),
+           "sec": e.get("sector") or None, "ind": e.get("industry") or None, "n": e.get("n_ests"),
+           "lo": e.get("eps_low"), "hi": e.get("eps_high"), "up": e.get("rev_up"), "dn": e.get("rev_down"),
+           "ly": e.get("last_year_eps"), "g": eps_growth(e), "rev": e.get("revenue"), "rg": rev_growth(e), "h": hist}
+    return {k: v for k, v in out.items() if v not in (None, [], "")}
 
 
 def build(store, out_dir, now, holidays=None, earnings=None):
@@ -337,15 +345,22 @@ def build(store, out_dir, now, holidays=None, earnings=None):
         files["e/%s.html" % r["uid"]] = event_page(r, by_event[r["event_id"]])
         files["e/%s.ics" % r["uid"]] = single(r, page_url(r))
     files.update(region_feeds(events, page_url, now))
-    files.update(holidays_feed(holidays, stamp, site_url()))
-    files.update(earnings_feed(earnings, site_url()))
+    files.update(holidays_feed(holidays, "2026-12-01T00:00:00Z", site_url()))
+    try:  # bad earnings data must never stop the economic calendar from publishing
+        files.update(earnings_feed(earnings, site_url()))
+        earnings_json = json.dumps({"seasons": earn_mod.seasons(earnings),
+                                    "rows": sorted((slim_earning(e) for e in earnings.values()), key=lambda x: (x["date"], -x["cap"]))},
+                                   separators=(",", ":"), ensure_ascii=False)
+    except Exception:
+        traceback.print_exc()
+        files.update(earnings_feed({}, site_url()))
+        earnings_json = json.dumps({"seasons": [], "rows": []})
     files["index.html"] = index_page(events, now)
     files["earnings.html"] = earnings_page()
     files["subscribe.html"] = subscribe_page()
     files["events.json"] = json.dumps([slim(r) for r in events if parse_iso(r["start"]) >= cutoff] +
                                       [slim_holiday(h) for h in holidays], separators=(",", ":"), ensure_ascii=False)
-    files["earnings.json"] = json.dumps(sorted((slim_earning(e) for e in earnings.values()), key=lambda x: (x["date"], -x["cap"])),
-                                        separators=(",", ":"), ensure_ascii=False)
+    files["earnings.json"] = earnings_json
     files[".nojekyll"] = ""
     h = hashlib.sha256()
     for name in sorted(files):

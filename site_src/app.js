@@ -104,29 +104,92 @@
     days.innerHTML = html;
   }
 
-  function money(v) { if (v == null) return ""; var n = Number(v); return (n < 0 ? "−$" : "$") + Math.abs(n).toFixed(2); }
-  function pct(v) { if (v == null) return ""; return (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(1) + "%"; }
+  function money(v) { if (v == null || v === "") return ""; var n = Number(v); return (n < 0 ? "−$" : "$") + Math.abs(n).toFixed(2); }
+  function pct(v, dp) { if (v == null) return ""; return (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(dp == null ? 1 : dp) + "%"; }
+  function cls(v) { return v == null ? "" : v > 0 ? "pos" : v < 0 ? "neg" : ""; }
+  function big(v) { return v >= 1e9 ? "$" + (v / 1e9).toFixed(1) + "B" : "$" + Math.round(v / 1e6) + "M"; }
+  function dash(v, f) { return v == null ? '<span class="na">–</span>' : f(v); }
+
+  var seasons = [];
+  var seasonBox = document.getElementById("season");
+  function renderSeason() {
+    if (!seasonBox || !seasons.length) return;
+    var c = seasons.filter(function (x) { return x.key === state.season; })[0] || seasons[0];
+    var tabs = seasons.length > 1 ? '<div class="seg" role="group" aria-label="Season">' + seasons.slice(0, 3).map(function (x) {
+      return '<button data-season="' + esc(x.key) + '" class="' + (x.key === c.key ? "on" : "") + '">' + esc(x.key) + "</button>";
+    }).join("") + "</div>" : "";
+    var done = c.total ? Math.round(100 * c.reported / c.total) : 0;
+    var html = '<div class="shead"><div><h2>' + esc(c.key) + ' earnings season</h2><p class="muted small">' +
+      c.reported + " of " + c.total + " companies on this page have reported" + (c.reported < c.total ? ", the rest are scheduled" : "") +
+      '.</p></div>' + tabs + '</div><div class="prog" aria-hidden="true"><span style="width:' + done + '%"></span></div>';
+    var beatBar = c.reported ? '<div class="obar sbar" aria-hidden="true"><span class="o-cut" style="flex:' + c.beat + '"></span><span class="o-hold" style="flex:' + c.inline + '"></span><span class="o-hike" style="flex:' + c.miss + '"></span></div>' : "";
+    html += '<ul class="stiles">' +
+      '<li><span class="ml">Beat EPS estimates</span><b>' + dash(c.beat, function (v) { return v + "%"; }) + "</b>" + beatBar +
+        '<span class="mv2">' + (c.reported ? c.inline + "% in line, " + c.miss + "% missed" : "None reported yet") + "</span></li>" +
+      '<li><span class="ml">Median EPS surprise</span><b class="' + cls(c.surprise) + '">' + dash(c.surprise, pct) + '</b><span class="mv2">Actual vs analyst estimate</span></li>' +
+      '<li><span class="ml">EPS growth, year on year</span><b class="' + cls(c.growth) + '">' + dash(c.growth, pct) + '</b><span class="mv2">Median, results plus estimates for the rest (' + c.growth_n + ")</span></li>" +
+      '<li><span class="ml">Revenue growth, year on year</span><b class="' + cls(c.rev_growth) + '">' + dash(c.rev_growth, pct) + '</b><span class="mv2">Median of reported (' + c.rev_n + ")</span></li>" +
+      '<li><span class="ml">Average stock move on the report</span><b class="pair"><span class="' + cls(c.move_beat) + '">' + dash(c.move_beat, pct) + '</span><span class="' + cls(c.move_miss) + '">' + dash(c.move_miss, pct) + "</span></b>" +
+        '<span class="mv2 pair"><span>Beats</span><span>Misses</span></span></li></ul>';
+    if (c.sectors && c.sectors.length > 1) {
+      html += '<details class="sectors"><summary>By sector</summary><div class="tscroll"><table class="grid"><thead><tr><th>Sector</th><th>Reported</th><th>Beat</th><th>Surprise</th><th>EPS growth</th><th>Revenue growth</th></tr></thead><tbody>' +
+        c.sectors.map(function (x) {
+          return "<tr><th>" + esc(x.name) + "</th><td>" + x.reported + " of " + x.total + "</td><td>" + (x.beat == null ? "–" : x.beat + "%") +
+            '</td><td class="' + cls(x.surprise) + '">' + (pct(x.surprise) || "–") + '</td><td class="' + cls(x.growth) + '">' + (pct(x.growth) || "–") +
+            '</td><td class="' + cls(x.rev_growth) + '">' + (pct(x.rev_growth) || "–") + "</td></tr>";
+        }).join("") + "</tbody></table></div></details>";
+    }
+    seasonBox.innerHTML = html;
+    Array.prototype.forEach.call(seasonBox.querySelectorAll("[data-season]"), function (b) {
+      b.addEventListener("click", function () { state.season = b.getAttribute("data-season"); renderSeason(); });
+    });
+  }
+
+  function track(h) {
+    if (!h || !h.length) return "";
+    return '<span class="trk" title="Last ' + h.length + ' quarters, newest first">' + h.map(function (q) {
+      return '<i class="' + (q[1] > 0 ? "b" : q[1] < 0 ? "m" : "") + '"></i>';
+    }).join("") + "</span>";
+  }
+
+  function detail(e) {
+    var items = [];
+    function add(k, v) { if (v) items.push("<div><dt>" + k + "</dt><dd>" + v + "</dd></div>"); }
+    add("Fiscal quarter", esc((e.fq || "").replace("/", " ")) + (e.sn ? ' <small>' + esc(e.sn) + " season</small>" : ""));
+    add("Analyst estimate", e.est != null ? money(e.est) + (e.lo != null && e.hi != null ? ' <small>range ' + money(e.lo) + " to " + money(e.hi) + "</small>" : "") + (e.n ? " <small>" + esc(e.n) + " analysts</small>" : "") : "");
+    if (e.eps == null && e.up != null) add("Revisions, last 4 weeks", '<span class="pos">' + e.up + ' up</span>, <span class="neg">' + e.dn + " down</span>");
+    add("Same quarter last year", e.ly != null ? money(e.ly) + (e.g != null ? ' <small class="' + cls(e.g) + '">' + (e.eps == null ? "estimate implies " : "") + pct(e.g) + "</small>" : "") : "");
+    if (e.eps != null) add("Revenue", e.rev ? big(e.rev) + (e.rg != null ? ' <small class="' + cls(e.rg) + '">' + pct(e.rg) + " vs a year ago</small>" : "") : '<span class="na">Not posted yet</span>');
+    add("Sector", e.sec ? esc(e.sec) + (e.ind ? " <small>" + esc(e.ind) + "</small>" : "") : "");
+    if (e.mv != null) add("Stock move", '<span class="' + cls(e.mv) + '">' + pct(e.mv) + "</span> <small>" + (e.time === "pre" || e.time === "post" ? "next session" : "close before to close after the report day") + "</small>");
+    add("Market cap", e.cap ? "US$" + e.cap + "B" : "");
+    var hist = (e.h || []).length ? '<div class="hist"><dt>Last ' + e.h.length + ' quarters</dt><dd><ol>' + e.h.map(function (q) {
+      return '<li class="' + cls(q[1]) + '"><small>' + esc(q[0]) + "</small>" + (q[1] > 0 ? "Beat " : q[1] < 0 ? "Missed " : "Met ") + pct(q[1]) + "</li>";
+    }).join("") + "</ol></dd></div>" : "";
+    return '<dl class="edl">' + items.join("") + hist + "</dl>";
+  }
 
   function renderEarnings() {
     weekLabel();
+    renderSeason();
     var end = keyAdd(state.week, 7);
     var list = items.filter(function (e) { return e.key >= state.week && e.key < end; });
-    if (!list.length) { earn.innerHTML = '<p class="empty">No large companies report this week.</p>'; return; }
+    if (!list.length) { earn.innerHTML = '<p class="empty">No big companies report this week.</p>'; return; }
     var html = "";
     group(list).forEach(function (g) {
       html += dayHead(g[0]);
-      html += '<div class="ehead" aria-hidden="true"><span>Company</span><span>Time</span><span>EPS est.</span><span>EPS</span><span>Surprise</span><span>Move</span></div><ul class="erows">';
+      html += '<div class="ehead" aria-hidden="true"><span>Company</span><span>Time</span><span>EPS est.</span><span>EPS</span><span>Surprise</span><span>Growth</span><span>Move</span></div><ul class="erows">';
       g[1].sort(function (a, b) { return (a.when || 0) - (b.when || 0) || b.cap - a.cap; }).forEach(function (e) {
         var when = e.when ? time(e.when) : "TBC";
         var label = e.time === "pre" ? "Before open" : e.time === "post" ? "After close" : "Time not confirmed";
-        var sc = e.sur == null ? "" : e.sur > 0 ? "pos" : e.sur < 0 ? "neg" : "";
-        var mc = e.mv == null ? "" : e.mv > 0 ? "pos" : e.mv < 0 ? "neg" : "";
-        html += '<li class="erow"><span class="co"><b>' + esc(e.sym) + "</b><span>" + esc(e.name) + "</span></span>" +
+        var sc = cls(e.sur), rep = e.eps != null;
+        html += '<li><details class="erow"><summary class="eline"><span class="co"><b>' + esc(e.sym) + track(e.h) + "</b><span>" + esc(e.name) + "</span></span>" +
           '<span class="et"><span>' + esc(when) + '</span><small>' + esc(label) + "</small></span>" +
           '<span class="n" data-l="Est">' + esc(money(e.est)) + "</span>" +
           '<span class="n a ' + sc + '" data-l="EPS">' + esc(money(e.eps)) + "</span>" +
           '<span class="n ' + sc + '" data-l="Surprise">' + esc(pct(e.sur)) + "</span>" +
-          '<span class="n ' + mc + '" data-l="Move">' + esc(pct(e.mv)) + "</span></li>";
+          '<span class="n ' + (rep ? cls(e.g) : "est") + '" data-l="Growth">' + esc(pct(e.g, 0)) + "</span>" +
+          '<span class="n ' + cls(e.mv) + '" data-l="Move">' + esc(pct(e.mv)) + "</span></summary>" + detail(e) + "</details></li>";
       });
       html += "</ul></section>";
     });
@@ -155,7 +218,13 @@
   });
 
   var target = days || earn;
-  fetch(days ? "events.json" : "earnings.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (rows) {
+  fetch(days ? "events.json" : "earnings.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (data) {
+    var rows = Array.isArray(data) ? data : (data.rows || []);
+    if (!Array.isArray(data)) {
+      seasons = data.seasons || [];
+      var def = seasons.filter(function (x) { return x.default; })[0];
+      state.season = def ? def.key : (seasons[0] && seasons[0].key);
+    }
     items = rows.map(function (e) {
       if (e.k === "hol") { e.key = e.date; e.when = null; return e; }
       if (e.s) { e.when = new Date(e.s); e.key = keyOf(e.when); } else { e.when = null; e.key = e.date; }

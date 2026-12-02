@@ -34,6 +34,8 @@ def _price(m):
 
 def _bucket(label):
     l = (label or "").lower()
+    if re.search(r"(?<!\d)0\s?bps", l) or "maintain" in l or "hold" in l or "unchanged" in l or "no change" in l:
+        return "hold"  # Kalshi's Fed hold contract is subtitled "Hike 0bps"
     if "cut" in l:
         return "cut"
     if "hike" in l or "raise" in l or "increase" in l:
@@ -69,6 +71,8 @@ def fetch_series(series):
         if total <= 0:
             continue
         pct = {k: round(100 * v / total) for k, v in sums.items()}
+        top = max(pct, key=lambda k: sums[k])
+        pct[top] += 100 - sum(pct.values())  # rounding remainder to the favourite, so the bar sums to 100
         out.append({"when": when, "pct": pct, "ticker": ev["event_ticker"]})
     return out
 
@@ -115,6 +119,9 @@ def change_vs_yesterday(odds, key):
     hist = (odds or {}).get("history") or []
     if len(hist) < 2:
         return None
+    a, b = dt.date.fromisoformat(hist[-2]["d"]), dt.date.fromisoformat(hist[-1]["d"])
+    if (b - a).days != 1:
+        return None  # a gap in the snapshots: don't call a multi-day change "since yesterday"
     return hist[-1][key] - hist[-2][key]
 
 

@@ -26,6 +26,7 @@ except ImportError:
         return False
 
 from . import earnings as earn_mod
+from .ics import _usd
 from . import holidays as hol_mod
 from .catalogue import BY_ID, REGIONS
 from .notes import AEST, display_title, odds_change, surprise
@@ -215,17 +216,27 @@ def render(store, holidays, earnings, now, snap):
 
     if e_recent or e_ahead:
         h2("Earnings")
+        card = next((c for c in earn_mod.seasons(earnings) if c.get("default")), None)
+        if card and card["reported"] >= 5:
+            line = "%s season: %d of %d reported, %d%% beat EPS, median surprise %+.1f%%" % (
+                card["key"], card["reported"], card["total"], card["beat"], card["surprise"] or 0)
+            if card.get("growth") is not None:
+                line += ", median EPS growth %+.1f%% y/y" % card["growth"]
+            out.append('<tr><td style="padding:0 0 8px;font:400 13px %s;color:%s">%s</td></tr>' % (font, C["ink3"], escape(line)))
+            text.append(line)
         rows = []
         for e in e_recent:
             s = e.get("surprise")
-            res = "EPS $%s vs $%s" % (e["eps"], e.get("eps_forecast") or "n/a")
+            res = "EPS %s vs %s" % (_usd(e["eps"]), _usd(e["eps_forecast"]) if e.get("eps_forecast") else "n/a")
+            if earn_mod.eps_growth(e) is not None:
+                res += ", %+.0f%% y/y" % earn_mod.eps_growth(e)
             mv = "stock %+.1f%%" % e["move"] if e.get("move") is not None else ""
             rows.append(row([(escape(e["symbol"]), C["ink"], "left"), (escape(res), _col(s), "right"), (escape(mv), _col(e.get("move")), "right")]))
             text.append("%s reported: %s %s" % (e["symbol"], res, mv))
         for e in e_ahead:
             t = earn_mod.start_time(e)
             when = "%s AEST" % _t(t) if t else "time TBC"
-            est = "EPS est. $%s" % e["eps_forecast"] if e.get("eps_forecast") else "no estimate"
+            est = "EPS est. %s" % _usd(e["eps_forecast"]) if e.get("eps_forecast") else "no estimate"
             rows.append(row([(escape(e["symbol"]), C["ink"], "left"), (escape("reports %s" % when), C["ink2"], "right"),
                              (escape(est), C["ink3"], "right")]))
             text.append("%s reports %s, %s" % (e["symbol"], when, est))

@@ -163,18 +163,18 @@ def main(argv=None):
             stage("odds", lambda: odds.update(store, log))
         if _stale(meta, "holidays_checked", now):
             def hol():
-                rows = holidays.build(now.astimezone(AEST).date(), log)
+                meta["holidays_checked"] = iso(now)  # stamped first: a crash waits a week, not 15 minutes
+                rows = holidays.build(now.astimezone(AEST).date(), log, previous=holidays.load(args.holidays))
                 holidays.save(args.holidays, rows)
-                meta["holidays_checked"] = iso(now)
                 return len(rows)
             stage("holidays", hol)
         full = _stale(meta, "earnings_full", now)
         if full or _stale(meta, "earnings_quick", now):
             def ern():
-                n = earnings.update(args.earnings, now.astimezone(AEST).date(), log, full=full)
-                meta["earnings_quick"] = iso(now)
+                meta["earnings_quick"] = iso(now)  # stamped first so a crash can't make every run rescan
                 if full:
                     meta["earnings_full"] = iso(now)
+                n = earnings.update(args.earnings, now.astimezone(AEST).date(), log, full=full, now=now)
                 return "%d changed (%s scan)" % (n, "full" if full else "recent")
             stage("earnings", ern)
 

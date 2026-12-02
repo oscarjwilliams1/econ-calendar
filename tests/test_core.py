@@ -181,6 +181,103 @@ class NewFeatures(unittest.TestCase):
         self.assertEqual(odds._bucket("Cut more than 25bps"), "cut")
         self.assertTrue(odds._matches((2026, 12, 7), dt.date(2026, 12, 8)))
 
+    def test_earnings_season_of(self):
+        from econcal.earnings import season_of
+        self.assertEqual(season_of("Sep/2026"), "Q3 2026")
+        self.assertEqual(season_of("Oct/2026"), "Q3 2026")
+        self.assertEqual(season_of("Nov/2026"), "Q4 2026")
+        self.assertEqual(season_of("Jan/2027"), "Q4 2026")
+        self.assertIsNone(season_of(""))
+
+    def test_earnings_revenue_by_date_not_column(self):
+        from econcal.earnings import parse_revenue
+        data = {"revenueTable": {"rows": [
+            {"value1": "September"},
+            {"value1": "Revenue", "value2": "$77,673(m)", "value3": "$65,585(m)", "value4": "$62,020(m)"},
+            {"value1": "EPS", "value2": "$3.72 (09/30/2025)", "value3": "$3.30 (09/30/2024)", "value4": "$2.93 (12/31/2023)"},
+            {"value1": "Dividends", "value2": "$0.83"},
+            {"value1": "December"},
+            {"value1": "Revenue", "value2": "$81,273(m)", "value3": "$69,632(m)", "value4": ""},
+            {"value1": "EPS", "value2": "$5.15 (12/31/2025)", "value3": "$3.23 (12/31/2024)", "value4": ""}]}}
+        self.assertEqual(parse_revenue(data, "Sep/2025"), (77673e6, 65585e6))
+        self.assertEqual(parse_revenue(data, "Dec/2024"), (69632e6, 62020e6))  # year-ago found by date in a shifted column
+        self.assertEqual(parse_revenue(data, "Sep/2026"), (None, None))
+
+    def test_earnings_scorecard(self):
+        from econcal.earnings import eps_growth, seasons
+        recs = {
+            "A": {"fiscal_q": "Sep/2026", "eps": "2.20", "surprise": 10.0, "eps_forecast": "2.00", "last_year_eps": "2.00", "sector": "Tech", "move": 3.0},
+            "B": {"fiscal_q": "Sep/2026", "eps": "0.90", "surprise": -10.0, "eps_forecast": "1.00", "last_year_eps": "1.00", "sector": "Tech", "move": -5.0},
+            "C": {"fiscal_q": "Sep/2026", "eps_forecast": "1.30", "last_year_eps": "1.00", "sector": "Energy"},
+            "D": {"fiscal_q": "Nov/2026", "eps_forecast": "1.00", "last_year_eps": "-0.50"},
+        }
+        self.assertIsNone(eps_growth(recs["D"]))  # no growth rate off a loss
+        q3 = next(c for c in seasons(recs) if c["key"] == "Q3 2026")
+        self.assertTrue(q3["default"])
+        self.assertEqual((q3["total"], q3["reported"], q3["beat"], q3["miss"]), (3, 2, 50, 50))
+        self.assertEqual(q3["growth"], 10.0)  # median of +10, -10 and the +30 estimate
+        self.assertEqual((q3["move_beat"], q3["move_miss"]), (3.0, -5.0))
+        self.assertEqual([s["name"] for s in q3["sectors"]], ["Tech", "Energy"])
+
+    def test_earnings_note_reads_cleanly(self):
+        from econcal.ics import earnings_note
+        e = {"uid": "X-Sep2026", "symbol": "X", "name": "X Corp", "date": "2026-10-28", "time": "post", "fiscal_q": "Sep/2026",
+             "eps": "2.20", "eps_forecast": "2.00", "surprise": 10.0, "last_year_eps": "2.00", "revenue": 11e9, "revenue_ly": 10e9,
+             "move": -1.5, "sector": "Technology", "history": [{"q": "Sep 2026", "sur": 10.0}, {"q": "Jun 2026", "sur": -2.0}]}
+        note = earnings_note(e)
+        for bit in ("Q3 2026 season", "\u25b2 EPS $2.20", "+10.0% surprise", "EPS growth +10.0% vs $2.00", "Revenue $11.0B, +10.0%",
+                    "Stock \u22121.5% next session", "Beat 1 of the last 2 quarters"):
+            self.assertIn(bit, note)
+
+    def test_asx_reads_each_years_table(self):
+        from unittest import mock
+        from econcal import holidays
+        page = ("<p>Dates for 2026</p><table><tr><td>Christmas Day</td><td>Friday 25 December</td><td>CLOSED</td></tr>"
+                "<tr><td>Last Business day before Christmas Day</td><td>Thursday 24 December</td><td>CLOSE EARLY</td></tr></table>"
+                "<p>Dates for 2027</p><table><tr><td>New Year's Day</td><td>Friday 1 January</td><td>CLOSED</td></tr>"
+                "<tr><td>Australia Day</td><td>Tuesday 26 January</td><td>CLOSED</td></tr>"
+                "<tr><td>Bad Row</td><td>Monday 2 February</td><td>CLOSED</td></tr></table>")
+        with mock.patch.object(holidays, "fetch", return_value=(holidays.ASX_PAGE, page)):
+            rows = holidays.asx(dt.date(2026, 12, 3), log=lambda *a: None)
+        got = {(d.isoformat(), k) for d, k, _ in rows}
+        self.assertEqual(got, {("2026-12-25", "closed"), ("2026-12-24", "early"), ("2027-01-01", "closed"), ("2027-01-26", "closed")})
+        self.assertIn("1:10 pm AEST", next(n for d, k, n in rows if k == "early"))
+
+    def test_holiday_source_failure_keeps_previous_rows(self):
+        from unittest import mock
+        from econcal import holidays
+        prev = [{"uid": "hol-lse-2026-12-25", "date": "2026-12-25", "region": "UK", "market": "LSE", "kind": "closed", "name": "Christmas Day", "note": ""}]
+        boom = mock.Mock(side_effect=OSError("timeout"))
+        with mock.patch.object(holidays, "uk", boom), mock.patch.object(holidays, "asx", return_value=[]), \
+                mock.patch.object(holidays, "nager", return_value=[]):
+            rows = holidays.build(dt.date(2026, 12, 3), log=lambda *a: None, previous=prev)
+        self.assertIn("hol-lse-2026-12-25", {r["uid"] for r in rows})
+
+    def test_move_waits_for_final_close(self):
+        from unittest import mock
+        from econcal import earnings
+        ny = earnings.ET
+        self.assertEqual(earnings.last_close_day(dt.datetime(2026, 12, 2, 11, 0, tzinfo=ny)), dt.date(2026, 12, 1))
+        self.assertEqual(earnings.last_close_day(dt.datetime(2026, 12, 2, 17, 0, tzinfo=ny)), dt.date(2026, 12, 2))
+        closes = [(dt.date(2026, 12, 1), 100.0), (dt.date(2026, 12, 2), 90.0)]
+        rec = {"symbol": "X", "date": "2026-12-02", "time": "pre"}
+        with mock.patch.object(earnings, "_closes", return_value=closes):
+            self.assertIsNone(earnings.reaction(rec, dt.datetime(2026, 12, 2, 11, 0, tzinfo=ny)))  # session still live
+            self.assertEqual(earnings.reaction(rec, dt.datetime(2026, 12, 2, 17, 0, tzinfo=ny)), -10.0)
+
+    def test_odds_hold_and_rounding(self):
+        from econcal import odds
+        self.assertEqual(odds._bucket("Hike 0bps"), "hold")
+        self.assertEqual(odds._bucket("Hike 50bps"), "hike")
+        self.assertEqual(odds._bucket("Cut 25bps"), "cut")
+        self.assertIsNone(odds.change_vs_yesterday({"history": [{"d": "2026-12-01", "cut": 5}, {"d": "2026-12-04", "cut": 9}]}, "cut"))
+        self.assertEqual(odds.change_vs_yesterday({"history": [{"d": "2026-12-03", "cut": 5}, {"d": "2026-12-04", "cut": 9}]}, "cut"), 4)
+
+    def test_earnings_money_rejects_junk(self):
+        from econcal import earnings
+        self.assertIsNone(earnings._money("."))
+        self.assertIsNone(earnings._money("$"))
+
     def test_earnings_money(self):
         from econcal import earnings
         self.assertEqual(earnings._money("($0.32)"), "-0.32")

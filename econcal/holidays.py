@@ -14,7 +14,7 @@ import re
 
 import requests
 
-from .sources import FetchError, fetch, html_to_text
+from .sources import fetch, html_to_text
 
 ASX_PAGE = "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
 UK_JSON = "https://www.gov.uk/bank-holidays.json"
@@ -87,18 +87,27 @@ def xetra(year):
 
 
 def asx(today, log=print):
+    """The ASX page has one table per year ("Dates for 2026", "Dates for 2027"); each row is read with
+    its own table's year and kept only if the printed weekday matches the date."""
     _, raw = fetch(ASX_PAGE)
     text = re.sub(r"\s+", " ", html_to_text(raw))
-    year_m = re.search(r"\b(20\d\d)\b", text)
-    year = int(year_m.group(1)) if year_m else today.year
-    pat = re.compile(r"([A-Z][A-Za-z’'. ()]{2,60}?)\s*\|\s*(?:Monday|Tuesday|Wednesday|Thursday|Friday)\s+(\d{1,2})\s+(%s)\s*\|\s*(CLOSED|CLOSE EARLY)"
+    pat = re.compile(r"([A-Z][A-Za-z’'. ()]{2,60}?)\s*\|\s*(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+(\d{1,2})\s+(%s)\s*\|\s*(CLOSED|CLOSE EARLY)"
                      % "|".join(MONTHS))
+    parts = re.split(r"Dates for (20\d\d)", text)
     out = []
-    for m in pat.finditer(text):
-        d = dt.date(year, MONTHS.index(m.group(3)) + 1, int(m.group(2)))
-        kind = "closed" if m.group(4) == "CLOSED" else "early"
-        name = m.group(1).strip()
-        out.append((d, kind, name + (", closes 2:10 pm AEST" if kind == "early" else "")))
+    for year, chunk in zip(parts[1::2], parts[2::2]):
+        for m in pat.finditer(chunk):
+            try:
+                d = dt.date(int(year), MONTHS.index(m.group(4)) + 1, int(m.group(3)))
+            except ValueError:
+                continue
+            if d.strftime("%A") != m.group(2):
+                log("  holidays ASX: skipped %s, weekday on the page doesn't match" % d)
+                continue
+            kind = "closed" if m.group(5) == "CLOSED" else "early"
+            name = m.group(1).strip()
+            # ASX quotes 2:10 pm Sydney; its early closes fall in December, when Sydney is on daylight time
+            out.append((d, kind, name + (", closes 1:10 pm AEST (2:10 pm Sydney)" if kind == "early" else "")))
     if not out:
         log("  holidays: ASX page had no recognisable rows")
     return out
@@ -125,11 +134,12 @@ def nager(year, country):
 MARKETS = [("US", "NYSE"), ("AU", "ASX"), ("UK", "LSE"), ("CN", "HKEX"), ("CN", "Shanghai"), ("EA", "Xetra")]
 
 
-def build(today, log=print):
-    """List of holiday dicts for today .. +400 days. Sources that fail are logged and skipped."""
+def build(today, log=print, previous=None):
+    """List of holiday dicts for today .. +400 days. A source that fails keeps its rows from `previous`
+    (the last saved list), so one timeout never wipes a market's closures."""
     hi = today + dt.timedelta(days=400)
     years = [today.year, today.year + 1]
-    rows = []
+    rows, failed = [], set()
 
     def add(region, market, items, note=""):
         for d, kind, name in items:
@@ -143,14 +153,18 @@ def build(today, log=print):
     for region, market, fn in (("AU", "ASX", lambda: asx(today, log)), ("UK", "LSE", lambda: uk(today))):
         try:
             add(region, market, fn())
-        except (FetchError, requests.RequestException, ValueError, KeyError) as e:
+        except Exception as e:
+            failed.add(market)
             log("  holidays %s: %s" % (market, e))
     for y in years:
         for market, cc, note in (("HKEX", "HK", ""), ("Shanghai", "CN", "Mainland closures often run for several days around this date; check the SSE notice.")):
             try:
                 add("CN", market, nager(y, cc), note)
-            except (requests.RequestException, ValueError, KeyError) as e:
+            except Exception as e:
+                failed.add(market)
                 log("  holidays %s %d: %s" % (market, y, e))
+    if failed and previous:
+        rows += [r for r in previous if r.get("market") in failed and r["date"] >= today.isoformat()]
     seen, out = set(), []
     for r in sorted(rows, key=lambda r: (r["date"], r["market"])):
         if r["uid"] not in seen:

@@ -132,7 +132,7 @@ Code lives in `execution/econ_calendar/` (workspace pattern: shebang, docstring 
 | Yahoo down / ticker missing | Rows show "n/a"; summary still publishes; retried next run. |
 | Forecast feed down or changed shape | Calendar keeps yearly dates without forecasts; nothing deleted; logged. |
 | Release postponed (e.g. shutdown) | Event moves to the new date, or shows "postponed". Never silently removed. |
-| 3 failed runs in a row | One email to oscarjohnwilliams@hotmail.com. |
+| 3 failed runs in a row | One email to the ALERT_TO address (a GitHub secret). |
 
 ## Testing
 

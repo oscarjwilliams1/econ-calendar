@@ -5,7 +5,7 @@
   "region": "AU",
   "market": "ASX",
   "kind": "early",
-  "name": "Last Business day before Christmas Day, closes 2:10 pm AEST",
+  "name": "Last Business day before Christmas Day, closes 1:10 pm AEST (2:10 pm Sydney)",
   "note": ""
  },
  {
@@ -104,7 +104,7 @@
   "region": "AU",
   "market": "ASX",
   "kind": "early",
-  "name": "Last Business day of the Year, closes 2:10 pm AEST",
+  "name": "Last Business day of the Year, closes 1:10 pm AEST (2:10 pm Sydney)",
   "note": ""
  },
  {
@@ -123,6 +123,15 @@
   "market": "Xetra",
   "kind": "closed",
   "name": "New Year's Eve",
+  "note": ""
+ },
+ {
+  "uid": "hol-asx-2027-01-01",
+  "date": "2027-01-01",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "closed",
+  "name": "New Year’s Day",
   "note": ""
  },
  {
@@ -180,6 +189,15 @@
   "note": ""
  },
  {
+  "uid": "hol-asx-2027-01-26",
+  "date": "2027-01-26",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "closed",
+  "name": "Australia Day",
+  "note": ""
+ },
+ {
   "uid": "hol-hkex-2027-02-08",
   "date": "2027-02-08",
   "region": "CN",
@@ -204,6 +222,15 @@
   "market": "NYSE",
   "kind": "closed",
   "name": "Washington's Birthday",
+  "note": ""
+ },
+ {
+  "uid": "hol-asx-2027-03-26",
+  "date": "2027-03-26",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "closed",
+  "name": "Good Friday",
   "note": ""
  },
  {
@@ -240,6 +267,15 @@
   "market": "Xetra",
   "kind": "closed",
   "name": "Good Friday",
+  "note": ""
+ },
+ {
+  "uid": "hol-asx-2027-03-29",
+  "date": "2027-03-29",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "closed",
+  "name": "Easter Monday",
   "note": ""
  },
  {
@@ -331,6 +367,15 @@
   "kind": "closed",
   "name": "Dragon Boat Festival",
   "note": "Mainland closures often run for several days around this date; check the SSE notice."
+ },
+ {
+  "uid": "hol-asx-2027-06-14",
+  "date": "2027-06-14",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "closed",
+  "name": "King’s Birthday",
+  "note": ""
  },
  {
   "uid": "hol-nyse-2027-06-18",
@@ -441,6 +486,15 @@
   "note": ""
  },
  {
+  "uid": "hol-asx-2027-12-24",
+  "date": "2027-12-24",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "early",
+  "name": "Last Business day before Christmas Day, closes 1:10 pm AEST (2:10 pm Sydney)",
+  "note": ""
+ },
+ {
   "uid": "hol-lse-2027-12-24",
   "date": "2027-12-24",
   "region": "UK",
@@ -468,6 +522,15 @@
   "note": ""
  },
  {
+  "uid": "hol-asx-2027-12-27",
+  "date": "2027-12-27",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "closed",
+  "name": "Christmas Day",
+  "note": ""
+ },
+ {
   "uid": "hol-hkex-2027-12-27",
   "date": "2027-12-27",
   "region": "CN",
@@ -486,12 +549,30 @@
   "note": ""
  },
  {
+  "uid": "hol-asx-2027-12-28",
+  "date": "2027-12-28",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "closed",
+  "name": "Boxing Day",
+  "note": ""
+ },
+ {
   "uid": "hol-lse-2027-12-28",
   "date": "2027-12-28",
   "region": "UK",
   "market": "LSE",
   "kind": "closed",
   "name": "Boxing Day",
+  "note": ""
+ },
+ {
+  "uid": "hol-asx-2027-12-31",
+  "date": "2027-12-31",
+  "region": "AU",
+  "market": "ASX",
+  "kind": "early",
+  "name": "Last Business day of the Year, closes 1:10 pm AEST (2:10 pm Sydney)",
   "note": ""
  },
  {

@@ -91,24 +91,66 @@ def holidays_feed(rows, stamp, site):
     return {fname: calendar(name, "Exchange closures and early closes: NYSE, ASX, LSE, HKEX, Shanghai, Xetra", evs)}
 
 
+def _pct(v):
+    return ("+" if v > 0 else "−" if v < 0 else "") + "%.1f%%" % abs(v)
+
+
+def _usd(v):
+    v = float(v)
+    return ("−$" if v < 0 else "$") + "%.2f" % abs(v)
+
+
+def _big(v):
+    return "$%.1fB" % (v / 1e9) if v >= 1e9 else "$%.0fM" % (v / 1e6)
+
+
 def earnings_note(e):
-    from .earnings import start_time, when_label
-    lines = ["%s (%s)" % (e["name"], e["symbol"]), "%s, fiscal quarter ending %s" % (when_label(e), e.get("fiscal_q") or "n/a")]
+    from .earnings import eps_growth, rev_growth, season_of, start_time, when_label
+    head = "%s (%s)" % (e["name"], e["symbol"])
+    if e.get("sector"):
+        head += "  ·  %s" % e["sector"]
     t = start_time(e)
-    if t:
-        lines.append("Expected around %s" % aest(t))
+    lines = [head, "%s%s" % (when_label(e), ", around %s" % aest(t) if t else "")]
+    q = (e.get("fiscal_q") or "").replace("/", " ")
+    sn = season_of(e.get("fiscal_q"))
+    if q:
+        lines.append("Fiscal quarter %s%s" % (q, ", counts toward the %s season" % sn if sn else ""))
     lines.append("")
-    if e.get("eps"):
+    g = eps_growth(e)
+    ly = e.get("last_year_eps")
+    if e.get("eps") is not None:
         s = e.get("surprise")
-        mark = "\u25b2 " if s and s > 0 else "\u25bc " if s and s < 0 else ""
-        lines.append("%sEPS $%s   estimate $%s%s" % (mark, e["eps"], e.get("eps_forecast") or "n/a",
-                                                      "   surprise %+.1f%%" % s if s is not None else ""))
+        mark = "▲ " if s and s > 0 else "▼ " if s and s < 0 else ""
+        lines.append("%sEPS %s   est. %s%s" % (mark, _usd(e["eps"]), _usd(e["eps_forecast"]) if e.get("eps_forecast") else "n/a",
+                                              "   (%s surprise)" % _pct(s) if s is not None else ""))
+        if g is not None:
+            lines.append("EPS growth %s vs %s a year ago" % (_pct(g), _usd(ly)))
+        rg = rev_growth(e)
+        if e.get("revenue"):
+            lines.append("Revenue %s%s" % (_big(e["revenue"]), ", %s vs a year ago" % _pct(rg) if rg is not None else ""))
         if e.get("move") is not None:
-            lines.append("Stock %+.1f%% next session" % e["move"])
+            lines.append("Stock %s %s" % (_pct(e["move"]), "next session" if e.get("time") in ("pre", "post")
+                                          else "from the close before the report day to the close after it"))
     else:
-        lines.append("EPS estimate $%s (%s analysts)" % (e.get("eps_forecast") or "n/a", e.get("n_ests") or "n/a"))
+        lines.append("EPS estimate %s%s" % (_usd(e["eps_forecast"]) if e.get("eps_forecast") else "n/a",
+                                            " (%s analysts)" % e["n_ests"] if e.get("n_ests") else ""))
+        if g is not None:
+            lines.append("Implies %s growth vs %s a year ago" % (_pct(g), _usd(ly)))
+    lines.append("")
+    if e.get("eps_low") is not None and e.get("eps_high") is not None:
+        lines.append("Analyst range %s to %s" % (_usd(e["eps_low"]), _usd(e["eps_high"])))
+    if e.get("rev_up") is not None and e.get("rev_down") is not None and e.get("eps") is None:
+        lines.append("Estimate revisions, last 4 weeks: %d up, %d down" % (e["rev_up"], e["rev_down"]))
+    hist = [h for h in (e.get("history") or []) if h.get("sur") is not None]
+    if hist:
+        beats = sum(1 for h in hist if h["sur"] > 0)
+        lines.append("Beat %d of the last %d quarters" % (beats, len(hist)))
+        lines.extend("  %s  %s  %s" % ("▲" if h["sur"] > 0 else "▼" if h["sur"] < 0 else "–", h["q"], _pct(h["sur"]))
+                     for h in hist)
     if e.get("market_cap"):
         lines.append("Market cap US$%.0fB" % (e["market_cap"] / 1e9))
+    while lines and lines[-1] == "":
+        lines.pop()
     return "\n".join(lines)
 
 

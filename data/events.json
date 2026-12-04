@@ -2946,12 +2946,14 @@
    "updated": "2026-12-03T03:53:50Z"
   },
   {
-   "attempts": 0,
-   "doc_hashes": {},
+   "attempts": 1,
+   "doc_hashes": {
+    "https://www.dol.gov/ui/data.pdf": "4357e7bdc6abeef50ef2e2d296997605ba8dfcd3"
+   },
    "event_id": "us_claims",
    "fields": [
     {
-     "actual": null,
+     "actual": "181K",
      "forecast": "192K",
      "label": "Initial claims",
      "previous": "189K",
@@ -2959,27 +2961,84 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
-   "markets": null,
-   "period": null,
+   "last_attempt": "2026-12-04T05:04:15Z",
+   "markets": {
+    "computed": "2026-12-04T05:04:15Z",
+    "rows": [
+     {
+      "d5": 0.05,
+      "d60": 0.18,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.1,
+      "d60": 0.47,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.0,
+      "d60": -0.01,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.0,
+      "d60": 3.2,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.02,
+      "d60": 0.09,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.03,
+      "d60": -0.45,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.01,
+      "d60": 0.0,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "Week ending November 28, 2026",
    "region": "US",
+   "source_kind": "news",
    "source_name": "U.S. Department of Labor",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=Initial%20Jobless%20Claims%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-03T13:30:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "US initial jobless claims fell to 181,000 for the week ending November 28, marking the lowest level since the 1960s. The stronger-than-expected labor market data showed continued resilience as layoffs remained scarce during the holiday week.",
+    "The initial claims declined by 10,000 from the previous period, outperforming forecasts and highlighting ongoing strength in employment levels across the country."
+   ],
    "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261203",
-   "updated": "2026-12-02T04:13:30Z"
+   "updated": "2026-12-04T05:04:35Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "us_ism_services",
    "fields": [
     {
-     "actual": null,
+     "actual": "55.8",
      "forecast": "54.6",
      "label": "ISM services",
      "previous": "54.5",
@@ -2987,19 +3046,77 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
-   "markets": null,
-   "period": null,
+   "last_attempt": "2026-12-04T05:04:15Z",
+   "markets": {
+    "computed": "2026-12-04T05:04:15Z",
+    "rows": [
+     {
+      "d5": 0.02,
+      "d60": 0.15,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.1,
+      "d60": 0.44,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.08,
+      "d60": 0.03,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.8,
+      "d60": 1.8,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.03,
+      "d60": -0.06,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.02,
+      "d60": -0.33,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.04,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "November 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "Institute for Supply Management (via PR Newswire)",
-   "source_url": null,
+   "source_url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
    "start": "2026-12-03T15:00:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Economic activity in the services sector expanded in November, with the headline Services PMI registering 55.8 percent. This result outperformed the forecast of 54.6 and increased by 1.3 percentage points compared to the October reading of 54.5 percent.",
+    "Among the key components, the Business Activity Index increased by 5.6 percentage points to 59.4 percent from October's reading of 53.8 percent. The New Orders Index registered 61.9 percent, which is 6 percentage points above October's figure of 55.9 percent. Meanwhile, the Employment Index contracted with a reading of 48.9 percent, marking a 2.5-percentage point drop from the 51.4 percent recorded in October. The Supplier Deliveries Index registered 52.9 percent, which is 3.8 percentage points lower than the 56.7 percent recorded in October.",
+    "Prices paid by services organizations increased in November for the 114th consecutive month, with the Prices Index registering 68.5 percent. This figure is a decrease of 4.5 percentage points from October's reading of 73 percent. Fifteen industries indicated growth in November, while three reported contraction."
+   ],
    "time_source": "feed",
    "title": "US ISM Services PMI",
    "uid": "us_ism_services-20261203",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-04T05:04:36Z"
   },
   {
    "attempts": 0,
@@ -3116,7 +3233,7 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "cut": 3,
     "hike": 2,
     "history": [
@@ -3137,6 +3254,12 @@
       "d": "2026-12-03",
       "hike": 2,
       "hold": 95
+     },
+     {
+      "cut": 3,
+      "d": "2026-12-04",
+      "hike": 2,
+      "hold": 95
      }
     ],
     "hold": 95,
@@ -3153,7 +3276,7 @@
    "time_source": "calendar",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20261208",
-   "updated": "2026-12-02T14:41:14Z"
+   "updated": "2026-12-04T05:04:37Z"
   },
   {
    "attempts": 0,
@@ -3172,7 +3295,7 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "cut": 2,
     "hike": 97,
     "history": [
@@ -3193,6 +3316,12 @@
       "d": "2026-12-03",
       "hike": 97,
       "hold": 1
+     },
+     {
+      "cut": 2,
+      "d": "2026-12-04",
+      "hike": 97,
+      "hold": 1
      }
     ],
     "hold": 1,
@@ -3209,7 +3338,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20261209",
-   "updated": "2026-12-02T14:41:13Z"
+   "updated": "2026-12-04T05:04:36Z"
   },
   {
    "attempts": 0,
@@ -3290,7 +3419,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -3307,7 +3436,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261210",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -3494,9 +3623,9 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "cut": 2,
-    "hike": 79,
+    "hike": 77,
     "history": [
      {
       "cut": 2,
@@ -3515,9 +3644,15 @@
       "d": "2026-12-03",
       "hike": 79,
       "hold": 19
+     },
+     {
+      "cut": 2,
+      "d": "2026-12-04",
+      "hike": 77,
+      "hold": 21
      }
     ],
-    "hold": 19,
+    "hold": 21,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -3531,7 +3666,7 @@
    "time_source": "calendar",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20261217",
-   "updated": "2026-12-02T14:41:14Z"
+   "updated": "2026-12-04T05:04:37Z"
   },
   {
    "attempts": 0,
@@ -3557,9 +3692,9 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "cut": 2,
-    "hike": 94,
+    "hike": 95,
     "history": [
      {
       "cut": 2,
@@ -3578,9 +3713,15 @@
       "d": "2026-12-03",
       "hike": 94,
       "hold": 4
+     },
+     {
+      "cut": 2,
+      "d": "2026-12-04",
+      "hike": 95,
+      "hold": 3
      }
     ],
-    "hold": 4,
+    "hold": 3,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisioneu"
    },
@@ -3594,7 +3735,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20261217",
-   "updated": "2026-12-03T03:53:50Z"
+   "updated": "2026-12-04T05:04:37Z"
   },
   {
    "attempts": 0,
@@ -3605,7 +3746,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -3622,7 +3763,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261217",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -3794,7 +3935,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -3811,7 +3952,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261224",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -3822,7 +3963,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -3839,7 +3980,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261231",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -3913,7 +4054,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -3930,7 +4071,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270107",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -3997,7 +4138,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -4014,7 +4155,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270114",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -4165,7 +4306,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -4182,7 +4323,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270121",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -4299,8 +4440,8 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-03",
-    "cut": 5,
+    "as_of": "2026-12-04",
+    "cut": 4,
     "hike": 63,
     "history": [
      {
@@ -4320,9 +4461,15 @@
       "d": "2026-12-03",
       "hike": 63,
       "hold": 32
+     },
+     {
+      "cut": 4,
+      "d": "2026-12-04",
+      "hike": 63,
+      "hold": 33
      }
     ],
-    "hold": 32,
+    "hold": 33,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -4336,7 +4483,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270127",
-   "updated": "2026-12-03T03:53:50Z"
+   "updated": "2026-12-04T05:04:36Z"
   },
   {
    "attempts": 0,
@@ -4375,7 +4522,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -4392,7 +4539,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270128",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -4557,7 +4704,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -4574,7 +4721,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270204",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -4641,7 +4788,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -4658,7 +4805,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270211",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -4774,7 +4921,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -4791,7 +4938,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270218",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -4900,7 +5047,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -4917,7 +5064,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270225",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -5019,7 +5166,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -5036,7 +5183,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270304",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -5047,7 +5194,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -5064,7 +5211,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270311",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -5153,9 +5300,9 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "cut": 6,
-    "hike": 63,
+    "hike": 64,
     "history": [
      {
       "cut": 6,
@@ -5174,9 +5321,15 @@
       "d": "2026-12-03",
       "hike": 63,
       "hold": 31
+     },
+     {
+      "cut": 6,
+      "d": "2026-12-04",
+      "hike": 64,
+      "hold": 30
      }
     ],
-    "hold": 31,
+    "hold": 30,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -5190,7 +5343,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270317",
-   "updated": "2026-12-03T03:53:50Z"
+   "updated": "2026-12-04T05:04:36Z"
   },
   {
    "attempts": 0,
@@ -5257,7 +5410,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -5274,7 +5427,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270318",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -5446,7 +5599,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -5463,7 +5616,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270325",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -5474,7 +5627,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -5491,7 +5644,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270401",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -5565,7 +5718,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -5582,7 +5735,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270408",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -5593,7 +5746,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -5610,7 +5763,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270415",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -5726,7 +5879,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -5743,7 +5896,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270422",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -5797,9 +5950,9 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "cut": 14,
-    "hike": 22,
+    "hike": 24,
     "history": [
      {
       "cut": 18,
@@ -5818,9 +5971,15 @@
       "d": "2026-12-03",
       "hike": 22,
       "hold": 64
+     },
+     {
+      "cut": 14,
+      "d": "2026-12-04",
+      "hike": 24,
+      "hold": 62
      }
     ],
-    "hold": 64,
+    "hold": 62,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -5834,7 +5993,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270428",
-   "updated": "2026-12-03T03:53:50Z"
+   "updated": "2026-12-04T05:04:36Z"
   },
   {
    "attempts": 0,
@@ -5936,7 +6095,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -5953,7 +6112,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270429",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -6111,7 +6270,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -6128,7 +6287,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270506",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -6139,7 +6298,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -6156,7 +6315,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270513",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -6272,7 +6431,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -6289,7 +6448,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270520",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -6335,7 +6494,7 @@
      "actual": null,
      "forecast": null,
      "label": "Initial claims",
-     "previous": null,
+     "previous": "181K",
      "previous_revised": null
     }
    ],
@@ -6352,7 +6511,7 @@
    "time_source": "estimate",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270527",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-04T05:09:45Z"
   },
   {
    "attempts": 0,
@@ -6371,9 +6530,9 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-03",
-    "cut": 10,
-    "hike": 23,
+    "as_of": "2026-12-04",
+    "cut": 9,
+    "hike": 25,
     "history": [
      {
       "cut": 11,
@@ -6392,9 +6551,15 @@
       "d": "2026-12-03",
       "hike": 23,
       "hold": 67
+     },
+     {
+      "cut": 9,
+      "d": "2026-12-04",
+      "hike": 25,
+      "hold": 66
      }
     ],
-    "hold": 67,
+    "hold": 66,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -6408,7 +6573,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2026-12-03T03:53:50Z"
+   "updated": "2026-12-04T05:04:36Z"
   },
   {
    "attempts": 0,
@@ -6847,9 +7012,9 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "cut": 11,
-    "hike": 2,
+    "hike": 3,
     "history": [
      {
       "cut": 11,
@@ -6868,9 +7033,15 @@
       "d": "2026-12-03",
       "hike": 2,
       "hold": 87
+     },
+     {
+      "cut": 11,
+      "d": "2026-12-04",
+      "hike": 3,
+      "hold": 86
      }
     ],
-    "hold": 87,
+    "hold": 86,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -6884,7 +7055,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270728",
-   "updated": "2026-12-02T14:41:13Z"
+   "updated": "2026-12-04T05:04:36Z"
   },
   {
    "attempts": 0,
@@ -7183,8 +7354,8 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-03",
-    "cut": 7,
+    "as_of": "2026-12-04",
+    "cut": 8,
     "hike": 5,
     "history": [
      {
@@ -7204,9 +7375,15 @@
       "d": "2026-12-03",
       "hike": 5,
       "hold": 88
+     },
+     {
+      "cut": 8,
+      "d": "2026-12-04",
+      "hike": 5,
+      "hold": 87
      }
     ],
-    "hold": 88,
+    "hold": 87,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -7220,7 +7397,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270915",
-   "updated": "2026-12-02T14:41:13Z"
+   "updated": "2026-12-04T05:04:36Z"
   },
   {
    "attempts": 0,
@@ -7533,7 +7710,7 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "cut": 9,
     "hike": 3,
     "history": [
@@ -7554,6 +7731,12 @@
       "d": "2026-12-03",
       "hike": 3,
       "hold": 88
+     },
+     {
+      "cut": 9,
+      "d": "2026-12-04",
+      "hike": 3,
+      "hold": 88
      }
     ],
     "hold": 88,
@@ -7570,7 +7753,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20271027",
-   "updated": "2026-12-03T03:53:50Z"
+   "updated": "2026-12-04T05:04:36Z"
   },
   {
    "attempts": 0,
@@ -8106,13 +8289,13 @@
   }
  ],
  "meta": {
-  "earnings_full": "2026-12-03T03:53:49Z",
-  "earnings_quick": "2026-12-03T03:53:49Z",
+  "earnings_full": "2026-12-04T05:04:15Z",
+  "earnings_quick": "2026-12-04T05:04:15Z",
   "failures": 0,
-  "feed_checked": "2026-12-03T03:53:50Z",
+  "feed_checked": "2026-12-04T05:04:15Z",
   "holidays_checked": "2026-11-30T17:18:54Z",
-  "odds_checked": "2026-12-03T03:53:50Z",
+  "odds_checked": "2026-12-04T05:04:37Z",
   "schedule_refreshed": "2026-11-30T17:19:09Z",
-  "site_hash": "ec89741fa738a8d735d653e60c5d0b20b1681d36dcf24be6da715bbf25aded1f"
+  "site_hash": "ca8fc9b007cd2daaa1f94c43ff39d32c09bce838fe1d69ca715a3e7deccf4742"
  }
 }

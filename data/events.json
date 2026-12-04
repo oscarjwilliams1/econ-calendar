@@ -3143,18 +3143,71 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-04T14:00:08Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-04T21:54:16Z",
+    "rows": [
+     {
+      "d5": 0.19,
+      "d60": -0.15,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.27,
+      "d60": -0.1,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.19,
+      "d60": 0.11,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -4.6,
+      "d60": -3.2,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.42,
+      "d60": -0.16,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": 1.82,
+      "d60": 2.14,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.4,
+      "d60": 0.33,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "US",
    "source_name": "U.S. Bureau of Labor Statistics",
    "source_url": null,
    "start": "2026-12-04T13:30:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "feed",
    "title": "US Non Farm Payrolls",
    "uid": "us_nfp-20261204",
-   "updated": "2026-12-04T14:00:08Z"
+   "updated": "2026-12-04T21:56:47Z"
   },
   {
    "attempts": 1,
@@ -3174,21 +3227,74 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-04T14:00:08Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-04T21:54:16Z",
+    "rows": [
+     {
+      "d5": 0.19,
+      "d60": -0.15,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.27,
+      "d60": -0.1,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.19,
+      "d60": 0.11,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -4.6,
+      "d60": -3.2,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.42,
+      "d60": -0.16,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": 1.82,
+      "d60": 2.14,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.4,
+      "d60": 0.33,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "US",
    "source_name": "U.S. Bureau of Labor Statistics",
    "source_url": null,
    "start": "2026-12-04T13:30:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "feed",
    "title": "US Unemployment Rate",
    "uid": "us_unemp-20261204",
-   "updated": "2026-12-04T14:00:10Z"
+   "updated": "2026-12-04T21:56:47Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "us_umich",
    "fields": [
@@ -3208,19 +3314,72 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
-   "markets": null,
+   "last_attempt": "2026-12-04T21:54:16Z",
+   "markets": {
+    "computed": "2026-12-04T21:54:16Z",
+    "rows": [
+     {
+      "d5": -0.12,
+      "d60": -0.32,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.26,
+      "d60": -0.51,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.02,
+      "d60": -0.12,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.6,
+      "d60": -1.6,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.01,
+      "d60": -0.04,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.12,
+      "d60": 0.19,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.03,
+      "d60": 0.03,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "US",
    "source_name": "University of Michigan Surveys of Consumers",
    "source_url": null,
    "start": "2026-12-04T15:00:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "US Michigan Consumer Sentiment",
    "uid": "us_umich-20261204",
-   "updated": "2026-12-01T06:56:24Z"
+   "updated": "2026-12-04T21:56:48Z"
   },
   {
    "attempts": 0,
@@ -3309,7 +3468,7 @@
    "odds": {
     "as_of": "2026-12-05",
     "cut": 2,
-    "hike": 97,
+    "hike": 96,
     "history": [
      {
       "cut": 2,
@@ -3338,11 +3497,11 @@
      {
       "cut": 2,
       "d": "2026-12-05",
-      "hike": 97,
-      "hold": 1
+      "hike": 96,
+      "hold": 2
      }
     ],
-    "hold": 1,
+    "hold": 2,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -3356,7 +3515,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20261209",
-   "updated": "2026-12-04T14:00:15Z"
+   "updated": "2026-12-04T21:56:48Z"
   },
   {
    "attempts": 0,
@@ -4471,8 +4630,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-05",
-    "cut": 3,
-    "hike": 60,
+    "cut": 2,
+    "hike": 59,
     "history": [
      {
       "cut": 4,
@@ -4499,13 +4658,13 @@
       "hold": 33
      },
      {
-      "cut": 3,
+      "cut": 2,
       "d": "2026-12-05",
-      "hike": 60,
-      "hold": 37
+      "hike": 59,
+      "hold": 39
      }
     ],
-    "hold": 37,
+    "hold": 39,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -4519,7 +4678,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270127",
-   "updated": "2026-12-04T14:00:15Z"
+   "updated": "2026-12-04T21:56:48Z"
   },
   {
    "attempts": 0,
@@ -5337,8 +5496,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-05",
-    "cut": 7,
-    "hike": 63,
+    "cut": 6,
+    "hike": 59,
     "history": [
      {
       "cut": 6,
@@ -5365,13 +5524,13 @@
       "hold": 30
      },
      {
-      "cut": 7,
+      "cut": 6,
       "d": "2026-12-05",
-      "hike": 63,
-      "hold": 30
+      "hike": 59,
+      "hold": 35
      }
     ],
-    "hold": 30,
+    "hold": 35,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -5385,7 +5544,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270317",
-   "updated": "2026-12-04T14:00:15Z"
+   "updated": "2026-12-04T21:56:48Z"
   },
   {
    "attempts": 0,
@@ -5993,8 +6152,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-05",
-    "cut": 14,
-    "hike": 23,
+    "cut": 13,
+    "hike": 24,
     "history": [
      {
       "cut": 18,
@@ -6021,9 +6180,9 @@
       "hold": 62
      },
      {
-      "cut": 14,
+      "cut": 13,
       "d": "2026-12-05",
-      "hike": 23,
+      "hike": 24,
       "hold": 63
      }
     ],
@@ -6041,7 +6200,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270428",
-   "updated": "2026-12-04T14:00:15Z"
+   "updated": "2026-12-04T21:56:48Z"
   },
   {
    "attempts": 0,
@@ -6579,7 +6738,7 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-05",
-    "cut": 9,
+    "cut": 12,
     "hike": 26,
     "history": [
      {
@@ -6607,13 +6766,13 @@
       "hold": 66
      },
      {
-      "cut": 9,
+      "cut": 12,
       "d": "2026-12-05",
       "hike": 26,
-      "hold": 65
+      "hold": 62
      }
     ],
-    "hold": 65,
+    "hold": 62,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -6627,7 +6786,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2026-12-04T14:00:15Z"
+   "updated": "2026-12-04T21:56:48Z"
   },
   {
    "attempts": 0,
@@ -7067,7 +7226,7 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-05",
-    "cut": 10,
+    "cut": 12,
     "hike": 3,
     "history": [
      {
@@ -7095,13 +7254,13 @@
       "hold": 86
      },
      {
-      "cut": 10,
+      "cut": 12,
       "d": "2026-12-05",
       "hike": 3,
-      "hold": 87
+      "hold": 85
      }
     ],
-    "hold": 87,
+    "hold": 85,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -7115,7 +7274,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270728",
-   "updated": "2026-12-04T14:00:15Z"
+   "updated": "2026-12-04T21:56:48Z"
   },
   {
    "attempts": 0,
@@ -7415,8 +7574,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-05",
-    "cut": 7,
-    "hike": 5,
+    "cut": 13,
+    "hike": 3,
     "history": [
      {
       "cut": 7,
@@ -7443,13 +7602,13 @@
       "hold": 87
      },
      {
-      "cut": 7,
+      "cut": 13,
       "d": "2026-12-05",
-      "hike": 5,
-      "hold": 88
+      "hike": 3,
+      "hold": 84
      }
     ],
-    "hold": 88,
+    "hold": 84,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -7463,7 +7622,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270915",
-   "updated": "2026-12-04T14:00:15Z"
+   "updated": "2026-12-04T21:56:48Z"
   },
   {
    "attempts": 0,
@@ -7777,8 +7936,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-05",
-    "cut": 9,
-    "hike": 3,
+    "cut": 13,
+    "hike": 2,
     "history": [
      {
       "cut": 8,
@@ -7805,13 +7964,13 @@
       "hold": 88
      },
      {
-      "cut": 9,
+      "cut": 13,
       "d": "2026-12-05",
-      "hike": 3,
-      "hold": 88
+      "hike": 2,
+      "hold": 85
      }
     ],
-    "hold": 88,
+    "hold": 85,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -7825,7 +7984,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20271027",
-   "updated": "2026-12-04T14:00:15Z"
+   "updated": "2026-12-04T21:56:48Z"
   },
   {
    "attempts": 0,
@@ -8362,12 +8521,12 @@
  ],
  "meta": {
   "earnings_full": "2026-12-04T05:04:15Z",
-  "earnings_quick": "2026-12-04T14:00:08Z",
+  "earnings_quick": "2026-12-04T21:54:16Z",
   "failures": 0,
-  "feed_checked": "2026-12-04T14:00:08Z",
+  "feed_checked": "2026-12-04T21:54:16Z",
   "holidays_checked": "2026-11-30T17:18:54Z",
-  "odds_checked": "2026-12-04T14:00:15Z",
+  "odds_checked": "2026-12-04T21:56:49Z",
   "schedule_refreshed": "2026-11-30T17:19:09Z",
-  "site_hash": "46102310bec7dedb4357e7e0be4db213a08d2d70c1b26e0caa633f5a77e76627"
+  "site_hash": "444907f7f1ae9def3391aec1315f7066bad29eaf79bc3f7dbbdccf242e92dbd7"
  }
 }

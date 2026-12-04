@@ -2293,7 +2293,7 @@
   "market_cap": 95649210000.0,
   "eps_forecast": "1.73",
   "n_ests": "3",
-  "updated": "2026-12-01T17:37:38Z",
+  "updated": "2026-12-04T14:00:27Z",
   "last_year_eps": "1.57",
   "sector": "Finance",
   "industry": "Commercial Banks",
@@ -2328,7 +2328,11 @@
     "est": 1.49,
     "sur": 5.37
    }
-  ]
+  ],
+  "eps": "1.84",
+  "surprise": 6.36,
+  "move_tried": true,
+  "move": 3.42
  },
  "CMCSA-Sep2026": {
   "uid": "CMCSA-Sep2026",
@@ -8701,7 +8705,7 @@
   "market_cap": 260831789000.0,
   "eps_forecast": "2.94",
   "n_ests": "4",
-  "updated": "2026-12-01T17:37:46Z",
+  "updated": "2026-12-04T14:00:27Z",
   "last_year_eps": "2.76",
   "sector": "Finance",
   "industry": "Commercial Banks",
@@ -8736,7 +8740,11 @@
     "est": 2.51,
     "sur": 9.96
    }
-  ]
+  ],
+  "eps": "2.95",
+  "surprise": 0.34,
+  "move_tried": true,
+  "move": -0.48
  },
  "SAN-Sep2026": {
   "uid": "SAN-Sep2026",
@@ -9907,7 +9915,7 @@
   "market_cap": 191584944000.0,
   "eps_forecast": "1.76",
   "n_ests": "3",
-  "updated": "2026-12-01T17:37:50Z",
+  "updated": "2026-12-04T14:00:27Z",
   "last_year_eps": "1.57",
   "sector": "Finance",
   "industry": "Commercial Banks",
@@ -9942,7 +9950,11 @@
     "est": 1.46,
     "sur": 6.85
    }
-  ]
+  ],
+  "eps": "1.74",
+  "surprise": -1.14,
+  "move_tried": true,
+  "move": -4.13
  },
  "TGT-Oct2026": {
   "uid": "TGT-Oct2026",

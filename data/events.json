@@ -3374,12 +3374,12 @@
    "source_name": "University of Michigan Surveys of Consumers",
    "source_url": null,
    "start": "2026-12-04T15:00:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "feed",
    "title": "US Michigan Consumer Sentiment",
    "uid": "us_umich-20261204",
-   "updated": "2026-12-04T21:56:48Z"
+   "updated": "2026-12-05T03:29:54Z"
   },
   {
    "attempts": 0,
@@ -8520,13 +8520,13 @@
   }
  ],
  "meta": {
-  "earnings_full": "2026-12-04T05:04:15Z",
-  "earnings_quick": "2026-12-04T21:54:16Z",
+  "earnings_full": "2026-12-05T03:29:54Z",
+  "earnings_quick": "2026-12-05T03:29:54Z",
   "failures": 0,
-  "feed_checked": "2026-12-04T21:54:16Z",
+  "feed_checked": "2026-12-05T03:29:54Z",
   "holidays_checked": "2026-11-30T17:18:54Z",
   "odds_checked": "2026-12-04T21:56:49Z",
   "schedule_refreshed": "2026-11-30T17:19:09Z",
-  "site_hash": "444907f7f1ae9def3391aec1315f7066bad29eaf79bc3f7dbbdccf242e92dbd7"
+  "site_hash": "499c514e54d9d5a781ae2f00293ec6a63e208f526d0aab4215359d726400fde9"
  }
 }

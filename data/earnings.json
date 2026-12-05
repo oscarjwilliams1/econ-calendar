@@ -261,14 +261,14 @@
   "date": "2026-12-17",
   "time": "pre",
   "fiscal_q": "Nov/2026",
-  "market_cap": 157437411000.0,
+  "market_cap": 166980092000.0,
   "eps_forecast": "3.90",
   "n_ests": "7",
   "updated": "2026-12-04T05:06:57Z",
   "last_year_eps": "3.94",
   "sector": "Consumer Discretionary",
   "industry": "Business Services",
-  "forecast_checked": "2026-12-04",
+  "forecast_checked": "2026-12-05",
   "eps_high": 3.98,
   "eps_low": 3.71,
   "rev_up": 0,
@@ -359,14 +359,14 @@
   "date": "2026-12-09",
   "time": "post",
   "fiscal_q": "Nov/2026",
-  "market_cap": 86717653000.0,
+  "market_cap": 84771652000.0,
   "eps_forecast": "5.11",
   "n_ests": "12",
   "updated": "2026-12-01T17:37:59Z",
   "last_year_eps": "4.55",
   "sector": "Technology",
   "industry": "Computer Software: Prepackaged Software",
-  "forecast_checked": "2026-12-04",
+  "forecast_checked": "2026-12-05",
   "eps_high": 5.16,
   "eps_low": 4.99,
   "rev_up": 0,
@@ -496,8 +496,8 @@
     "sur": 1.55
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "AEM-Sep2026": {
   "uid": "AEM-Sep2026",
@@ -545,8 +545,8 @@
     "sur": 5.08
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "AMAT-Oct2026": {
   "uid": "AMAT-Oct2026",
@@ -593,8 +593,8 @@
     "sur": 8.68
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": -6.22
  },
  "AMD-Sep2026": {
@@ -999,8 +999,8 @@
     "sur": 0.0
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": -17.67
  },
  "ASML-Sep2026": {
@@ -1049,8 +1049,8 @@
     "sur": -5.11
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "AVGO-Oct2026": {
   "uid": "AVGO-Oct2026",
@@ -1059,14 +1059,14 @@
   "date": "2026-12-09",
   "time": "post",
   "fiscal_q": "Oct/2026",
-  "market_cap": 1624752650000.0,
+  "market_cap": 1642510550000.0,
   "eps_forecast": "3.45",
-  "n_ests": "10",
-  "updated": "2026-12-01T17:38:03Z",
+  "n_ests": "11",
+  "updated": "2026-12-05T03:30:20Z",
   "last_year_eps": "1.61",
   "sector": "Technology",
   "industry": "Semiconductors",
-  "forecast_checked": "2026-12-04",
+  "forecast_checked": "2026-12-05",
   "eps_high": 3.52,
   "eps_low": 3.32,
   "rev_up": 0,
@@ -1196,8 +1196,8 @@
     "sur": -51.38
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "BA-Sep2026": {
   "uid": "BA-Sep2026",
@@ -1447,8 +1447,8 @@
     "sur": 0.0
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "BHP-Sep2026": {
   "uid": "BHP-Sep2026",
@@ -1457,7 +1457,7 @@
   "date": "2026-12-08",
   "time": "tbc",
   "fiscal_q": "Sep/2026",
-  "market_cap": 189398548000.0,
+  "market_cap": 192212287000.0,
   "eps_forecast": null,
   "n_ests": "1",
   "updated": "2026-12-03T03:54:14Z",
@@ -1465,7 +1465,7 @@
   "industry": "Coal Mining",
   "history_checked": "2026-12-02",
   "history": [],
-  "forecast_checked": "2026-12-04"
+  "forecast_checked": "2026-12-05"
  },
  "BKNG-Sep2026": {
   "uid": "BKNG-Sep2026",
@@ -1620,8 +1620,8 @@
   "move_tried": true,
   "move": 4.13,
   "history_tries": 1,
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 1
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 2
  },
  "BMY-Sep2026": {
   "uid": "BMY-Sep2026",
@@ -1719,8 +1719,8 @@
     "sur": 9.84
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": -2.59
  },
  "BNS-Oct2026": {
@@ -1774,8 +1774,8 @@
   "move_tried": true,
   "move": -0.06,
   "history_tries": 1,
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 1
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 2
  },
  "BNY-Sep2026": {
   "uid": "BNY-Sep2026",
@@ -1874,8 +1874,8 @@
     "sur": 5.26
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "BUD-Sep2026": {
   "uid": "BUD-Sep2026",
@@ -1923,8 +1923,8 @@
     "sur": 3.26
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "BX-Sep2026": {
   "uid": "BX-Sep2026",
@@ -2293,7 +2293,7 @@
   "market_cap": 98868994000.0,
   "eps_forecast": "1.73",
   "n_ests": "3",
-  "updated": "2026-12-04T14:00:27Z",
+  "updated": "2026-12-05T03:31:18Z",
   "last_year_eps": "1.57",
   "sector": "Finance",
   "industry": "Commercial Banks",
@@ -2302,8 +2302,14 @@
   "eps_low": 1.71,
   "rev_up": 0,
   "rev_down": 2,
-  "history_checked": "2026-12-02",
+  "history_checked": "2026-12-05",
   "history": [
+   {
+    "q": "Oct 2026",
+    "eps": 1.84,
+    "est": 1.73,
+    "sur": 6.36
+   },
    {
     "q": "Jul 2026",
     "eps": 1.96,
@@ -2321,18 +2327,15 @@
     "eps": 1.99,
     "est": 1.74,
     "sur": 14.37
-   },
-   {
-    "q": "Oct 2025",
-    "eps": 1.57,
-    "est": 1.49,
-    "sur": 5.37
    }
   ],
   "eps": "1.84",
   "surprise": 6.36,
   "move_tried": true,
-  "move": 3.42
+  "move": 3.42,
+  "history_tries": 1,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 1
  },
  "CMCSA-Sep2026": {
   "uid": "CMCSA-Sep2026",
@@ -2482,8 +2485,8 @@
     "sur": 4.2
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "CNQ-Sep2026": {
   "uid": "CNQ-Sep2026",
@@ -2530,8 +2533,8 @@
     "sur": 11.32
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": -2.2
  },
  "COF-Sep2026": {
@@ -2745,18 +2748,18 @@
   "date": "2026-12-10",
   "time": "post",
   "fiscal_q": "Nov/2026",
-  "market_cap": 483139486000.0,
-  "eps_forecast": "4.89",
+  "market_cap": 485341856000.0,
+  "eps_forecast": "4.88",
   "n_ests": "11",
-  "updated": "2026-12-01T17:38:16Z",
+  "updated": "2026-12-05T03:31:54Z",
   "last_year_eps": "4.34",
   "sector": "Consumer Discretionary",
   "industry": "Department/Specialty Retail Stores",
-  "forecast_checked": "2026-12-04",
-  "eps_high": 5.08,
+  "forecast_checked": "2026-12-05",
+  "eps_high": 5.05,
   "eps_low": 4.68,
-  "rev_up": 1,
-  "rev_down": 0,
+  "rev_up": 2,
+  "rev_down": 1,
   "history_checked": "2026-12-02",
   "history": [
    {
@@ -2887,8 +2890,8 @@
   "move_tried": true,
   "move": -4.93,
   "history_tries": 1,
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 1
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 2
  },
  "CRWD-Oct2026": {
   "uid": "CRWD-Oct2026",
@@ -2935,8 +2938,8 @@
     "sur": 20.0
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move_tried": true
  },
  "CSCO-Oct2026": {
@@ -2984,8 +2987,8 @@
     "sur": 7.32
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": -5.08
  },
  "CSX-Sep2026": {
@@ -3085,8 +3088,8 @@
     "sur": 1.68
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "CTAS-Nov2026": {
   "uid": "CTAS-Nov2026",
@@ -3095,14 +3098,14 @@
   "date": "2026-12-17",
   "time": "tbc",
   "fiscal_q": "Nov/2026",
-  "market_cap": 88805843000.0,
+  "market_cap": 86717227000.0,
   "eps_forecast": "1.36",
   "n_ests": "9",
   "updated": "2026-12-01T17:39:05Z",
   "last_year_eps": "1.21",
   "sector": "Industrials",
   "industry": "Garments and Clothing",
-  "forecast_checked": "2026-12-04",
+  "forecast_checked": "2026-12-05",
   "eps_high": 1.39,
   "eps_low": 1.34,
   "rev_up": 0,
@@ -3295,7 +3298,7 @@
   "date": "2026-11-25",
   "time": "tbc",
   "fiscal_q": "Oct/2026",
-  "market_cap": 174045905000.0,
+  "market_cap": 179513901000.0,
   "eps_forecast": "4.07",
   "n_ests": "9",
   "eps": "3.89",
@@ -3332,8 +3335,8 @@
     "sur": 26.04
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move_tried": true
  },
  "DELL-Oct2026": {
@@ -3381,8 +3384,8 @@
     "sur": 8.73
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move_tried": true
  },
  "DHR-Sep2026": {
@@ -3584,8 +3587,8 @@
     "sur": 11.54
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "ECL-Sep2026": {
   "uid": "ECL-Sep2026",
@@ -3990,8 +3993,8 @@
     "sur": 35.0
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "ETN-Sep2026": {
   "uid": "ETN-Sep2026",
@@ -4549,8 +4552,8 @@
     "sur": 6.25
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "HCA-Sep2026": {
   "uid": "HCA-Sep2026",
@@ -4648,8 +4651,8 @@
     "sur": 7.94
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": -2.84
  },
  "HLT-Sep2026": {
@@ -4749,8 +4752,8 @@
     "sur": 10.12
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "HWM-Sep2026": {
   "uid": "HWM-Sep2026",
@@ -4951,8 +4954,8 @@
     "sur": 12.0
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "INTC-Sep2026": {
   "uid": "INTC-Sep2026",
@@ -5102,8 +5105,8 @@
     "sur": -15.0
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "ITW-Sep2026": {
   "uid": "ITW-Sep2026",
@@ -5406,8 +5409,8 @@
     "sur": 0.0
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "KO-Sep2026": {
   "uid": "KO-Sep2026",
@@ -5506,8 +5509,8 @@
     "sur": -2.01
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "LIN-Sep2026": {
   "uid": "LIN-Sep2026",
@@ -5707,8 +5710,8 @@
     "sur": 1.54
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": -0.6
  },
  "LRCX-Sep2026": {
@@ -5757,8 +5760,8 @@
     "sur": 8.55
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "MA-Sep2026": {
   "uid": "MA-Sep2026",
@@ -5958,8 +5961,8 @@
     "sur": 0.32
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": 7.24
  },
  "MCO-Sep2026": {
@@ -6109,8 +6112,8 @@
     "sur": 2.26
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move_tried": true
  },
  "MELI-Sep2026": {
@@ -6260,8 +6263,8 @@
     "sur": 14.29
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": 1.28
  },
  "MMM-Sep2026": {
@@ -6628,7 +6631,7 @@
   "date": "2026-12-01",
   "time": "post",
   "fiscal_q": "Oct/2026",
-  "market_cap": 135171351000.0,
+  "market_cap": 141784138000.0,
   "eps_forecast": "0.79",
   "n_ests": "12",
   "updated": "2026-12-03T03:55:17Z",
@@ -6667,8 +6670,8 @@
   "move_tried": true,
   "move": 0.16,
   "history_tries": 1,
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 2
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 3
  },
  "MS-Sep2026": {
   "uid": "MS-Sep2026",
@@ -6767,8 +6770,8 @@
     "sur": 6.7
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "MSI-Sep2026": {
   "uid": "MSI-Sep2026",
@@ -6879,14 +6882,14 @@
   "date": "2026-12-17",
   "time": "post",
   "fiscal_q": "Nov/2026",
-  "market_cap": 815024180000.0,
+  "market_cap": 862135260000.0,
   "eps_forecast": "37.95",
   "n_ests": "8",
   "updated": "2026-12-01T17:39:18Z",
   "last_year_eps": "4.61",
   "sector": "Technology",
   "industry": "Semiconductors",
-  "forecast_checked": "2026-12-04",
+  "forecast_checked": "2026-12-05",
   "eps_high": 38.56,
   "eps_low": 37.72,
   "rev_up": 0,
@@ -6964,8 +6967,8 @@
     "sur": 6.67
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": -2.53
  },
  "NEE-Sep2026": {
@@ -7218,8 +7221,8 @@
     "sur": 43.24
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "NKE-Nov2026": {
   "uid": "NKE-Nov2026",
@@ -7228,14 +7231,14 @@
   "date": "2026-12-17",
   "time": "post",
   "fiscal_q": "Nov/2026",
-  "market_cap": 52669051000.0,
+  "market_cap": 53575090000.0,
   "eps_forecast": "0.34",
   "n_ests": "12",
   "updated": "2026-12-01T17:39:25Z",
   "last_year_eps": "0.53",
   "sector": "Consumer Discretionary",
   "industry": "Shoe Manufacturing",
-  "forecast_checked": "2026-12-04",
+  "forecast_checked": "2026-12-05",
   "eps_high": 0.39,
   "eps_low": 0.15,
   "rev_up": 1,
@@ -7415,8 +7418,8 @@
     "sur": 8.28
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": -3.32
  },
  "NVO-Sep2026": {
@@ -7465,8 +7468,8 @@
     "sur": 11.11
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "NVS-Sep2026": {
   "uid": "NVS-Sep2026",
@@ -7514,8 +7517,8 @@
     "sur": 2.01
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "ORCL-Aug2026": {
   "uid": "ORCL-Aug2026",
@@ -7563,8 +7566,8 @@
     "sur": 51.16
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "ORCL-Nov2026": {
   "uid": "ORCL-Nov2026",
@@ -7573,14 +7576,14 @@
   "date": "2026-12-14",
   "time": "post",
   "fiscal_q": "Nov/2026",
-  "market_cap": 324114252000.0,
+  "market_cap": 325626135000.0,
   "eps_forecast": "1.56",
   "n_ests": "10",
   "updated": "2026-12-01T17:38:33Z",
   "last_year_eps": "1.95",
   "sector": "Technology",
   "industry": "Computer Software: Prepackaged Software",
-  "forecast_checked": "2026-12-04",
+  "forecast_checked": "2026-12-05",
   "eps_high": 1.6,
   "eps_low": 1.51,
   "rev_up": 0,
@@ -7709,8 +7712,8 @@
     "sur": 38.78
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": 16.95
  },
  "PBR-Sep2026": {
@@ -7758,8 +7761,8 @@
     "sur": 26.32
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": -2.89
  },
  "PBR.A-Sep2026": {
@@ -7779,8 +7782,8 @@
   "move_tried": true,
   "sector": "",
   "industry": "",
-  "history_checked": "2026-12-04",
-  "history_tries": 3,
+  "history_checked": "2026-12-05",
+  "history_tries": 4,
   "move": -3.74,
   "revenue_checked": "2026-12-02",
   "revenue_tries": 1
@@ -7982,8 +7985,8 @@
     "sur": 0.53
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "PGR-Sep2026": {
   "uid": "PGR-Sep2026",
@@ -8081,8 +8084,8 @@
     "sur": 6.99
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": 0.83
  },
  "PLD-Sep2026": {
@@ -8705,7 +8708,7 @@
   "market_cap": 259479962000.0,
   "eps_forecast": "2.94",
   "n_ests": "4",
-  "updated": "2026-12-04T14:00:27Z",
+  "updated": "2026-12-05T03:31:22Z",
   "last_year_eps": "2.76",
   "sector": "Finance",
   "industry": "Commercial Banks",
@@ -8714,8 +8717,14 @@
   "eps_low": 2.87,
   "rev_up": 1,
   "rev_down": 2,
-  "history_checked": "2026-12-02",
+  "history_checked": "2026-12-05",
   "history": [
+   {
+    "q": "Oct 2026",
+    "eps": 2.95,
+    "est": 2.94,
+    "sur": 0.34
+   },
    {
     "q": "Jul 2026",
     "eps": 3.07,
@@ -8733,18 +8742,15 @@
     "eps": 2.94,
     "est": 2.81,
     "sur": 4.63
-   },
-   {
-    "q": "Oct 2025",
-    "eps": 2.76,
-    "est": 2.51,
-    "sur": 9.96
    }
   ],
   "eps": "2.95",
   "surprise": 0.34,
   "move_tried": true,
-  "move": -0.48
+  "move": -0.48,
+  "history_tries": 1,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 1
  },
  "SAN-Sep2026": {
   "uid": "SAN-Sep2026",
@@ -8792,8 +8798,8 @@
     "sur": 16.67
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "SAP-Sep2026": {
   "uid": "SAP-Sep2026",
@@ -8841,8 +8847,8 @@
     "sur": 6.78
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "SBUX-Sep2026": {
   "uid": "SBUX-Sep2026",
@@ -9043,8 +9049,8 @@
     "sur": -5.79
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "SHOP-Sep2026": {
   "uid": "SHOP-Sep2026",
@@ -9092,8 +9098,8 @@
     "sur": -7.32
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "SHW-Sep2026": {
   "uid": "SHW-Sep2026",
@@ -9179,8 +9185,8 @@
     "sur": 71.09
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "SMFG-Sep2026": {
   "uid": "SMFG-Sep2026",
@@ -9227,8 +9233,8 @@
     "sur": -60.0
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": -0.78
  },
  "SNDK-Sep2026": {
@@ -9277,8 +9283,8 @@
     "sur": 78.05
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "SNOW-Oct2026": {
   "uid": "SNOW-Oct2026",
@@ -9331,8 +9337,8 @@
   "move_tried": true,
   "move": -5.07,
   "history_tries": 1,
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 1
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 2
  },
  "SNPS-Oct2026": {
   "uid": "SNPS-Oct2026",
@@ -9341,14 +9347,14 @@
   "date": "2026-12-08",
   "time": "post",
   "fiscal_q": "Oct/2026",
-  "market_cap": 81895924000.0,
+  "market_cap": 81627628000.0,
   "eps_forecast": "3.09",
   "n_ests": "6",
   "updated": "2026-12-01T17:37:54Z",
   "last_year_eps": "1.90",
   "sector": "Technology",
   "industry": "Computer Software: Prepackaged Software",
-  "forecast_checked": "2026-12-04",
+  "forecast_checked": "2026-12-05",
   "eps_high": 3.18,
   "eps_low": 2.85,
   "rev_up": 0,
@@ -9427,8 +9433,8 @@
     "sur": 5.95
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "SO-Sep2026": {
   "uid": "SO-Sep2026",
@@ -9514,8 +9520,8 @@
     "sur": 9.09
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": 4.05
  },
  "SPCX-Sep2026": {
@@ -9551,8 +9557,8 @@
     "sur": 65.38
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "SPG-Sep2026": {
   "uid": "SPG-Sep2026",
@@ -9751,8 +9757,8 @@
     "sur": 10.69
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "SU-Sep2026": {
   "uid": "SU-Sep2026",
@@ -9800,8 +9806,8 @@
     "sur": 2.6
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "SYK-Sep2026": {
   "uid": "SYK-Sep2026",
@@ -9915,7 +9921,7 @@
   "market_cap": 183623959000.0,
   "eps_forecast": "1.76",
   "n_ests": "3",
-  "updated": "2026-12-04T14:00:27Z",
+  "updated": "2026-12-05T03:31:27Z",
   "last_year_eps": "1.57",
   "sector": "Finance",
   "industry": "Commercial Banks",
@@ -9924,8 +9930,14 @@
   "eps_low": 1.71,
   "rev_up": 0,
   "rev_down": 3,
-  "history_checked": "2026-12-02",
+  "history_checked": "2026-12-05",
   "history": [
+   {
+    "q": "Oct 2026",
+    "eps": 1.74,
+    "est": 1.76,
+    "sur": -1.14
+   },
    {
     "q": "Jul 2026",
     "eps": 1.98,
@@ -9943,18 +9955,15 @@
     "eps": 1.76,
     "est": 1.63,
     "sur": 7.98
-   },
-   {
-    "q": "Oct 2025",
-    "eps": 1.56,
-    "est": 1.46,
-    "sur": 6.85
    }
   ],
   "eps": "1.74",
   "surprise": -1.14,
   "move_tried": true,
-  "move": -4.13
+  "move": -4.13,
+  "history_tries": 1,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 1
  },
  "TGT-Oct2026": {
   "uid": "TGT-Oct2026",
@@ -10001,8 +10010,8 @@
     "sur": 12.44
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": 4.97
  },
  "TJX-Oct2026": {
@@ -10050,8 +10059,8 @@
     "sur": 3.62
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": 7.36
  },
  "TM-Sep2026": {
@@ -10099,8 +10108,8 @@
     "sur": null
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": 8.39
  },
  "TMO-Sep2026": {
@@ -10353,8 +10362,8 @@
     "sur": 11.35
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "TT-Sep2026": {
   "uid": "TT-Sep2026",
@@ -10453,8 +10462,8 @@
     "sur": -3.89
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "TXN-Sep2026": {
   "uid": "TXN-Sep2026",
@@ -10604,8 +10613,8 @@
     "sur": 48.0
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "UNH-Sep2026": {
   "uid": "UNH-Sep2026",
@@ -11061,8 +11070,8 @@
     "sur": 8.74
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  },
  "WELL-Sep2026": {
   "uid": "WELL-Sep2026",
@@ -11313,8 +11322,8 @@
     "sur": 1.37
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3,
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4,
   "move": 0.46
  },
  "XOM-Sep2026": {
@@ -11363,7 +11372,7 @@
     "sur": 1.79
    }
   ],
-  "revenue_checked": "2026-12-04",
-  "revenue_tries": 3
+  "revenue_checked": "2026-12-05",
+  "revenue_tries": 4
  }
 }

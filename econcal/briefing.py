@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Daily markets briefing email (6:30 am AEST, weekdays).
+"""Daily markets briefing email (7:30 am AEST, Monday to Saturday, after the US close).
 
 Overnight market moves, results from the last 24 hours, the day ahead in AEST, rate odds,
 big earnings and market holidays. Built only from the calendar's own data and Yahoo closes.

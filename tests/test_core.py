@@ -329,7 +329,8 @@ class NewFeatures(unittest.TestCase):
             self.assertIn("Stocks rose &lt;b&gt;today", html)  # escaped
             self.assertIn("A buys B", plain)
             _, html2, _ = briefing.render(st, [], {}, now, [("S&P 500", 6500.0, 0.4, "pct")])
-            self.assertIn("Overnight markets", html2)
+            self.assertIn("Morning briefing", html2)
+            self.assertEqual(briefing._when(dt.datetime(2026, 12, 8, 3, 30, tzinfo=dt.timezone.utc)), "Tue 8 Dec, 1:30 pm")
 
     def test_earnings_money(self):
         from econcal import earnings

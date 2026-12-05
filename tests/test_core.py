@@ -289,6 +289,48 @@ class NewFeatures(unittest.TestCase):
         gone = ics._event("u3", "2026-12-01T00:00:00Z", t, t, "Postponed", "", status="CANCELLED")
         self.assertNotIn("BEGIN:VALARM", gone)
 
+    def test_news_parse_and_paragraph_check(self):
+        from unittest import mock
+        from econcal import newsdigest
+        now = dt.datetime(2026, 12, 6, 21, 0, tzinfo=dt.timezone.utc)
+        xml = ("<rss><channel>"
+               "<item><title>Stocks close higher as yields fall - Reuters</title><pubDate>Sun, 06 Dec 2026 18:00:00 GMT</pubDate><source url='x'>Reuters</source></item>"
+               "<item><title>Stocks close higher as yields fall - Reuters</title><pubDate>Sun, 06 Dec 2026 18:05:00 GMT</pubDate><source url='x'>Reuters</source></item>"
+               "<item><title>Old story - CNBC</title><pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate><source url='x'>CNBC</source></item>"
+               "</channel></item></rss>")
+        got = newsdigest.parse_rss(xml, now)
+        self.assertEqual([(t, o) for t, o, _ in got], [("Stocks close higher as yields fall", "Reuters")])
+        snap = [("S&P 500", 6500.0, 0.45, "pct")]
+        reply = {"markets": "US stocks closed higher as yields fell; the S&P 500 added 0.45%.",
+                 "economy": "The Fed is expected to cut by 75 basis points."}  # 75 is in no headline
+        with mock.patch.object(newsdigest, "gather", return_value={"markets": got, "economy": got}), \
+                mock.patch.object(newsdigest, "ask_json", return_value=reply):
+            out = newsdigest.digest(now, snap, log=lambda *a: None)
+        by = {h: p for h, p, _, _ in out}
+        self.assertIn("0.45%", by["Markets"])
+        self.assertIsNone(by["Economy and central banks"])  # fell back to headlines
+
+    def test_news_outlet_filter(self):
+        from econcal.newsdigest import trusted
+        for ok in ("Reuters", "Yahoo Finance Singapore", "Fortune", "ABC News - Breaking News, Latest News and Videos", "Bloomberg.com"):
+            self.assertTrue(trusted(ok), ok)
+        for bad in ("Startup Fortune", "Coinpaper", "Iran International", "Afrik News", ""):
+            self.assertFalse(trusted(bad), bad)
+
+    def test_briefing_renders_news_and_survives_without_it(self):
+        from econcal import briefing
+        from econcal.store import Store
+        import tempfile, os
+        now = dt.datetime(2026, 12, 6, 21, 0, tzinfo=dt.timezone.utc)
+        news = [("Markets", "Stocks rose <b>today</b>.", [], ["Reuters"]), ("Deals and M&A", None, ["A buys B"], [])]
+        with tempfile.TemporaryDirectory() as d:
+            st = Store(os.path.join(d, "e.json"))
+            _, html, plain = briefing.render(st, [], {}, now, [("S&P 500", 6500.0, 0.4, "pct")], news)
+            self.assertIn("Stocks rose &lt;b&gt;today", html)  # escaped
+            self.assertIn("A buys B", plain)
+            _, html2, _ = briefing.render(st, [], {}, now, [("S&P 500", 6500.0, 0.4, "pct")])
+            self.assertIn("Overnight markets", html2)
+
     def test_earnings_money(self):
         from econcal import earnings
         self.assertEqual(earnings._money("($0.32)"), "-0.32")

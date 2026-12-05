@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Daily markets briefing email (7:30 am AEST, Monday to Saturday, after the US close).
 
-Overnight market moves, results from the last 24 hours, the day ahead in AEST, rate odds,
-big earnings and market holidays. Built only from the calendar's own data and Yahoo closes.
+Overnight market moves, a few paragraphs of news (markets, economy, rates and commodities,
+M&A, companies, Australia), results from the last 24 hours, the day ahead in AEST, rate odds,
+big earnings and market holidays. Built from the calendar's own data, Yahoo closes and the last day's headlines (Gemini writes the
+news paragraphs from those headlines only).
 
 Example:
   python3 -m econcal.briefing --dry-run      # writes _briefing.html, sends nothing
@@ -26,6 +28,7 @@ except ImportError:
         return False
 
 from . import earnings as earn_mod
+from . import newsdigest
 from .ics import _usd
 from . import holidays as hol_mod
 from .catalogue import BY_ID, REGIONS
@@ -114,7 +117,7 @@ def gather(store, holidays, earnings, now):
     return recent, ahead, week, decisions, hols, e_recent[:10], e_ahead[:10]
 
 
-def render(store, holidays, earnings, now, snap):
+def render(store, holidays, earnings, now, snap, news=None):
     recent, ahead, week, decisions, hols, e_recent, e_ahead = gather(store, holidays, earnings, now)
     site = site_url()
     day = now.astimezone(AEST)
@@ -147,6 +150,19 @@ def render(store, holidays, earnings, now, snap):
                          (escape(_chg(ch, unit)), _col(ch), "right")]))
         text.append("%-12s %10s  %s" % (label, _num(last, unit, label), _chg(ch, unit)))
     table(rows)
+
+    for heading, para, heads, outlets in (news or []):
+        h2(heading)
+        if para:
+            out.append('<tr><td style="padding:0 0 4px;font:400 15px/1.65 %s;color:%s">%s</td></tr>' % (font, C["ink2"], escape(para)))
+            text.append(para)
+            if outlets:
+                out.append('<tr><td style="padding:0 0 4px;font:400 12px %s;color:%s">From %s</td></tr>' % (font, C["ink3"], escape(", ".join(outlets))))
+                text.append("From " + ", ".join(outlets))
+        else:  # no paragraph for this section: show the headlines instead
+            out.append('<tr><td style="padding:0 0 4px;font:400 14px/1.6 %s;color:%s">%s</td></tr>' % (
+                font, C["ink2"], "<br>".join("&bull; " + escape(h) for h in heads)))
+            text += ["- " + h for h in heads]
 
     if recent:
         h2("Results, last 24 hours")
@@ -256,7 +272,7 @@ def render(store, holidays, earnings, now, snap):
 <tr><td style="font:600 22px %(font)s;color:%(ink)s;letter-spacing:-0.02em">Markets briefing</td></tr>
 <tr><td style="padding-top:4px;font:400 14px %(font)s;color:%(ink3)s">%(date)s, AEST</td></tr>
 %(body)s
-<tr><td style="padding:32px 0 0;font:400 12px/1.6 %(font)s;color:%(ink3)s">Full calendar: <a href="%(site)s" style="color:%(acc)s">%(site)s</a><br>Rate odds are Kalshi market prices. Not investment advice.</td></tr>
+<tr><td style="padding:32px 0 0;font:400 12px/1.6 %(font)s;color:%(ink3)s">Full calendar: <a href="%(site)s" style="color:%(acc)s">%(site)s</a><br>News paragraphs are machine-written from the last day's published headlines and may miss detail; check the outlets named. Rate odds are Kalshi market prices. Not investment advice.</td></tr>
 </table></td></tr></table></body></html>""" % dict(C, font=font, date=escape(day.strftime("%A %-d %B %Y")), body="".join(out), site=site)
     plain = "Markets briefing, %s (AEST)\n%s\n\nFull calendar: %s\n" % (day.strftime("%A %-d %B %Y"), "\n".join(text), site)
     return "Markets briefing, %s" % day.strftime("%a %-d %b"), html, plain
@@ -285,7 +301,13 @@ def main(argv=None):
     args = ap.parse_args(argv)
     load_dotenv()
     now = now_utc()
-    subject, html, plain = render(Store(args.data), hol_mod.load(args.holidays), earn_mod.load(args.earnings), now, snapshot())
+    snap = snapshot()
+    try:
+        news = newsdigest.digest(now, snap)
+    except Exception as e:  # the news is a bonus: never block the briefing
+        print("news failed: %s" % e)
+        news = []
+    subject, html, plain = render(Store(args.data), hol_mod.load(args.holidays), earn_mod.load(args.earnings), now, snap, news)
     if args.dry_run:
         with open("_briefing.html", "w") as f:
             f.write(html)

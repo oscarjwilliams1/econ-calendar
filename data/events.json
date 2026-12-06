@@ -3383,14 +3383,77 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "au_nab",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Business confidence",
+     "previous": "-15",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "NAB",
+   "source_url": null,
+   "start": "2026-12-08T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "AU NAB Business Confidence",
+   "uid": "au_nab-20261208",
+   "updated": "2026-12-06T10:08:03Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "cn_trade",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "745B",
+     "label": "Trade balance",
+     "previous": "713B",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Exports y/y",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "CN",
+   "source_name": "General Administration of Customs",
+   "source_url": null,
+   "start": "2026-12-08T03:03:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "CN Balance of Trade",
+   "uid": "cn_trade-20261208",
+   "updated": "2026-12-06T10:08:03Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "au_rba",
    "fields": [
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "4.85%",
      "label": "Cash rate",
-     "previous": null,
+     "previous": "4.85%",
      "previous_revised": null
     }
    ],
@@ -3450,10 +3513,73 @@
    "start": "2026-12-08T03:30:00Z",
    "status": "scheduled",
    "summary": [],
-   "time_source": "calendar",
+   "time_source": "feed",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20261208",
-   "updated": "2026-12-05T20:49:14Z"
+   "updated": "2026-12-06T10:08:03Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "cn_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "0.6%",
+     "label": "CPI y/y",
+     "previous": "0.7%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": "5.2%",
+     "label": "PPI y/y",
+     "previous": "5.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "CN",
+   "source_name": "National Bureau of Statistics of China",
+   "source_url": null,
+   "start": "2026-12-09T01:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "CN Inflation Rate",
+   "uid": "cn_cpi-20261209",
+   "updated": "2026-12-06T10:08:03Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_existing",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "3.67B",
+     "label": "Existing home sales",
+     "previous": "3.75M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "National Association of Realtors",
+   "source_url": null,
+   "start": "2026-12-09T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "US Existing Home Sales",
+   "uid": "us_existing-20261209",
+   "updated": "2026-12-06T10:08:03Z"
   },
   {
    "attempts": 0,
@@ -3462,9 +3588,9 @@
    "fields": [
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "4.25%",
      "label": "Fed funds rate (upper)",
-     "previous": null,
+     "previous": "4.00%",
      "previous_revised": null
     }
    ],
@@ -3524,10 +3650,10 @@
    "start": "2026-12-09T19:00:00Z",
    "status": "scheduled",
    "summary": [],
-   "time_source": "calendar",
+   "time_source": "feed",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20261209",
-   "updated": "2026-12-05T20:49:14Z"
+   "updated": "2026-12-06T10:08:03Z"
   },
   {
    "attempts": 0,
@@ -3552,10 +3678,10 @@
    "start": "2026-12-09T19:30:00Z",
    "status": "scheduled",
    "summary": [],
-   "time_source": "calendar",
+   "time_source": "feed",
    "title": "US Fed Press Conference",
    "uid": "us_fed_presser-20261209",
-   "updated": "2026-11-30T04:25:06Z"
+   "updated": "2026-12-06T10:08:03Z"
   },
   {
    "attempts": 0,
@@ -3564,23 +3690,23 @@
    "fields": [
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "-0.1%",
      "label": "CPI m/m",
      "previous": "0.4%",
      "previous_revised": null
     },
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "0.2%",
      "label": "Core CPI m/m",
      "previous": "0.3%",
      "previous_revised": null
     },
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "3.7%",
      "label": "CPI y/y",
-     "previous": null,
+     "previous": "3.7%",
      "previous_revised": null
     }
    ],
@@ -3594,10 +3720,10 @@
    "start": "2026-12-10T13:30:00Z",
    "status": "scheduled",
    "summary": [],
-   "time_source": "calendar",
+   "time_source": "feed",
    "title": "US Inflation Rate (CPI)",
    "uid": "us_cpi-20261210",
-   "updated": "2026-12-01T08:06:36Z"
+   "updated": "2026-12-06T10:08:03Z"
   },
   {
    "attempts": 0,
@@ -3606,7 +3732,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "193K",
      "label": "Initial claims",
      "previous": "181K",
      "previous_revised": null
@@ -3622,10 +3748,10 @@
    "start": "2026-12-10T13:30:00Z",
    "status": "scheduled",
    "summary": [],
-   "time_source": "estimate",
+   "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261210",
-   "updated": "2026-12-04T05:09:45Z"
+   "updated": "2026-12-06T10:08:03Z"
   },
   {
    "attempts": 0,
@@ -3634,9 +3760,9 @@
    "fields": [
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "0.1%",
      "label": "GDP m/m",
-     "previous": null,
+     "previous": "0.2%",
      "previous_revised": null
     }
    ],
@@ -3650,10 +3776,10 @@
    "start": "2026-12-11T07:00:00Z",
    "status": "scheduled",
    "summary": [],
-   "time_source": "calendar",
+   "time_source": "feed",
    "title": "GB GDP MoM",
    "uid": "uk_gdp-20261211",
-   "updated": "2026-11-30T04:21:26Z"
+   "updated": "2026-12-06T10:08:03Z"
   },
   {
    "attempts": 0,
@@ -3814,7 +3940,7 @@
    "odds": {
     "as_of": "2026-12-06",
     "cut": 2,
-    "hike": 78,
+    "hike": 79,
     "history": [
      {
       "cut": 2,
@@ -3849,11 +3975,11 @@
      {
       "cut": 2,
       "d": "2026-12-06",
-      "hike": 78,
-      "hold": 20
+      "hike": 79,
+      "hold": 19
      }
     ],
-    "hold": 20,
+    "hold": 19,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -3867,7 +3993,7 @@
    "time_source": "calendar",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20261217",
-   "updated": "2026-12-05T20:49:14Z"
+   "updated": "2026-12-06T10:08:03Z"
   },
   {
    "attempts": 0,
@@ -6188,7 +6314,7 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-06",
-    "cut": 13,
+    "cut": 14,
     "hike": 24,
     "history": [
      {
@@ -6222,13 +6348,13 @@
       "hold": 63
      },
      {
-      "cut": 13,
+      "cut": 14,
       "d": "2026-12-06",
       "hike": 24,
-      "hold": 63
+      "hold": 62
      }
     ],
-    "hold": 63,
+    "hold": 62,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -6242,7 +6368,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270428",
-   "updated": "2026-12-05T20:49:14Z"
+   "updated": "2026-12-06T10:08:03Z"
   },
   {
    "attempts": 0,
@@ -6780,7 +6906,7 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-06",
-    "cut": 11,
+    "cut": 12,
     "hike": 27,
     "history": [
      {
@@ -6814,13 +6940,13 @@
       "hold": 62
      },
      {
-      "cut": 11,
+      "cut": 12,
       "d": "2026-12-06",
       "hike": 27,
-      "hold": 62
+      "hold": 61
      }
     ],
-    "hold": 62,
+    "hold": 61,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -6834,7 +6960,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2026-12-05T20:49:14Z"
+   "updated": "2026-12-06T10:08:03Z"
   },
   {
    "attempts": 0,
@@ -7274,7 +7400,7 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-06",
-    "cut": 12,
+    "cut": 9,
     "hike": 3,
     "history": [
      {
@@ -7308,13 +7434,13 @@
       "hold": 85
      },
      {
-      "cut": 12,
+      "cut": 9,
       "d": "2026-12-06",
       "hike": 3,
-      "hold": 85
+      "hold": 88
      }
     ],
-    "hold": 85,
+    "hold": 88,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -7328,7 +7454,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270728",
-   "updated": "2026-12-05T20:49:14Z"
+   "updated": "2026-12-06T10:08:03Z"
   },
   {
    "attempts": 0,
@@ -7996,7 +8122,7 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-06",
-    "cut": 9,
+    "cut": 11,
     "hike": 2,
     "history": [
      {
@@ -8030,13 +8156,13 @@
       "hold": 82
      },
      {
-      "cut": 9,
+      "cut": 11,
       "d": "2026-12-06",
       "hike": 2,
-      "hold": 89
+      "hold": 87
      }
     ],
-    "hold": 89,
+    "hold": 87,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -8050,7 +8176,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20271027",
-   "updated": "2026-12-05T20:49:14Z"
+   "updated": "2026-12-06T10:08:03Z"
   },
   {
    "attempts": 0,
@@ -8587,12 +8713,12 @@
  ],
  "meta": {
   "earnings_full": "2026-12-06T01:55:37Z",
-  "earnings_quick": "2026-12-06T01:55:37Z",
+  "earnings_quick": "2026-12-06T10:08:03Z",
   "failures": 0,
-  "feed_checked": "2026-12-06T01:55:37Z",
+  "feed_checked": "2026-12-06T10:08:03Z",
   "holidays_checked": "2026-11-30T17:18:54Z",
-  "odds_checked": "2026-12-05T20:49:14Z",
+  "odds_checked": "2026-12-06T10:08:03Z",
   "schedule_refreshed": "2026-11-30T17:19:09Z",
-  "site_hash": "dbb676c8949c193baf833efb7ba144dfcbcf79e81c41c86e1396dc182a6b0231"
+  "site_hash": "9953e5de0bcdb4db94ec2cb4746d9cbafc455e49aa60711dcccbef5efdc387b7"
  }
 }

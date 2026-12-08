@@ -3472,19 +3472,19 @@
    "updated": "2026-12-08T01:55:55Z"
   },
   {
-   "attempts": 5,
+   "attempts": 6,
    "doc_hashes": {},
    "event_id": "cn_trade",
    "fields": [
     {
-     "actual": null,
+     "actual": "1.16T",
      "forecast": "810B",
      "label": "Trade balance",
      "previous": "713B",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "30.2%",
      "forecast": null,
      "label": "Exports y/y",
      "previous": null,
@@ -3492,7 +3492,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-08T04:28:02Z",
+   "last_attempt": "2026-12-08T05:18:51Z",
    "markets": {
     "computed": "2026-12-08T03:36:51Z",
     "rows": [
@@ -3526,17 +3526,21 @@
      }
     ]
    },
-   "period": null,
+   "period": "November 2026",
    "region": "CN",
+   "source_kind": "news",
    "source_name": "General Administration of Customs",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=China%20exports%20imports%20trade%20surplus%20december%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-08T02:30:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "China reported its trade surplus reached a notable $1.16 trillion as international demand remained robust. Exports saw a significant boost, jumping 30.2% in November.",
+    "The latest customs figures highlight sustained momentum in Chinese manufacturing shipments, driving the trade surplus higher despite varying global trade pressures."
+   ],
    "time_source": "feed",
    "title": "CN Balance of Trade",
    "uid": "cn_trade-20261208",
-   "updated": "2026-12-08T03:37:24Z"
+   "updated": "2026-12-08T05:18:52Z"
   },
   {
    "attempts": 1,
@@ -9082,6 +9086,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-08T04:45:14Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "080d71f787c66bd6f1f662913c52a24d350862a22adb2bf1bb72cd3c585505cc"
+  "site_hash": "8d1cf6d23190efc7d28778f48e48e0b77f267e72307ba367f28c18c60cfb6299"
  }
 }

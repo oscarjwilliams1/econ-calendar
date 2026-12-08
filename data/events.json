@@ -3553,7 +3553,39 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-08T03:45:59Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-08T04:36:21Z",
+    "rows": [
+     {
+      "d5": 0.03,
+      "d60": -0.14,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.06,
+      "d60": 0.15,
+      "label": "ASX 200",
+      "symbol": "^AXJO",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.03,
+      "d60": 0.06,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.06,
+      "d60": -0.38,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     }
+    ]
+   },
    "odds": {
     "as_of": "2026-12-08",
     "cut": 2,
@@ -3627,7 +3659,7 @@
    "time_source": "feed",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20261208",
-   "updated": "2026-12-08T03:46:01Z"
+   "updated": "2026-12-08T04:36:21Z"
   },
   {
    "attempts": 0,
@@ -9050,6 +9082,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-07T22:41:01Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "e2adc4cea7a4c4f9be5c59cc70bfb3707f264e29bef7f1282755ae27d933dab5"
+  "site_hash": "4ea8072b2496788aa6b4876937fc276d9e65a1ca7611dc15472af7f88bcb8a8b"
  }
 }

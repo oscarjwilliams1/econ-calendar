@@ -3472,7 +3472,7 @@
    "updated": "2026-12-08T01:55:55Z"
   },
   {
-   "attempts": 3,
+   "attempts": 4,
    "doc_hashes": {},
    "event_id": "cn_trade",
    "fields": [
@@ -3492,7 +3492,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-08T03:28:27Z",
+   "last_attempt": "2026-12-08T03:54:35Z",
    "markets": {
     "computed": "2026-12-08T03:36:51Z",
     "rows": [
@@ -9046,7 +9046,7 @@
   "earnings_full": "2026-12-07T22:40:47Z",
   "earnings_quick": "2026-12-08T01:55:55Z",
   "failures": 0,
-  "feed_checked": "2026-12-08T02:54:59Z",
+  "feed_checked": "2026-12-08T03:54:35Z",
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-07T22:41:01Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",

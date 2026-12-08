@@ -653,12 +653,12 @@
    "source_name": "Westpac",
    "source_url": null,
    "start": "2026-11-09T23:30:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "calendar",
    "title": "AU Westpac Consumer Confidence",
    "uid": "au_westpac-20261110",
-   "updated": "2026-11-30T04:31:56Z"
+   "updated": "2026-12-08T01:55:55Z"
   },
   {
    "attempts": 1,
@@ -1928,12 +1928,12 @@
    "source_name": "People's Bank of China",
    "source_url": null,
    "start": "2026-11-20T01:00:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "calendar",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20261120",
-   "updated": "2026-11-30T04:31:56Z"
+   "updated": "2026-12-08T01:55:55Z"
   },
   {
    "attempts": 1,
@@ -3426,7 +3426,39 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-08T01:50:49Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-08T01:55:55Z",
+    "rows": [
+     {
+      "d5": -0.05,
+      "d60": -0.11,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.09,
+      "d60": 0.08,
+      "label": "ASX 200",
+      "symbol": "^AXJO",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.02,
+      "d60": 0.01,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.19,
+      "d60": -0.19,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "AU",
    "source_name": "NAB",
@@ -3437,7 +3469,7 @@
    "time_source": "feed",
    "title": "AU NAB Business Confidence",
    "uid": "au_nab-20261208",
-   "updated": "2026-12-08T01:50:06Z"
+   "updated": "2026-12-08T01:55:55Z"
   },
   {
    "attempts": 0,
@@ -8975,12 +9007,12 @@
  ],
  "meta": {
   "earnings_full": "2026-12-07T22:40:47Z",
-  "earnings_quick": "2026-12-07T22:40:47Z",
+  "earnings_quick": "2026-12-08T01:55:55Z",
   "failures": 0,
-  "feed_checked": "2026-12-07T22:41:01Z",
+  "feed_checked": "2026-12-08T01:55:55Z",
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-07T22:41:01Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "fe0a2514d787333d042e84d7228c49f2b76d75b338200abbd770b378895bb55a"
+  "site_hash": "ca6ed72ae2ccc060891d7fe1e5493e74bc373d3d30aca681713248296a8e664c"
  }
 }

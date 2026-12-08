@@ -3412,7 +3412,7 @@
    "updated": "2026-12-08T01:55:31Z"
   },
   {
-   "attempts": 5,
+   "attempts": 6,
    "doc_hashes": {},
    "event_id": "au_nab",
    "fields": [
@@ -3425,7 +3425,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-08T02:46:27Z",
+   "last_attempt": "2026-12-08T03:36:51Z",
    "markets": {
     "computed": "2026-12-08T01:55:55Z",
     "rows": [
@@ -3493,7 +3493,39 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-08T03:28:27Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-08T03:36:51Z",
+    "rows": [
+     {
+      "d5": 0.02,
+      "d60": 0.06,
+      "label": "USD/CNH",
+      "symbol": "CNH=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.07,
+      "d60": 0.11,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.16,
+      "d60": 0.26,
+      "label": "Hang Seng",
+      "symbol": "^HSI",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.17,
+      "d60": -0.25,
+      "label": "Copper",
+      "symbol": "HG=F",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "CN",
    "source_name": "General Administration of Customs",
@@ -3504,7 +3536,7 @@
    "time_source": "feed",
    "title": "CN Balance of Trade",
    "uid": "cn_trade-20261208",
-   "updated": "2026-12-08T02:54:59Z"
+   "updated": "2026-12-08T03:37:24Z"
   },
   {
    "attempts": 0,
@@ -9013,6 +9045,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-07T22:41:01Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "2decad4cc5721f3beebd7e1046bb8b3cf5aafac2cf662e115eb358af3241957a"
+  "site_hash": "7736750c0725c62205988dbb2452d59d655c4cc0c0fb1fd68a9112e456a228a9"
  }
 }

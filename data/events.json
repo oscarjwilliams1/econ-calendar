@@ -3745,7 +3745,7 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "cut": 2,
     "hike": 97,
     "history": [
@@ -3796,6 +3796,12 @@
       "d": "2026-12-08",
       "hike": 97,
       "hold": 1
+     },
+     {
+      "cut": 2,
+      "d": "2026-12-09",
+      "hike": 97,
+      "hold": 1
      }
     ],
     "hold": 1,
@@ -3812,7 +3818,7 @@
    "time_source": "feed",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20261209",
-   "updated": "2026-12-08T10:53:06Z"
+   "updated": "2026-12-08T16:53:30Z"
   },
   {
    "attempts": 0,
@@ -4097,9 +4103,9 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "cut": 2,
-    "hike": 81,
+    "hike": 82,
     "history": [
      {
       "cut": 2,
@@ -4148,9 +4154,15 @@
       "d": "2026-12-08",
       "hike": 81,
       "hold": 17
+     },
+     {
+      "cut": 2,
+      "d": "2026-12-09",
+      "hike": 82,
+      "hold": 16
      }
     ],
-    "hold": 17,
+    "hold": 16,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -4164,7 +4176,7 @@
    "time_source": "calendar",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20261217",
-   "updated": "2026-12-07T22:41:01Z"
+   "updated": "2026-12-08T16:53:30Z"
   },
   {
    "attempts": 0,
@@ -4190,9 +4202,9 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "cut": 2,
-    "hike": 96,
+    "hike": 95,
     "history": [
      {
       "cut": 2,
@@ -4241,9 +4253,15 @@
       "d": "2026-12-08",
       "hike": 96,
       "hold": 2
+     },
+     {
+      "cut": 2,
+      "d": "2026-12-09",
+      "hike": 95,
+      "hold": 3
      }
     ],
-    "hold": 2,
+    "hold": 3,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisioneu"
    },
@@ -4257,7 +4275,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20261217",
-   "updated": "2026-12-08T10:53:06Z"
+   "updated": "2026-12-08T16:53:31Z"
   },
   {
    "attempts": 0,
@@ -4962,7 +4980,7 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "cut": 2,
     "hike": 57,
     "history": [
@@ -5013,6 +5031,12 @@
       "d": "2026-12-08",
       "hike": 57,
       "hold": 41
+     },
+     {
+      "cut": 2,
+      "d": "2026-12-09",
+      "hike": 57,
+      "hold": 41
      }
     ],
     "hold": 41,
@@ -5029,7 +5053,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270127",
-   "updated": "2026-12-08T10:53:06Z"
+   "updated": "2026-12-08T16:53:30Z"
   },
   {
    "attempts": 0,
@@ -5314,18 +5338,24 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "cut": 12,
-    "hike": 14,
+    "hike": 17,
     "history": [
      {
       "cut": 12,
       "d": "2026-12-08",
       "hike": 14,
       "hold": 74
+     },
+     {
+      "cut": 12,
+      "d": "2026-12-09",
+      "hike": 17,
+      "hold": 71
      }
     ],
-    "hold": 74,
+    "hold": 71,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionaustralia"
    },
@@ -5339,7 +5369,7 @@
    "time_source": "calendar",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20270209",
-   "updated": "2026-12-08T10:53:06Z"
+   "updated": "2026-12-08T16:53:30Z"
   },
   {
    "attempts": 0,
@@ -5890,9 +5920,9 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-08",
-    "cut": 8,
-    "hike": 58,
+    "as_of": "2026-12-09",
+    "cut": 9,
+    "hike": 57,
     "history": [
      {
       "cut": 6,
@@ -5941,6 +5971,12 @@
       "d": "2026-12-08",
       "hike": 58,
       "hold": 34
+     },
+     {
+      "cut": 9,
+      "d": "2026-12-09",
+      "hike": 57,
+      "hold": 34
      }
     ],
     "hold": 34,
@@ -5957,7 +5993,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270317",
-   "updated": "2026-12-08T10:53:06Z"
+   "updated": "2026-12-08T16:53:30Z"
   },
   {
    "attempts": 0,
@@ -6564,7 +6600,7 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "cut": 15,
     "hike": 22,
     "history": [
@@ -6615,6 +6651,12 @@
       "d": "2026-12-08",
       "hike": 22,
       "hold": 63
+     },
+     {
+      "cut": 15,
+      "d": "2026-12-09",
+      "hike": 22,
+      "hold": 63
      }
     ],
     "hold": 63,
@@ -6631,7 +6673,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270428",
-   "updated": "2026-12-07T22:41:01Z"
+   "updated": "2026-12-08T16:53:30Z"
   },
   {
    "attempts": 0,
@@ -7196,9 +7238,9 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "cut": 17,
-    "hike": 25,
+    "hike": 26,
     "history": [
      {
       "cut": 11,
@@ -7247,9 +7289,15 @@
       "d": "2026-12-08",
       "hike": 25,
       "hold": 58
+     },
+     {
+      "cut": 17,
+      "d": "2026-12-09",
+      "hike": 26,
+      "hold": 57
      }
     ],
-    "hold": 58,
+    "hold": 57,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -7263,7 +7311,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2026-12-08T10:53:06Z"
+   "updated": "2026-12-08T16:53:30Z"
   },
   {
    "attempts": 0,
@@ -7702,9 +7750,9 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-08",
-    "cut": 11,
-    "hike": 5,
+    "as_of": "2026-12-09",
+    "cut": 13,
+    "hike": 3,
     "history": [
      {
       "cut": 11,
@@ -7753,6 +7801,12 @@
       "d": "2026-12-08",
       "hike": 5,
       "hold": 84
+     },
+     {
+      "cut": 13,
+      "d": "2026-12-09",
+      "hike": 3,
+      "hold": 84
      }
     ],
     "hold": 84,
@@ -7769,7 +7823,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270728",
-   "updated": "2026-12-08T10:53:06Z"
+   "updated": "2026-12-08T16:53:30Z"
   },
   {
    "attempts": 0,
@@ -8096,8 +8150,8 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-08",
-    "cut": 13,
+    "as_of": "2026-12-09",
+    "cut": 14,
     "hike": 4,
     "history": [
      {
@@ -8147,9 +8201,15 @@
       "d": "2026-12-08",
       "hike": 4,
       "hold": 83
+     },
+     {
+      "cut": 14,
+      "d": "2026-12-09",
+      "hike": 4,
+      "hold": 82
      }
     ],
-    "hold": 83,
+    "hold": 82,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -8163,7 +8223,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270915",
-   "updated": "2026-12-08T04:45:14Z"
+   "updated": "2026-12-08T16:53:30Z"
   },
   {
    "attempts": 0,
@@ -8476,9 +8536,9 @@
    "last_attempt": null,
    "markets": null,
    "odds": {
-    "as_of": "2026-12-08",
-    "cut": 8,
-    "hike": 3,
+    "as_of": "2026-12-09",
+    "cut": 7,
+    "hike": 2,
     "history": [
      {
       "cut": 8,
@@ -8527,9 +8587,15 @@
       "d": "2026-12-08",
       "hike": 3,
       "hold": 89
+     },
+     {
+      "cut": 7,
+      "d": "2026-12-09",
+      "hike": 2,
+      "hold": 91
      }
     ],
-    "hold": 89,
+    "hold": 91,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -8543,7 +8609,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20271027",
-   "updated": "2026-12-08T10:53:06Z"
+   "updated": "2026-12-08T16:53:30Z"
   },
   {
    "attempts": 0,
@@ -9084,8 +9150,8 @@
   "failures": 0,
   "feed_checked": "2026-12-08T16:36:20Z",
   "holidays_checked": "2026-12-07T22:40:47Z",
-  "odds_checked": "2026-12-08T10:53:06Z",
+  "odds_checked": "2026-12-08T16:53:31Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "7f62ee9d2549f63c32748195d8d71deb9e9e1b8dca9e4087a7baae8196ccde83"
+  "site_hash": "ab3a56a6b021652ed4a76323864b03c4c7e5f85d00c3b3b8ebca2f44be863e8b"
  }
 }

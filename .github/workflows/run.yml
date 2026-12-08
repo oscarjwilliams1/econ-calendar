@@ -1,7 +1,12 @@
 name: update-calendar
 
-# Only runs on a timer or by hand from the Actions tab. No pull_request trigger, so
-# nobody outside can run this workflow or read its secrets from a fork.
+# Only runs on a timer, by hand from the Actions tab, or by its own previous run. No
+# pull_request trigger, so nobody outside can run this workflow or read its secrets from a fork.
+#
+# GitHub runs frequent schedules late or not at all (in practice every 8 to 9 hours here),
+# so each run starts the next one about 8 minutes after it finishes ("next" job below).
+# The cron stays as a backstop that restarts the chain if it ever breaks. Set the repository
+# variable CHAIN to "off" to stop the chain.
 on:
   schedule:
     - cron: "7,22,37,52 * * * *"
@@ -73,3 +78,18 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  next:
+    needs: [update, deploy]
+    if: always() && vars.CHAIN != 'off'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      actions: write   # start the next run of this workflow
+    steps:
+      - name: Wait, then start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 480
+          gh workflow run run.yml -R "$GITHUB_REPOSITORY" --ref main

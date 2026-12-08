@@ -332,6 +332,48 @@ class NewFeatures(unittest.TestCase):
             self.assertIn("Morning briefing", html2)
             self.assertEqual(briefing._when(dt.datetime(2026, 12, 8, 3, 30, tzinfo=dt.timezone.utc)), "Tue 8 Dec, 1:30 pm")
 
+    def test_release_not_given_up_after_one_try(self):
+        from unittest import mock
+        from econcal import resolve
+        from econcal.store import Store
+        import tempfile, os
+        with tempfile.TemporaryDirectory() as d:
+            st = Store(os.path.join(d, "e.json"))
+            st.upsert_schedule("us_nfp", dt.datetime(2026, 12, 4, 13, 30, tzinfo=dt.timezone.utc), "calendar")
+            rec = st.sorted()[0]
+            rec.update(status="unconfirmed", attempts=1, last_attempt="2026-12-04T14:00:00Z")
+            now = dt.datetime(2026, 12, 5, 6, 0, tzinfo=dt.timezone.utc)  # well past the 6 h settle window
+            with mock.patch.object(resolve, "resolve_one", return_value=False) as r1:
+                resolve.run(st, now, log=lambda *a: None)
+            self.assertEqual(r1.call_count, 1)  # tried again
+            self.assertEqual(rec["status"], "pending")
+            rec["attempts"] = resolve.MIN_TRIES
+            resolve.run(st, now, log=lambda *a: None)
+            self.assertEqual(rec["status"], "unconfirmed")  # now it has had a fair go
+            rec.update(status="pending", attempts=1)
+            with mock.patch.object(resolve, "resolve_one", return_value=False) as r2:
+                resolve.run(st, dt.datetime(2026, 12, 20, tzinfo=dt.timezone.utc), log=lambda *a: None)
+            self.assertEqual(r2.call_count, 0)  # far too old: stop
+            self.assertEqual(rec["status"], "unconfirmed")
+
+    def test_summary_may_quote_our_forecast(self):
+        from econcal import resolve
+        from econcal.catalogue import BY_ID
+        from econcal.store import Store
+        import tempfile, os
+        with tempfile.TemporaryDirectory() as d:
+            st = Store(os.path.join(d, "e.json"))
+            st.upsert_schedule("us_umich", dt.datetime(2026, 12, 4, 15, 0, tzinfo=dt.timezone.utc), "calendar")
+            rec = st.sorted()[0]
+            rec["fields"][0]["forecast"] = "53.4"
+            src = "Consumer sentiment rose to 55.7 in December from 51.0 in November. Year-ahead inflation expectations fell to 3.5% from 4.3%."
+            labels = [f["label"] for f in rec["fields"]]
+            ans = {"is_this_release": True, "fields": [{"label": labels[0], "actual": "55.7"}, {"label": labels[1], "actual": "3.5%"}],
+                   "paragraphs": ["Sentiment rose to 55.7, beating the forecast of 53.4.", "Analysts had seen 60.2 as possible."]}
+            self.assertTrue(resolve._apply(rec, BY_ID["us_umich"], ans, "official", "https://x", src, st))
+            self.assertEqual(rec["status"], "confirmed")
+            self.assertEqual(rec["summary"], ["Sentiment rose to 55.7, beating the forecast of 53.4."])  # 60.2 paragraph dropped
+
     def test_earnings_money(self):
         from econcal import earnings
         self.assertEqual(earnings._money("($0.32)"), "-0.32")

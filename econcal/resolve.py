@@ -15,6 +15,8 @@ WAIT_MIN = 8                     # minutes after release before the first look
 BACKOFF = [0, 10, 15, 20, 30, 45, 60]  # minutes between attempts
 NEWS_AFTER_MIN = 120             # news is only consulted this long after the release
 RUN_BUDGET_S = 600               # stop picking up new releases after this many seconds
+MIN_TRIES = 4                    # never call a release "unconfirmed" before this many real attempts
+GIVE_UP = dt.timedelta(days=5)   # ...but stop trying this long after the settle window
 NUM = re.compile(r"-?\d+(?:[.,]\d+)?")
 FALLING = re.compile(r"\b(fell|fall|falls|falling|declin\w*|decreas\w*|down|contract\w*|minus|negative|dropped|drop|slipped|shrank|deficit)\b", re.I)
 HELD = re.compile(r"\b(unchanged|held|hold|holds|kept|keep|keeps|maintain\w*|leave|left|steady)\b[^.]{0,60}"
@@ -149,9 +151,13 @@ def _apply(rec, ev, ans, origin, url, check_text, store):
     head = rec["fields"][0]["label"]
     if ev["kind"] != "text" and not accepted[head][0]:
         return False
+    # The summary may quote the source and the forecasts/previous values we gave it (they come from
+    # our own data). A paragraph with any other number is dropped; the verified figures stand anyway.
+    known = check_text + "\n" + "\n".join("%s %s" % (f.get("forecast") or "", f.get("previous") or "") for f in rec["fields"])
     paras = [str(p).strip() for p in (ans.get("paragraphs") or []) if str(p).strip()]
-    if not paras or not _summary_ok(paras, check_text):
-        return False
+    paras = [p for p in paras if _summary_ok([p], known)]
+    if not paras and ev["kind"] == "text":
+        return False  # a speech or minutes with nothing checkable to say is not a result
     for f in rec["fields"]:
         actual, prev_rev, prev = accepted[f["label"]]
         f["actual"] = actual
@@ -255,17 +261,24 @@ def run(store, now=None, log=print, max_calls=25, backfill=False):
         ev = BY_ID.get(rec["event_id"])
         if ev is None:
             continue
+        start = parse_iso(rec["start"])
+        settled = start + dt.timedelta(hours=ev["settle_hours"])
+        too_old = now > settled + GIVE_UP
+        if rec["status"] == "unconfirmed" and rec["attempts"] < MIN_TRIES and not too_old:
+            rec["status"] = "pending"  # given up on too early (e.g. the scheduler skipped runs): keep trying
+            store.touch(rec)
         news_upgrade = rec["status"] == "confirmed" and rec.get("source_kind") == "news" and "news" not in ev["src"]
         if rec["status"] not in ("scheduled", "pending") and not news_upgrade:
             continue
-        start = parse_iso(rec["start"])
-        past_settle = now > start + dt.timedelta(hours=ev["settle_hours"])
+        past_settle = now > settled
         if past_settle and not (backfill and rec["attempts"] == 0):
             if news_upgrade:
                 continue
-            if rec["attempts"] > 0:  # gave it a fair go: say so rather than guess
-                rec["status"] = "unconfirmed"
+            if rec["attempts"] > 0 and (rec["attempts"] >= MIN_TRIES or too_old):
+                rec["status"] = "unconfirmed"  # gave it a fair go: say so rather than guess
                 store.touch(rec)
+                continue
+            if too_old:
                 continue
         if not _due(rec, now):
             continue

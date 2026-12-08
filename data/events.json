@@ -537,8 +537,9 @@
    "updated": "2026-11-30T04:30:21Z"
   },
   {
-   "attempts": 1,
+   "attempts": 3,
    "doc_hash": null,
+   "doc_hashes": {},
    "event_id": "au_westpac",
    "fields": [
     {
@@ -550,7 +551,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-11-30T04:24:58Z",
+   "last_attempt": "2026-12-08T01:55:10Z",
    "markets": {
     "computed": "2026-11-30T04:24:58Z",
     "rows": [
@@ -652,7 +653,7 @@
    "source_name": "Westpac",
    "source_url": null,
    "start": "2026-11-09T23:30:00Z",
-   "status": "unconfirmed",
+   "status": "pending",
    "summary": [],
    "time_source": "calendar",
    "title": "AU Westpac Consumer Confidence",
@@ -1783,8 +1784,9 @@
    "updated": "2026-11-30T04:30:48Z"
   },
   {
-   "attempts": 1,
+   "attempts": 3,
    "doc_hash": null,
+   "doc_hashes": {},
    "event_id": "cn_lpr",
    "fields": [
     {
@@ -1803,7 +1805,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-11-30T04:24:58Z",
+   "last_attempt": "2026-12-08T01:55:10Z",
    "markets": {
     "computed": "2026-11-30T04:24:58Z",
     "rows": [
@@ -1926,7 +1928,7 @@
    "source_name": "People's Bank of China",
    "source_url": null,
    "start": "2026-11-20T01:00:00Z",
-   "status": "unconfirmed",
+   "status": "pending",
    "summary": [],
    "time_source": "calendar",
    "title": "CN Loan Prime Rate",
@@ -2348,12 +2350,12 @@
    "updated": "2026-11-30T04:31:01Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hash": null,
    "event_id": "cn_rd_pmi",
    "fields": [
     {
-     "actual": null,
+     "actual": "51.6",
      "forecast": "51.4",
      "label": "Manufacturing PMI",
      "previous": "52.0",
@@ -2361,7 +2363,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-01T06:56:24Z",
+   "last_attempt": "2026-12-08T01:52:36Z",
    "markets": {
     "computed": "2026-12-01T06:56:24Z",
     "rows": [
@@ -2479,17 +2481,21 @@
      }
     ]
    },
-   "period": null,
+   "period": "November 2026",
    "region": "CN",
+   "source_kind": "news",
    "source_name": "S&P Global / RatingDog",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=RatingDog%20China%20manufacturing%20PMI%20december%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-01T01:45:00Z",
-   "status": "unconfirmed",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "China's manufacturing sector continued its expansion streak into the twelfth consecutive month, though growth momentum slowed to a three-month low in November. The RatingDog Manufacturing PMI fell to 51.6 as new orders and export sales lost momentum, signaling that underlying domestic challenges persist.",
+    "While factory activity expanded at its slowest pace in three months, the private PMI gauge still indicates ongoing economic growth. Slower expansion was primarily driven by easing export orders and moderating momentum across regional factories."
+   ],
    "time_source": "feed",
    "title": "CN RatingDog Manufacturing PMI",
    "uid": "cn_rd_pmi-20261201",
-   "updated": "2026-12-01T08:07:16Z"
+   "updated": "2026-12-08T01:52:43Z"
   },
   {
    "attempts": 1,
@@ -2627,19 +2633,20 @@
    "updated": "2026-12-02T04:13:40Z"
   },
   {
-   "attempts": 1,
+   "attempts": 3,
    "doc_hash": null,
+   "doc_hashes": {},
    "event_id": "us_ism_mfg",
    "fields": [
     {
-     "actual": null,
+     "actual": "55.4",
      "forecast": "55.0",
      "label": "ISM manufacturing",
      "previous": "55.5",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "70.2",
      "forecast": "71.4",
      "label": "Prices paid",
      "previous": "75.2",
@@ -2647,7 +2654,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-02T04:13:30Z",
+   "last_attempt": "2026-12-08T01:55:10Z",
    "markets": {
     "computed": "2026-12-02T04:13:30Z",
     "rows": [
@@ -2702,17 +2709,22 @@
      }
     ]
    },
-   "period": null,
+   "period": "November 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "Institute for Supply Management (via PR Newswire)",
-   "source_url": null,
+   "source_url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
    "start": "2026-12-01T15:00:00Z",
-   "status": "unconfirmed",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Economic activity in the manufacturing sector continued to expand in November, with the Manufacturing PMI registering 55.4 percent. This headline result is 0.1 percentage point lower than the October reading of 55.5 percent, coming in slightly above the forecasted 55.0 percent and reflecting growth for the 11th consecutive month.",
+    "Among the key components, the New Orders Index rose to 56.9 percent from 55.5 percent in October, while the Production Index slowed to 54.8 percent compared to 59.0 percent previously. Meanwhile, the Prices Index decreased by 5 percentage points to register at 70.2 percent, down from 75.2 percent in the prior month, though raw materials prices continued to increase.",
+    "Sector details indicated that five of the six largest manufacturing industries experienced growth in November. These expanding industries included Transportation Equipment, Computer and Electronic Products, Machinery, Chemical Products, and Food, Beverage and Tobacco Products."
+   ],
    "time_source": "feed",
    "title": "US ISM Manufacturing PMI",
    "uid": "us_ism_mfg-20261201",
-   "updated": "2026-12-02T14:41:12Z"
+   "updated": "2026-12-08T01:55:20Z"
   },
   {
    "attempts": 1,
@@ -2865,20 +2877,20 @@
    "updated": "2026-12-02T04:13:41Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hashes": {},
    "event_id": "us_adp",
    "fields": [
     {
-     "actual": null,
+     "actual": "76K",
      "forecast": "80K",
      "label": "ADP employment",
      "previous": "86K",
-     "previous_revised": null
+     "previous_revised": "67K"
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-02T14:41:12Z",
+   "last_attempt": "2026-12-08T01:52:36Z",
    "markets": {
     "computed": "2026-12-02T14:41:12Z",
     "rows": [
@@ -2933,17 +2945,21 @@
      }
     ]
    },
-   "period": null,
+   "period": "November 2026",
    "region": "US",
+   "source_kind": "news",
    "source_name": "ADP",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=ADP%20private%20payrolls%20report%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-02T13:15:00Z",
-   "status": "unconfirmed",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Private-sector employment increased by 76,000 jobs in November, coming in slightly below expectations as the labor market showed signs of softening. October data experienced a downward revision, with previous figures cut to 67,000.",
+    "The softer employment figures pointed to a cooling labor market, prompting reactions across financial markets as investors watched the economic data unfold ahead of upcoming policy decisions."
+   ],
    "time_source": "feed",
    "title": "US ADP Employment Change",
    "uid": "us_adp-20261202",
-   "updated": "2026-12-03T03:53:50Z"
+   "updated": "2026-12-08T01:54:28Z"
   },
   {
    "attempts": 1,
@@ -3119,7 +3135,7 @@
    "updated": "2026-12-04T05:04:36Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.bls.gov/news.release/empsit.nr0.htm": "6701a62f32050f2b36928562fac8080c00e28e9b"
@@ -3127,11 +3143,11 @@
    "event_id": "us_nfp",
    "fields": [
     {
-     "actual": null,
+     "actual": "-6K",
      "forecast": "92K",
      "label": "Non-farm payrolls",
      "previous": "165K",
-     "previous_revised": null
+     "previous_revised": "-78K"
     },
     {
      "actual": null,
@@ -3142,7 +3158,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-04T14:00:08Z",
+   "last_attempt": "2026-12-08T01:49:48Z",
    "markets": {
     "computed": "2026-12-04T21:54:16Z",
     "rows": [
@@ -3197,20 +3213,24 @@
      }
     ]
    },
-   "period": null,
+   "period": "November 2026",
    "region": "US",
+   "source_kind": "news",
    "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=Non%20Farm%20Payrolls%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-04T13:30:00Z",
-   "status": "unconfirmed",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The US labor market experienced a surprising downturn in November, with non-farm payrolls registering a decline of 6,000 jobs. This unexpected drop was compounded by downward revisions to earlier job gains totaling 78,000, clouding the economic picture as market participants look ahead to the upcoming Federal Reserve rate decision.",
+    "Despite the contraction in payroll growth, analysts noted that the labor market is not entirely unraveling. The unexpected jobs loss has led to varying interpretations, with observers emphasizing that the November decline should not be overinterpreted while gold gains on a softer rates outlook."
+   ],
    "time_source": "feed",
    "title": "US Non Farm Payrolls",
    "uid": "us_nfp-20261204",
-   "updated": "2026-12-04T21:56:47Z"
+   "updated": "2026-12-08T01:49:51Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.bls.gov/news.release/empsit.nr0.htm": "6701a62f32050f2b36928562fac8080c00e28e9b"
@@ -3218,7 +3238,7 @@
    "event_id": "us_unemp",
    "fields": [
     {
-     "actual": null,
+     "actual": "4.0%",
      "forecast": "4.1%",
      "label": "Unemployment rate",
      "previous": "4.1%",
@@ -3226,7 +3246,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-04T14:00:08Z",
+   "last_attempt": "2026-12-08T01:49:48Z",
    "markets": {
     "computed": "2026-12-04T21:54:16Z",
     "rows": [
@@ -3281,32 +3301,37 @@
      }
     ]
    },
-   "period": null,
+   "period": "November 2026",
    "region": "US",
+   "source_kind": "news",
    "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=Unemployment%20Rate%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-04T13:30:00Z",
-   "status": "unconfirmed",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The United States labor market experienced an unexpected downturn in November, shedding 6,000 jobs. Despite the surprise job losses, the national unemployment rate managed to edge downward, moving from the previous month's level.",
+    "The unexpected drop in employment clouded the economic picture for the Federal Reserve. Nevertheless, the headline unemployment rate fell slightly to 4.0% amid a shifting labor landscape."
+   ],
    "time_source": "feed",
    "title": "US Unemployment Rate",
    "uid": "us_unemp-20261204",
-   "updated": "2026-12-04T21:56:47Z"
+   "updated": "2026-12-08T01:49:59Z"
   },
   {
-   "attempts": 1,
+   "attempts": 5,
    "doc_hash": null,
+   "doc_hashes": {},
    "event_id": "us_umich",
    "fields": [
     {
-     "actual": null,
+     "actual": "55.7",
      "forecast": "53.4",
      "label": "Consumer sentiment",
      "previous": "51.0",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "3.5%",
      "forecast": null,
      "label": "1y inflation expectations",
      "previous": "4.3%",
@@ -3314,7 +3339,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-04T21:54:16Z",
+   "last_attempt": "2026-12-08T01:55:28Z",
    "markets": {
     "computed": "2026-12-04T21:54:16Z",
     "rows": [
@@ -3369,20 +3394,25 @@
      }
     ]
    },
-   "period": null,
+   "period": "December 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "University of Michigan Surveys of Consumers",
-   "source_url": null,
+   "source_url": "https://www.sca.isr.umich.edu/",
    "start": "2026-12-04T15:00:00Z",
-   "status": "unconfirmed",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The preliminary Index of Consumer Sentiment rose to 55.7 in December, coming in above the 51.5 recorded in November. Sentiment lifted for the second consecutive month, showing gains across various income, education, wealth, and geographic groups.",
+    "The sub-indices showed mixed movements within the broader report. Current economic conditions inched up to 50.8 from 49.4 in November. Meanwhile, the index of consumer expectations increased more notably to 58.8 compared with 52.9 in the prior month.",
+    "Year-ahead inflation expectations ticked down to 3.5% from 3.7% in the previous month. Consumers continue to indicate that inflation rather than unemployment will cause greater hardship over the next one or two years."
+   ],
    "time_source": "feed",
    "title": "US Michigan Consumer Sentiment",
    "uid": "us_umich-20261204",
-   "updated": "2026-12-05T03:29:54Z"
+   "updated": "2026-12-08T01:55:31Z"
   },
   {
-   "attempts": 0,
+   "attempts": 3,
    "doc_hashes": {},
    "event_id": "au_nab",
    "fields": [
@@ -3395,19 +3425,19 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-08T01:50:49Z",
    "markets": null,
    "period": null,
    "region": "AU",
    "source_name": "NAB",
    "source_url": null,
    "start": "2026-12-08T00:30:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "AU NAB Business Confidence",
    "uid": "au_nab-20261208",
-   "updated": "2026-12-06T10:08:03Z"
+   "updated": "2026-12-08T01:50:06Z"
   },
   {
    "attempts": 0,

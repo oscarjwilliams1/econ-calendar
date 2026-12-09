@@ -3735,12 +3735,12 @@
    "updated": "2026-12-09T07:30:56Z"
   },
   {
-   "attempts": 5,
+   "attempts": 6,
    "doc_hashes": {},
    "event_id": "us_existing",
    "fields": [
     {
-     "actual": null,
+     "actual": "3.49M",
      "forecast": "3.65M",
      "label": "Existing home sales",
      "previous": "3.75M",
@@ -3748,7 +3748,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-09T16:43:45Z",
+   "last_attempt": "2026-12-09T17:34:53Z",
    "markets": {
     "computed": "2026-12-09T16:09:31Z",
     "rows": [
@@ -3803,17 +3803,21 @@
      }
     ]
    },
-   "period": null,
+   "period": "November 2026",
    "region": "US",
+   "source_kind": "news",
    "source_name": "National Association of Realtors",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=NAR%20existing-home%20sales%20december%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-09T15:00:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Existing home sales dropped to a seasonally adjusted annual rate of 3.49 million in November, hitting a new cycle low. This decline brought sales down significantly compared to the prior period.",
+    "The sharp decrease was driven by surging mortgage rates that sidelined potential buyers and constrained market activity, continuing the downward pressure on housing transactions."
+   ],
    "time_source": "feed",
    "title": "US Existing Home Sales",
    "uid": "us_existing-20261209",
-   "updated": "2026-12-09T16:35:03Z"
+   "updated": "2026-12-09T17:35:01Z"
   },
   {
    "attempts": 0,
@@ -9301,10 +9305,10 @@
   "earnings_full": "2026-12-09T14:47:48Z",
   "earnings_quick": "2026-12-09T16:52:09Z",
   "failures": 0,
-  "feed_checked": "2026-12-09T16:35:03Z",
+  "feed_checked": "2026-12-09T17:34:54Z",
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-09T17:01:06Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "19f739bb4863520aad90529c660c0d8f4d2f6d61f2b0bbfd64ab11fbafb031b4"
+  "site_hash": "648b1917cb654352f6554dd8d572c605e3da216edeb196f9944dab42d0e67dd7"
  }
 }

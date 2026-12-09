@@ -3820,7 +3820,7 @@
    "updated": "2026-12-09T17:35:01Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": "814efa5ed528bcd84e08073032c8f36c976765c6"
@@ -3836,7 +3836,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-09T19:08:50Z",
+   "last_attempt": "2026-12-09T19:25:56Z",
    "markets": null,
    "odds": {
     "as_of": "2026-12-10",

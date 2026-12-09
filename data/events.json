@@ -3735,7 +3735,7 @@
    "updated": "2026-12-09T07:30:56Z"
   },
   {
-   "attempts": 3,
+   "attempts": 4,
    "doc_hashes": {},
    "event_id": "us_existing",
    "fields": [
@@ -3748,8 +3748,61 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-09T15:44:15Z",
-   "markets": null,
+   "last_attempt": "2026-12-09T16:09:31Z",
+   "markets": {
+    "computed": "2026-12-09T16:09:31Z",
+    "rows": [
+     {
+      "d5": -0.05,
+      "d60": -0.27,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.06,
+      "d60": -0.02,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.07,
+      "d60": -0.36,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.6,
+      "d60": -0.8,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.03,
+      "d60": -0.06,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.04,
+      "d60": 0.14,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.05,
+      "d60": 0.12,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "US",
    "source_name": "National Association of Realtors",
@@ -3760,7 +3813,7 @@
    "time_source": "feed",
    "title": "US Existing Home Sales",
    "uid": "us_existing-20261209",
-   "updated": "2026-12-09T15:10:14Z"
+   "updated": "2026-12-09T16:09:32Z"
   },
   {
    "attempts": 0,
@@ -9186,6 +9239,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-09T10:52:31Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "d8351d5005a862945f225bbdc96eb96a65e64b76e5d319dbf714a721670e40a1"
+  "site_hash": "a8570cace68998d7b65253d9f564ef56c59376cf4f54110c1d396ac9a964b6d1"
  }
 }

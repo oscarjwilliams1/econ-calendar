@@ -3820,8 +3820,11 @@
    "updated": "2026-12-09T17:35:01Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
+   "doc_hashes": {
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": "814efa5ed528bcd84e08073032c8f36c976765c6"
+   },
    "event_id": "us_fed_rate",
    "fields": [
     {
@@ -3833,7 +3836,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
+   "last_attempt": "2026-12-09T19:08:50Z",
    "markets": null,
    "odds": {
     "as_of": "2026-12-10",
@@ -3910,12 +3913,12 @@
    "source_name": "Federal Reserve",
    "source_url": null,
    "start": "2026-12-09T19:00:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20261209",
-   "updated": "2026-12-09T17:01:06Z"
+   "updated": "2026-12-09T19:08:50Z"
   },
   {
    "attempts": 0,
@@ -9309,6 +9312,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-09T17:01:06Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "648b1917cb654352f6554dd8d572c605e3da216edeb196f9944dab42d0e67dd7"
+  "site_hash": "1a2acea17d098b8ac2956a5b9b517bfe023fffc9d7c3038052dad1b13fc52d92"
  }
 }

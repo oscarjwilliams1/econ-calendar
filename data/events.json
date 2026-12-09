@@ -3974,7 +3974,7 @@
    "updated": "2026-12-09T20:08:01Z"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "doc_hash": null,
    "event_id": "us_fed_presser",
    "fields": [
@@ -3987,7 +3987,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-09T19:59:38Z",
+   "last_attempt": "2026-12-09T20:16:39Z",
    "markets": null,
    "period": null,
    "region": "US",

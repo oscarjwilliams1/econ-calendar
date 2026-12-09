@@ -3820,7 +3820,7 @@
    "updated": "2026-12-09T17:35:01Z"
   },
   {
-   "attempts": 5,
+   "attempts": 6,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": "814efa5ed528bcd84e08073032c8f36c976765c6"
@@ -3836,7 +3836,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-09T20:41:36Z",
+   "last_attempt": "2026-12-09T21:33:06Z",
    "markets": {
     "computed": "2026-12-09T20:08:00Z",
     "rows": [
@@ -9417,7 +9417,7 @@
   "earnings_full": "2026-12-09T14:47:48Z",
   "earnings_quick": "2026-12-09T21:07:04Z",
   "failures": 0,
-  "feed_checked": "2026-12-09T20:33:14Z",
+  "feed_checked": "2026-12-09T21:33:06Z",
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-09T17:01:06Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",

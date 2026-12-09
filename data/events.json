@@ -3820,7 +3820,7 @@
    "updated": "2026-12-09T17:35:01Z"
   },
   {
-   "attempts": 3,
+   "attempts": 4,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": "814efa5ed528bcd84e08073032c8f36c976765c6"
@@ -3836,8 +3836,61 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-09T19:42:42Z",
-   "markets": null,
+   "last_attempt": "2026-12-09T20:08:00Z",
+   "markets": {
+    "computed": "2026-12-09T20:08:00Z",
+    "rows": [
+     {
+      "d5": -0.29,
+      "d60": -0.35,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.29,
+      "d60": -0.32,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.38,
+      "d60": -0.39,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 2.0,
+      "d60": -3.2,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.29,
+      "d60": -0.06,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.92,
+      "d60": -0.03,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.37,
+      "d60": -0.06,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "odds": {
     "as_of": "2026-12-10",
     "cut": 2,
@@ -3918,7 +3971,7 @@
    "time_source": "feed",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20261209",
-   "updated": "2026-12-09T19:08:50Z"
+   "updated": "2026-12-09T20:08:01Z"
   },
   {
    "attempts": 2,
@@ -9312,6 +9365,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-09T17:01:06Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "ec9665940e2bdf2554bfdf6f3a319ba47b46f43ec8d1e444b5f06a9f209a1801"
+  "site_hash": "a100d7f8408bc72a1b348da0e12bc8b2c18d1b66b29229c4c92bf0bb8669f9c9"
  }
 }

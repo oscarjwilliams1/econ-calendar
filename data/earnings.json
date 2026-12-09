@@ -9478,7 +9478,7 @@
   "market_cap": 80450978000.0,
   "eps_forecast": "3.09",
   "n_ests": "6",
-  "updated": "2026-12-09T14:49:18Z",
+  "updated": "2026-12-09T23:14:11Z",
   "last_year_eps": "1.90",
   "sector": "Technology",
   "industry": "Computer Software: Prepackaged Software",
@@ -9519,7 +9519,8 @@
   "move_tried": true,
   "history_tries": 1,
   "revenue_checked": "2026-12-10",
-  "revenue_tries": 1
+  "revenue_tries": 1,
+  "move": 8.94
  },
  "SNY-Sep2026": {
   "uid": "SNY-Sep2026",

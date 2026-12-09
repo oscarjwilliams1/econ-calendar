@@ -1465,7 +1465,9 @@
   "industry": "Coal Mining",
   "history_checked": "2026-12-02",
   "history": [],
-  "forecast_checked": "2026-12-08"
+  "forecast_checked": "2026-12-08",
+  "eps": null,
+  "surprise": null
  },
  "BKNG-Sep2026": {
   "uid": "BKNG-Sep2026",
@@ -9434,7 +9436,7 @@
   "market_cap": 76635496000.0,
   "eps_forecast": "3.09",
   "n_ests": "6",
-  "updated": "2026-12-01T17:37:54Z",
+  "updated": "2026-12-09T06:57:04Z",
   "last_year_eps": "1.90",
   "sector": "Technology",
   "industry": "Computer Software: Prepackaged Software",
@@ -9469,7 +9471,10 @@
     "est": 1.44,
     "sur": 31.94
    }
-  ]
+  ],
+  "eps": "1.90",
+  "surprise": null,
+  "move_tried": true
  },
  "SNY-Sep2026": {
   "uid": "SNY-Sep2026",

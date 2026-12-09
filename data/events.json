@@ -3741,7 +3741,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": "3.65B",
+     "forecast": "3.65M",
      "label": "Existing home sales",
      "previous": "3.75M",
      "previous_revised": null
@@ -3813,7 +3813,7 @@
    "time_source": "feed",
    "title": "US Existing Home Sales",
    "uid": "us_existing-20261209",
-   "updated": "2026-12-09T16:09:32Z"
+   "updated": "2026-12-09T16:35:03Z"
   },
   {
    "attempts": 0,
@@ -9235,10 +9235,10 @@
   "earnings_full": "2026-12-09T14:47:48Z",
   "earnings_quick": "2026-12-09T14:47:48Z",
   "failures": 0,
-  "feed_checked": "2026-12-09T15:35:54Z",
+  "feed_checked": "2026-12-09T16:35:03Z",
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-09T10:52:31Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "a8570cace68998d7b65253d9f564ef56c59376cf4f54110c1d396ac9a964b6d1"
+  "site_hash": "fd4abe11fa0ba401eab9ece000e32a1515203d567f96dcd4b625c519063c7425"
  }
 }

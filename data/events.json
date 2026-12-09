@@ -3727,12 +3727,12 @@
    "source_name": "National Bureau of Statistics of China",
    "source_url": null,
    "start": "2026-12-09T01:30:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "feed",
    "title": "CN Inflation Rate",
    "uid": "cn_cpi-20261209",
-   "updated": "2026-12-09T04:50:26Z"
+   "updated": "2026-12-09T07:30:56Z"
   },
   {
    "attempts": 0,
@@ -9186,6 +9186,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-09T04:50:26Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "e9a7a0d14077ae4701b5616c45cc6810d1057661b35bbf1420510c2ded7826a9"
+  "site_hash": "1bb5fd289e1e2bbbaf62362471838e71591f873ba6862a633e17d22ac2ce7110"
  }
 }

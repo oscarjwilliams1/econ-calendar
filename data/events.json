@@ -3974,7 +3974,7 @@
    "updated": "2026-12-09T20:08:01Z"
   },
   {
-   "attempts": 4,
+   "attempts": 5,
    "doc_hash": null,
    "event_id": "us_fed_presser",
    "fields": [
@@ -3987,7 +3987,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-09T20:41:36Z",
+   "last_attempt": "2026-12-09T21:15:50Z",
    "markets": {
     "computed": "2026-12-09T20:41:36Z",
     "rows": [
@@ -4042,17 +4042,20 @@
      }
     ]
    },
-   "period": null,
+   "period": "December 9, 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "Federal Reserve",
-   "source_url": null,
+   "source_url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
    "start": "2026-12-09T19:30:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Looking at the economic projections, the median participant expects real GDP to rise by 2.9 percent this year and 2.5 percent next year. Total PCE inflation is projected at 3.7 percent this year before falling to 2.4 percent next year, while the unemployment rate is anticipated to end this year at 4.1 percent and next year at 4.2 percent. The median participant projects the appropriate federal funds rate to rise to 4.6 percent at the end of next year."
+   ],
    "time_source": "feed",
    "title": "US Fed Press Conference",
    "uid": "us_fed_presser-20261209",
-   "updated": "2026-12-09T20:41:37Z"
+   "updated": "2026-12-09T21:15:57Z"
   },
   {
    "attempts": 0,
@@ -9418,6 +9421,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-09T17:01:06Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "24494fe52492194be6c32519fd8562ea1d695789ce84772bd9b8d2b2b882f75e"
+  "site_hash": "1bf116c89ad6a10ef772075a0d9d09a5aa13b1a7757e3a8257e5200d7550db67"
  }
 }

@@ -3666,7 +3666,7 @@
    "updated": "2026-12-08T04:36:21Z"
   },
   {
-   "attempts": 5,
+   "attempts": 6,
    "doc_hashes": {
     "https://www.stats.gov.cn/english/PressRelease/202611/t20261111_1965808.html": "3472a629cc9e20f91970fcbe30388a1e088c97d2"
    },
@@ -3688,7 +3688,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-09T06:22:56Z",
+   "last_attempt": "2026-12-09T07:14:08Z",
    "markets": {
     "computed": "2026-12-09T04:50:18Z",
     "rows": [

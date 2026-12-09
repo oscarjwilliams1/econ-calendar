@@ -3820,7 +3820,7 @@
    "updated": "2026-12-09T17:35:01Z"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": "814efa5ed528bcd84e08073032c8f36c976765c6"
@@ -3836,7 +3836,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-09T19:25:56Z",
+   "last_attempt": "2026-12-09T19:42:42Z",
    "markets": null,
    "odds": {
     "as_of": "2026-12-10",
@@ -3921,7 +3921,7 @@
    "updated": "2026-12-09T19:08:50Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "us_fed_presser",
    "fields": [
@@ -3934,19 +3934,19 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
+   "last_attempt": "2026-12-09T19:42:42Z",
    "markets": null,
    "period": null,
    "region": "US",
    "source_name": "Federal Reserve",
    "source_url": null,
    "start": "2026-12-09T19:30:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "US Fed Press Conference",
    "uid": "us_fed_presser-20261209",
-   "updated": "2026-12-06T10:08:03Z"
+   "updated": "2026-12-09T19:42:42Z"
   },
   {
    "attempts": 0,
@@ -9312,6 +9312,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-09T17:01:06Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "1a2acea17d098b8ac2956a5b9b517bfe023fffc9d7c3038052dad1b13fc52d92"
+  "site_hash": "ec9665940e2bdf2554bfdf6f3a319ba47b46f43ec8d1e444b5f06a9f209a1801"
  }
 }

@@ -3820,7 +3820,7 @@
    "updated": "2026-12-09T17:35:01Z"
   },
   {
-   "attempts": 4,
+   "attempts": 5,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": "814efa5ed528bcd84e08073032c8f36c976765c6"
@@ -3836,7 +3836,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-09T20:08:00Z",
+   "last_attempt": "2026-12-09T20:41:36Z",
    "markets": {
     "computed": "2026-12-09T20:08:00Z",
     "rows": [
@@ -3974,7 +3974,7 @@
    "updated": "2026-12-09T20:08:01Z"
   },
   {
-   "attempts": 3,
+   "attempts": 4,
    "doc_hash": null,
    "event_id": "us_fed_presser",
    "fields": [
@@ -3987,8 +3987,61 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-09T20:16:39Z",
-   "markets": null,
+   "last_attempt": "2026-12-09T20:41:36Z",
+   "markets": {
+    "computed": "2026-12-09T20:41:36Z",
+    "rows": [
+     {
+      "d5": 0.19,
+      "d60": -0.16,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.23,
+      "d60": -0.32,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.13,
+      "d60": -0.05,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.4,
+      "d60": null,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.07,
+      "d60": -0.36,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.34,
+      "d60": 1.0,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.11,
+      "d60": 0.22,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "US",
    "source_name": "Federal Reserve",
@@ -3999,7 +4052,7 @@
    "time_source": "feed",
    "title": "US Fed Press Conference",
    "uid": "us_fed_presser-20261209",
-   "updated": "2026-12-09T19:42:42Z"
+   "updated": "2026-12-09T20:41:37Z"
   },
   {
    "attempts": 0,
@@ -9365,6 +9418,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-09T17:01:06Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "a100d7f8408bc72a1b348da0e12bc8b2c18d1b66b29229c4c92bf0bb8669f9c9"
+  "site_hash": "908d38f0a65eec30933b1f75245f558a1fbe63ae5d1928372bb5f417c7479664"
  }
 }

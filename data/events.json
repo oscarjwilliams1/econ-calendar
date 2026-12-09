@@ -3735,7 +3735,7 @@
    "updated": "2026-12-09T07:30:56Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "us_existing",
    "fields": [
@@ -3748,19 +3748,19 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-09T15:10:14Z",
    "markets": null,
    "period": null,
    "region": "US",
    "source_name": "National Association of Realtors",
    "source_url": null,
    "start": "2026-12-09T15:00:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "US Existing Home Sales",
    "uid": "us_existing-20261209",
-   "updated": "2026-12-07T22:41:01Z"
+   "updated": "2026-12-09T15:10:14Z"
   },
   {
    "attempts": 0,
@@ -9186,6 +9186,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-09T10:52:31Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "99e2ed948b61a984db4b8f5630d4840ec55482743541232ffffe18595fd29141"
+  "site_hash": "d8351d5005a862945f225bbdc96eb96a65e64b76e5d319dbf714a721670e40a1"
  }
 }

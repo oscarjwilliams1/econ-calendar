@@ -3735,7 +3735,7 @@
    "updated": "2026-12-09T07:30:56Z"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "doc_hashes": {},
    "event_id": "us_existing",
    "fields": [
@@ -3748,7 +3748,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-09T15:27:28Z",
+   "last_attempt": "2026-12-09T15:44:15Z",
    "markets": null,
    "period": null,
    "region": "US",

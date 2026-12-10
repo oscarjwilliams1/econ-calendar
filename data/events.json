@@ -4058,26 +4058,26 @@
    "updated": "2026-12-09T21:15:57Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "us_cpi",
    "fields": [
     {
-     "actual": null,
+     "actual": "-0.1%",
      "forecast": "-0.1%",
      "label": "CPI m/m",
      "previous": "0.4%",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "0.2%",
      "forecast": "0.2%",
      "label": "Core CPI m/m",
      "previous": "0.3%",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "3.7%",
      "forecast": "3.7%",
      "label": "CPI y/y",
      "previous": "3.7%",
@@ -4085,27 +4085,32 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
+   "last_attempt": "2026-12-10T13:45:44Z",
    "markets": null,
-   "period": null,
+   "period": "November 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": null,
+   "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
    "start": "2026-12-10T13:30:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The Consumer Price Index for All Urban Consumers decreased 0.1 percent on a seasonally adjusted basis in November, coming in below the forecasted -0.1 percent and dropping from the 0.4 percent increase seen in October. Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment, matching the previous annual rate.",
+    "The energy index declined 4.6 percent over the month following a 0.7 percent increase in October. The index for gasoline fell 8.6 percent in November and was the largest contributor to the monthly all items decrease, more than offsetting increases in other major indexes. Meanwhile, the food index increased 0.5 percent in November, matching the increase in October.",
+    "The index for all items less food and energy rose 0.2 percent in November after rising 0.3 percent in each of the preceding 3 months. The shelter index rose 0.4 percent over the month. Other indexes that increased in November include household furnishings and operations, motor vehicle insurance, communication, personal care, and new vehicles."
+   ],
    "time_source": "feed",
    "title": "US Inflation Rate (CPI)",
    "uid": "us_cpi-20261210",
-   "updated": "2026-12-06T10:08:03Z"
+   "updated": "2026-12-10T13:45:52Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "us_claims",
    "fields": [
     {
-     "actual": null,
+     "actual": "193K",
      "forecast": "192K",
      "label": "Initial claims",
      "previous": "181K",
@@ -4113,19 +4118,23 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-10T13:45:44Z",
    "markets": null,
-   "period": null,
+   "period": "Week ending December 5, 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "U.S. Department of Labor",
-   "source_url": null,
+   "source_url": "https://www.dol.gov/ui/data.pdf",
    "start": "2026-12-10T13:30:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Advance figures for seasonally adjusted initial claims rose to 193,000 for the week ending December 5, exceeding the previous week unrevised level of 181,000 and coming in slightly above the forecasted 192K. The four-week moving average fell by 2,250 to 191,750 from the prior week unrevised average of 194,000.",
+    "On an unadjusted basis, actual initial claims under state programs totaled 264,267 for the week ending December 5, representing an increase of 82,175 or 45.1 percent from the previous week. State-level data showed the largest unadjusted initial claim increases for the week ending November 28 occurred in Pennsylvania with plus 2,725 and Wisconsin with plus 1,150. Meanwhile, the largest unadjusted decreases during the same week were led by California down 13,941 and Texas down 5,145."
+   ],
    "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261210",
-   "updated": "2026-12-07T22:41:01Z"
+   "updated": "2026-12-10T13:45:57Z"
   },
   {
    "attempts": 0,
@@ -9417,10 +9426,10 @@
   "earnings_full": "2026-12-10T10:55:50Z",
   "earnings_quick": "2026-12-10T13:02:58Z",
   "failures": 0,
-  "feed_checked": "2026-12-10T12:46:16Z",
+  "feed_checked": "2026-12-10T13:45:44Z",
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-10T07:51:28Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "2ad78804afe12d93b94eb763474e3375b66bfea6bf6f282f59423663754e8706"
+  "site_hash": "837e0e5f45ffef9813ad9736db3d1f7cade4efa320adb8100c67b871a58c22dd"
  }
 }

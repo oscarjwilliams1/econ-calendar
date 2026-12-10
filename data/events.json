@@ -3966,12 +3966,12 @@
    "source_name": "Federal Reserve",
    "source_url": null,
    "start": "2026-12-09T19:00:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "feed",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20261209",
-   "updated": "2026-12-09T20:08:01Z"
+   "updated": "2026-12-10T01:03:09Z"
   },
   {
    "attempts": 5,
@@ -9421,6 +9421,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-09T23:05:16Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "cd6296cb0189eb9ce4a4340bb0e5edae08bb5853fe4d25cf05ae289c4dc324b1"
+  "site_hash": "bd020c2d82dc72dd447383b09a4f7e059ed9177ae693018496db36a5625e6b83"
  }
 }

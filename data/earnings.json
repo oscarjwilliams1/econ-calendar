@@ -371,7 +371,7 @@
   "eps_low": 4.99,
   "rev_up": 0,
   "rev_down": 0,
-  "history_checked": "2026-12-02",
+  "history_checked": "2026-12-10",
   "history": [
    {
     "q": "Aug 2026",
@@ -400,7 +400,10 @@
   ],
   "eps": "4.55",
   "surprise": null,
-  "move_tried": true
+  "move_tried": true,
+  "history_tries": 1,
+  "revenue_checked": "2026-12-10",
+  "revenue_tries": 1
  },
  "ADI-Oct2026": {
   "uid": "ADI-Oct2026",
@@ -1074,7 +1077,7 @@
   "eps_low": 3.32,
   "rev_up": 0,
   "rev_down": 0,
-  "history_checked": "2026-12-02",
+  "history_checked": "2026-12-10",
   "history": [
    {
     "q": "Jul 2026",
@@ -1103,7 +1106,10 @@
   ],
   "eps": "1.61",
   "surprise": null,
-  "move_tried": true
+  "move_tried": true,
+  "history_tries": 1,
+  "revenue_checked": "2026-12-10",
+  "revenue_tries": 1
  },
  "AXP-Sep2026": {
   "uid": "AXP-Sep2026",
@@ -2034,7 +2040,7 @@
   "date": "2027-01-14",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 190745248000.0,
+  "market_cap": 187633467000.0,
   "eps_forecast": "2.39",
   "n_ests": "8",
   "last_year_eps": "1.81",
@@ -5360,7 +5366,7 @@
   "date": "2027-01-14",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 835932780000.0,
+  "market_cap": 827302020000.0,
   "eps_forecast": "5.91",
   "n_ests": "6",
   "last_year_eps": "5.23",
@@ -7919,8 +7925,8 @@
   "history_checked": "2026-12-10",
   "history_tries": 9,
   "move": -3.74,
-  "revenue_checked": "2026-12-02",
-  "revenue_tries": 1
+  "revenue_checked": "2026-12-10",
+  "revenue_tries": 2
  },
  "PDD-Sep2026": {
   "uid": "PDD-Sep2026",

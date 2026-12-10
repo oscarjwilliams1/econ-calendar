@@ -4086,7 +4086,60 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-10T13:45:44Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-10T14:36:46Z",
+    "rows": [
+     {
+      "d5": -0.4,
+      "d60": -0.51,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.44,
+      "d60": -0.73,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.36,
+      "d60": -0.37,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 1.4,
+      "d60": -0.4,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.42,
+      "d60": 0.53,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.47,
+      "d60": -0.45,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.25,
+      "d60": -0.38,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "November 2026",
    "region": "US",
    "source_kind": "official",
@@ -4102,7 +4155,7 @@
    "time_source": "feed",
    "title": "US Inflation Rate (CPI)",
    "uid": "us_cpi-20261210",
-   "updated": "2026-12-10T13:45:52Z"
+   "updated": "2026-12-10T14:36:46Z"
   },
   {
    "attempts": 1,
@@ -4119,7 +4172,60 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-10T13:45:44Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-10T14:36:46Z",
+    "rows": [
+     {
+      "d5": -0.4,
+      "d60": -0.51,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.44,
+      "d60": -0.73,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.36,
+      "d60": -0.37,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 1.4,
+      "d60": -0.2,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.42,
+      "d60": 0.53,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.47,
+      "d60": -0.45,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.25,
+      "d60": -0.38,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "Week ending December 5, 2026",
    "region": "US",
    "source_kind": "official",
@@ -4134,7 +4240,7 @@
    "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261210",
-   "updated": "2026-12-10T13:45:57Z"
+   "updated": "2026-12-10T14:36:47Z"
   },
   {
    "attempts": 0,
@@ -9430,6 +9536,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-10T13:54:34Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "519774deb0ba614b50adac826123159a685e5849fd0d7fe20894e0b131439d44"
+  "site_hash": "e899e5e58f61622cce0766de319c2699f8636b37c9d9946e729229ad8cdcce56"
  }
 }

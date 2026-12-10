@@ -362,7 +362,7 @@
   "market_cap": 85849735000.0,
   "eps_forecast": "5.11",
   "n_ests": "12",
-  "updated": "2026-12-01T17:37:59Z",
+  "updated": "2026-12-10T07:51:35Z",
   "last_year_eps": "4.55",
   "sector": "Technology",
   "industry": "Computer Software: Prepackaged Software",
@@ -397,7 +397,10 @@
     "est": 4.39,
     "sur": 3.64
    }
-  ]
+  ],
+  "eps": "4.55",
+  "surprise": null,
+  "move_tried": true
  },
  "ADI-Oct2026": {
   "uid": "ADI-Oct2026",
@@ -1062,7 +1065,7 @@
   "market_cap": 1489563420000.0,
   "eps_forecast": "3.45",
   "n_ests": "11",
-  "updated": "2026-12-05T03:30:20Z",
+  "updated": "2026-12-10T07:51:35Z",
   "last_year_eps": "1.61",
   "sector": "Technology",
   "industry": "Semiconductors",
@@ -1097,7 +1100,10 @@
     "est": 1.49,
     "sur": 8.05
    }
-  ]
+  ],
+  "eps": "1.61",
+  "surprise": null,
+  "move_tried": true
  },
  "AXP-Sep2026": {
   "uid": "AXP-Sep2026",

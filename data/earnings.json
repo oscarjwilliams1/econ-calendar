@@ -2893,7 +2893,7 @@
   "market_cap": 479133598000.0,
   "eps_forecast": "4.92",
   "n_ests": "11",
-  "updated": "2026-12-11T06:58:40Z",
+  "updated": "2026-12-11T13:13:22Z",
   "last_year_eps": "4.34",
   "sector": "Consumer Discretionary",
   "industry": "Department/Specialty Retail Stores",
@@ -2929,8 +2929,8 @@
     "sur": 1.88
    }
   ],
-  "eps": "4.34",
-  "surprise": null,
+  "eps": "4.93",
+  "surprise": 0.2,
   "move_tried": true,
   "history_tries": 1,
   "revenue_checked": "2026-12-11",
@@ -9663,7 +9663,7 @@
   "date": "2026-12-08",
   "time": "post",
   "fiscal_q": "Oct/2026",
-  "market_cap": 87641186000.0,
+  "market_cap": 84774306000.0,
   "eps_forecast": "3.09",
   "n_ests": "6",
   "updated": "2026-12-09T23:14:11Z",

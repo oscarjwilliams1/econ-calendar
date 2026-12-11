@@ -4243,8 +4243,11 @@
    "updated": "2026-12-10T14:36:47Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
+   "doc_hashes": {
+    "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/latest": "bd5bb0a445d75139443b9d7820560774229623ad"
+   },
    "event_id": "uk_gdp",
    "fields": [
     {
@@ -4256,19 +4259,19 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
+   "last_attempt": "2026-12-11T07:12:23Z",
    "markets": null,
    "period": null,
    "region": "UK",
    "source_name": "Office for National Statistics",
    "source_url": null,
    "start": "2026-12-11T07:00:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "GB GDP MoM",
    "uid": "uk_gdp-20261211",
-   "updated": "2026-12-06T10:08:03Z"
+   "updated": "2026-12-11T07:12:23Z"
   },
   {
    "attempts": 0,
@@ -9596,6 +9599,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-11T02:05:51Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "65882c2b3f835e72d963f4f16e32bfbf62ca753023b21b2963a4726914283f9b"
+  "site_hash": "5c733a041b90faaed53f33e6324bb548d67900a7b41da540d33b9a225fbc34f0"
  }
 }

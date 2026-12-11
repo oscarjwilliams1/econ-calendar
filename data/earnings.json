@@ -2893,7 +2893,7 @@
   "market_cap": 473245614000.0,
   "eps_forecast": "4.92",
   "n_ests": "11",
-  "updated": "2026-12-11T13:13:22Z",
+  "updated": "2026-12-11T21:38:37Z",
   "last_year_eps": "4.34",
   "sector": "Consumer Discretionary",
   "industry": "Department/Specialty Retail Stores",
@@ -2934,7 +2934,8 @@
   "move_tried": true,
   "history_tries": 1,
   "revenue_checked": "2026-12-11",
-  "revenue_tries": 1
+  "revenue_tries": 1,
+  "move": -1.64
  },
  "CP-Sep2026": {
   "uid": "CP-Sep2026",

@@ -4298,12 +4298,12 @@
    "source_name": "Office for National Statistics",
    "source_url": null,
    "start": "2026-12-11T07:00:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "feed",
    "title": "GB GDP MoM",
    "uid": "uk_gdp-20261211",
-   "updated": "2026-12-11T08:11:00Z"
+   "updated": "2026-12-11T13:04:04Z"
   },
   {
    "attempts": 0,
@@ -9631,6 +9631,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-11T08:11:00Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "3c1e45a61f7ddc466fa89497a1134b8c31af9b4c259a7afa7004d89cb6f1e5bb"
+  "site_hash": "be3b417ea134cdfb19695ce807de2d453f32b8b5e54e26012a076b77d3554fd7"
  }
 }

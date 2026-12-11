@@ -4243,10 +4243,10 @@
    "updated": "2026-12-10T14:36:47Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hash": null,
    "doc_hashes": {
-    "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/latest": "bd5bb0a445d75139443b9d7820560774229623ad"
+    "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/latest": "db6707fec327ab875413357277ae20dc12258d38"
    },
    "event_id": "uk_gdp",
    "fields": [
@@ -4259,7 +4259,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-11T07:12:23Z",
+   "last_attempt": "2026-12-11T07:29:14Z",
    "markets": null,
    "period": null,
    "region": "UK",

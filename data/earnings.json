@@ -261,14 +261,14 @@
   "date": "2026-12-17",
   "time": "pre",
   "fiscal_q": "Nov/2026",
-  "market_cap": 163496313000.0,
+  "market_cap": 161047544000.0,
   "eps_forecast": "3.90",
   "n_ests": "8",
   "updated": "2026-12-09T14:49:29Z",
   "last_year_eps": "3.94",
   "sector": "Consumer Discretionary",
   "industry": "Business Services",
-  "forecast_checked": "2026-12-11",
+  "forecast_checked": "2026-12-12",
   "eps_high": 3.98,
   "eps_low": 3.71,
   "rev_up": 0,
@@ -402,8 +402,8 @@
   "surprise": 0.59,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 2,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 3,
   "move": -1.96
  },
  "ADI-Oct2026": {
@@ -503,8 +503,8 @@
     "sur": 1.55
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "AEM-Sep2026": {
   "uid": "AEM-Sep2026",
@@ -552,8 +552,8 @@
     "sur": 5.08
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "AMAT-Oct2026": {
   "uid": "AMAT-Oct2026",
@@ -600,8 +600,8 @@
     "sur": 8.68
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": -6.22
  },
  "AMD-Sep2026": {
@@ -1006,8 +1006,8 @@
     "sur": 0.0
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": -17.67
  },
  "ASML-Sep2026": {
@@ -1056,8 +1056,8 @@
     "sur": -5.11
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "AVGO-Oct2026": {
   "uid": "AVGO-Oct2026",
@@ -1109,8 +1109,8 @@
   "surprise": 4.35,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 2,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 3,
   "move": 1.99
  },
  "AXP-Sep2026": {
@@ -1210,8 +1210,8 @@
     "sur": -51.38
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "BA-Sep2026": {
   "uid": "BA-Sep2026",
@@ -1320,7 +1320,7 @@
   "date": "2027-01-15",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 320445710000.0,
+  "market_cap": 312717476000.0,
   "eps_forecast": "1.12",
   "n_ests": "7",
   "last_year_eps": "0.98",
@@ -1503,8 +1503,8 @@
     "sur": 0.0
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "BHP-Sep2026": {
   "uid": "BHP-Sep2026",
@@ -1513,15 +1513,15 @@
   "date": "2026-12-15",
   "time": "tbc",
   "fiscal_q": "Sep/2026",
-  "market_cap": 194595160000.0,
+  "market_cap": 190301733000.0,
   "eps_forecast": null,
-  "n_ests": "3",
-  "updated": "2026-12-11T06:58:48Z",
+  "n_ests": "N/A",
+  "updated": "2026-12-12T07:55:15Z",
   "sector": "Energy",
   "industry": "Coal Mining",
   "history_checked": "2026-12-02",
   "history": [],
-  "forecast_checked": "2026-12-11",
+  "forecast_checked": "2026-12-12",
   "eps": null,
   "surprise": null
  },
@@ -1634,7 +1634,7 @@
   "date": "2026-12-02",
   "time": "pre",
   "fiscal_q": "Oct/2026",
-  "market_cap": 109281747000.0,
+  "market_cap": 105655624000.0,
   "eps_forecast": "2.66",
   "n_ests": "3",
   "updated": "2026-12-04T05:06:14Z",
@@ -1678,8 +1678,8 @@
   "move_tried": true,
   "move": 4.13,
   "history_tries": 1,
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 8
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 9
  },
  "BMY-Sep2026": {
   "uid": "BMY-Sep2026",
@@ -1777,8 +1777,8 @@
     "sur": 9.84
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": -2.59
  },
  "BNS-Oct2026": {
@@ -1788,7 +1788,7 @@
   "date": "2026-12-02",
   "time": "pre",
   "fiscal_q": "Oct/2026",
-  "market_cap": 100061274000.0,
+  "market_cap": 97321574000.0,
   "eps_forecast": "1.54",
   "n_ests": "3",
   "updated": "2026-12-04T05:06:19Z",
@@ -1832,8 +1832,8 @@
   "move_tried": true,
   "move": -0.06,
   "history_tries": 1,
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 8
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 9
  },
  "BNY-Dec2026": {
   "uid": "BNY-Dec2026",
@@ -1842,7 +1842,7 @@
   "date": "2027-01-12",
   "time": "tbc",
   "fiscal_q": "Dec/2026",
-  "market_cap": 95840936000.0,
+  "market_cap": 94104855000.0,
   "eps_forecast": "2.36",
   "n_ests": "7",
   "last_year_eps": "2.08",
@@ -1974,8 +1974,8 @@
     "sur": 5.26
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "BUD-Sep2026": {
   "uid": "BUD-Sep2026",
@@ -2023,8 +2023,8 @@
     "sur": 3.26
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "BX-Sep2026": {
   "uid": "BX-Sep2026",
@@ -2084,7 +2084,7 @@
   "date": "2027-01-14",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 186292765000.0,
+  "market_cap": 180400243000.0,
   "eps_forecast": "2.39",
   "n_ests": "8",
   "last_year_eps": "1.81",
@@ -2432,7 +2432,7 @@
   "date": "2026-12-03",
   "time": "pre",
   "fiscal_q": "Oct/2026",
-  "market_cap": 97471390000.0,
+  "market_cap": 94067745000.0,
   "eps_forecast": "1.73",
   "n_ests": "3",
   "updated": "2026-12-05T03:31:18Z",
@@ -2476,8 +2476,8 @@
   "move_tried": true,
   "move": 3.42,
   "history_tries": 1,
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 7
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 8
  },
  "CMCSA-Sep2026": {
   "uid": "CMCSA-Sep2026",
@@ -2627,8 +2627,8 @@
     "sur": 4.2
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "CNQ-Sep2026": {
   "uid": "CNQ-Sep2026",
@@ -2675,8 +2675,8 @@
     "sur": 11.32
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": -2.2
  },
  "COF-Sep2026": {
@@ -2893,7 +2893,7 @@
   "market_cap": 473245614000.0,
   "eps_forecast": "4.92",
   "n_ests": "11",
-  "updated": "2026-12-11T21:38:37Z",
+  "updated": "2026-12-12T07:58:59Z",
   "last_year_eps": "4.34",
   "sector": "Consumer Discretionary",
   "industry": "Department/Specialty Retail Stores",
@@ -2902,8 +2902,14 @@
   "eps_low": 4.68,
   "rev_up": 3,
   "rev_down": 1,
-  "history_checked": "2026-12-11",
+  "history_checked": "2026-12-12",
   "history": [
+   {
+    "q": "Nov 2026",
+    "eps": 4.93,
+    "est": 4.92,
+    "sur": 0.2
+   },
    {
     "q": "Aug 2026",
     "eps": 6.6,
@@ -2921,20 +2927,14 @@
     "eps": 4.58,
     "est": 4.55,
     "sur": 0.66
-   },
-   {
-    "q": "Nov 2025",
-    "eps": 4.34,
-    "est": 4.26,
-    "sur": 1.88
    }
   ],
   "eps": "4.93",
   "surprise": 0.2,
   "move_tried": true,
-  "history_tries": 1,
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 1,
+  "history_tries": 2,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 2,
   "move": -1.64
  },
  "CP-Sep2026": {
@@ -2995,7 +2995,7 @@
   "date": "2026-12-02",
   "time": "post",
   "fiscal_q": "Oct/2026",
-  "market_cap": 139116921000.0,
+  "market_cap": 134858318000.0,
   "eps_forecast": "2.41",
   "n_ests": "13",
   "updated": "2026-12-04T05:06:21Z",
@@ -3039,8 +3039,8 @@
   "move_tried": true,
   "move": -4.93,
   "history_tries": 1,
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 8
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 9
  },
  "CRWD-Oct2026": {
   "uid": "CRWD-Oct2026",
@@ -3087,8 +3087,8 @@
     "sur": 20.0
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move_tried": true
  },
  "CSCO-Oct2026": {
@@ -3136,8 +3136,8 @@
     "sur": 7.32
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": -5.08
  },
  "CSX-Sep2026": {
@@ -3237,8 +3237,8 @@
     "sur": 1.68
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "CTAS-Nov2026": {
   "uid": "CTAS-Nov2026",
@@ -3247,17 +3247,17 @@
   "date": "2026-12-17",
   "time": "pre",
   "fiscal_q": "Nov/2026",
-  "market_cap": 88952758000.0,
+  "market_cap": 87475642000.0,
   "eps_forecast": "1.36",
   "n_ests": "9",
-  "updated": "2026-12-07T22:41:32Z",
+  "updated": "2026-12-12T07:59:17Z",
   "last_year_eps": "1.21",
   "sector": "Industrials",
   "industry": "Garments and Clothing",
-  "forecast_checked": "2026-12-11",
+  "forecast_checked": "2026-12-12",
   "eps_high": 1.39,
   "eps_low": 1.34,
-  "rev_up": 0,
+  "rev_up": 1,
   "rev_down": 0,
   "history_checked": "2026-12-02",
   "history": [
@@ -3484,8 +3484,8 @@
     "sur": 26.04
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move_tried": true
  },
  "DELL-Oct2026": {
@@ -3533,8 +3533,8 @@
     "sur": 8.73
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move_tried": true
  },
  "DHR-Sep2026": {
@@ -3736,8 +3736,8 @@
     "sur": 11.54
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "ECL-Sep2026": {
   "uid": "ECL-Sep2026",
@@ -4142,8 +4142,8 @@
     "sur": 35.0
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "ETN-Sep2026": {
   "uid": "ETN-Sep2026",
@@ -4701,8 +4701,8 @@
     "sur": 6.25
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "HCA-Sep2026": {
   "uid": "HCA-Sep2026",
@@ -4800,8 +4800,8 @@
     "sur": 7.94
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": -2.84
  },
  "HDB-Dec2026": {
@@ -4811,7 +4811,7 @@
   "date": "2027-01-15",
   "time": "tbc",
   "fiscal_q": "Dec/2026",
-  "market_cap": 145569956000.0,
+  "market_cap": 142337343000.0,
   "eps_forecast": "0.41",
   "n_ests": "2",
   "last_year_eps": "0.43",
@@ -4943,8 +4943,8 @@
     "sur": 10.12
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "HWM-Sep2026": {
   "uid": "HWM-Sep2026",
@@ -5055,7 +5055,7 @@
   "date": "2027-01-15",
   "time": "tbc",
   "fiscal_q": "Dec/2026",
-  "market_cap": 134287909000.0,
+  "market_cap": 132569481000.0,
   "eps_forecast": "0.43",
   "n_ests": "2",
   "last_year_eps": "0.35",
@@ -5187,8 +5187,8 @@
     "sur": 12.0
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "INTC-Sep2026": {
   "uid": "INTC-Sep2026",
@@ -5338,8 +5338,8 @@
     "sur": -15.0
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "ITW-Sep2026": {
   "uid": "ITW-Sep2026",
@@ -5501,7 +5501,7 @@
   "date": "2027-01-14",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 830382540000.0,
+  "market_cap": 805127720000.0,
   "eps_forecast": "5.91",
   "n_ests": "6",
   "last_year_eps": "5.23",
@@ -5684,8 +5684,8 @@
     "sur": 0.0
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "KO-Sep2026": {
   "uid": "KO-Sep2026",
@@ -5784,8 +5784,8 @@
     "sur": -2.01
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "LIN-Sep2026": {
   "uid": "LIN-Sep2026",
@@ -5985,8 +5985,8 @@
     "sur": 1.54
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": -0.6
  },
  "LRCX-Sep2026": {
@@ -6035,8 +6035,8 @@
     "sur": 8.55
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "MA-Sep2026": {
   "uid": "MA-Sep2026",
@@ -6236,8 +6236,8 @@
     "sur": 0.32
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": 7.24
  },
  "MCO-Sep2026": {
@@ -6387,8 +6387,8 @@
     "sur": 2.26
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move_tried": true
  },
  "MELI-Sep2026": {
@@ -6538,8 +6538,8 @@
     "sur": 14.29
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": 1.28
  },
  "MMM-Sep2026": {
@@ -6945,8 +6945,8 @@
   "move_tried": true,
   "move": 0.16,
   "history_tries": 1,
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 9
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 10
  },
  "MS-Sep2026": {
   "uid": "MS-Sep2026",
@@ -7045,8 +7045,8 @@
     "sur": 6.7
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "MSI-Sep2026": {
   "uid": "MSI-Sep2026",
@@ -7157,17 +7157,17 @@
   "date": "2026-12-17",
   "time": "post",
   "fiscal_q": "Nov/2026",
-  "market_cap": 837192120000.0,
-  "eps_forecast": "37.95",
+  "market_cap": 803991260000.0,
+  "eps_forecast": "38.01",
   "n_ests": "8",
-  "updated": "2026-12-01T17:39:18Z",
+  "updated": "2026-12-12T07:59:19Z",
   "last_year_eps": "4.61",
   "sector": "Technology",
   "industry": "Semiconductors",
-  "forecast_checked": "2026-12-11",
+  "forecast_checked": "2026-12-12",
   "eps_high": 38.56,
   "eps_low": 37.72,
-  "rev_up": 0,
+  "rev_up": 1,
   "rev_down": 0,
   "history_checked": "2026-12-02",
   "history": [
@@ -7242,8 +7242,8 @@
     "sur": 6.67
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": -2.53
  },
  "NEE-Sep2026": {
@@ -7496,8 +7496,8 @@
     "sur": 43.24
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "NKE-Nov2026": {
   "uid": "NKE-Nov2026",
@@ -7506,17 +7506,17 @@
   "date": "2026-12-17",
   "time": "post",
   "fiscal_q": "Nov/2026",
-  "market_cap": 52357136000.0,
+  "market_cap": 50634179000.0,
   "eps_forecast": "0.36",
   "n_ests": "11",
-  "updated": "2026-12-11T07:00:21Z",
+  "updated": "2026-12-12T07:59:22Z",
   "last_year_eps": "0.53",
   "sector": "Consumer Discretionary",
   "industry": "Shoe Manufacturing",
-  "forecast_checked": "2026-12-11",
+  "forecast_checked": "2026-12-12",
   "eps_high": 0.4,
-  "eps_low": 0.3,
-  "rev_up": 2,
+  "eps_low": 0.32,
+  "rev_up": 3,
   "rev_down": 0,
   "history_checked": "2026-12-02",
   "history": [
@@ -7693,8 +7693,8 @@
     "sur": 8.28
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": -3.32
  },
  "NVO-Sep2026": {
@@ -7743,8 +7743,8 @@
     "sur": 11.11
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "NVS-Sep2026": {
   "uid": "NVS-Sep2026",
@@ -7792,8 +7792,8 @@
     "sur": 2.01
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "ORCL-Aug2026": {
   "uid": "ORCL-Aug2026",
@@ -7841,8 +7841,8 @@
     "sur": 51.16
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "ORCL-Nov2026": {
   "uid": "ORCL-Nov2026",
@@ -7858,7 +7858,7 @@
   "last_year_eps": "1.95",
   "sector": "Technology",
   "industry": "Computer Software: Prepackaged Software",
-  "forecast_checked": "2026-12-11",
+  "forecast_checked": "2026-12-12",
   "eps_high": 1.6,
   "eps_low": 1.51,
   "rev_up": 0,
@@ -7987,8 +7987,8 @@
     "sur": 38.78
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": 16.95
  },
  "PBR-Sep2026": {
@@ -8036,8 +8036,8 @@
     "sur": 26.32
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": -2.89
  },
  "PBR.A-Sep2026": {
@@ -8057,8 +8057,8 @@
   "move_tried": true,
   "sector": "",
   "industry": "",
-  "history_checked": "2026-12-11",
-  "history_tries": 10,
+  "history_checked": "2026-12-12",
+  "history_tries": 11,
   "move": -3.74,
   "revenue_checked": "2026-12-10",
   "revenue_tries": 2
@@ -8260,8 +8260,8 @@
     "sur": 0.53
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "PGR-Sep2026": {
   "uid": "PGR-Sep2026",
@@ -8359,8 +8359,8 @@
     "sur": 6.99
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": 0.83
  },
  "PLD-Sep2026": {
@@ -8523,7 +8523,7 @@
   "date": "2027-01-15",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 82509988000.0,
+  "market_cap": 79653183000.0,
   "eps_forecast": "5.09",
   "n_ests": "8",
   "last_year_eps": "4.88",
@@ -9022,7 +9022,7 @@
   "date": "2026-12-03",
   "time": "pre",
   "fiscal_q": "Oct/2026",
-  "market_cap": 259468575000.0,
+  "market_cap": 251151974000.0,
   "eps_forecast": "2.94",
   "n_ests": "4",
   "updated": "2026-12-05T03:31:22Z",
@@ -9066,8 +9066,8 @@
   "move_tried": true,
   "move": -0.48,
   "history_tries": 1,
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 7
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 8
  },
  "SAN-Sep2026": {
   "uid": "SAN-Sep2026",
@@ -9115,8 +9115,8 @@
     "sur": 16.67
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "SAP-Sep2026": {
   "uid": "SAP-Sep2026",
@@ -9164,8 +9164,8 @@
     "sur": 6.78
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "SBUX-Sep2026": {
   "uid": "SBUX-Sep2026",
@@ -9366,8 +9366,8 @@
     "sur": -5.79
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "SHOP-Sep2026": {
   "uid": "SHOP-Sep2026",
@@ -9415,8 +9415,8 @@
     "sur": -7.32
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "SHW-Sep2026": {
   "uid": "SHW-Sep2026",
@@ -9502,8 +9502,8 @@
     "sur": 71.09
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "SMFG-Sep2026": {
   "uid": "SMFG-Sep2026",
@@ -9550,8 +9550,8 @@
     "sur": -60.0
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": -0.78
  },
  "SNDK-Sep2026": {
@@ -9600,8 +9600,8 @@
     "sur": 78.05
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "SNOW-Oct2026": {
   "uid": "SNOW-Oct2026",
@@ -9610,7 +9610,7 @@
   "date": "2026-12-02",
   "time": "post",
   "fiscal_q": "Oct/2026",
-  "market_cap": 104095891000.0,
+  "market_cap": 99518718000.0,
   "eps_forecast": "-0.32",
   "n_ests": "11",
   "updated": "2026-12-04T05:06:28Z",
@@ -9654,8 +9654,8 @@
   "move_tried": true,
   "move": -5.07,
   "history_tries": 1,
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 8
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 9
  },
  "SNPS-Oct2026": {
   "uid": "SNPS-Oct2026",
@@ -9707,8 +9707,8 @@
   "surprise": 9.39,
   "move_tried": true,
   "history_tries": 1,
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 2,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 3,
   "move": 8.94
  },
  "SNY-Sep2026": {
@@ -9757,8 +9757,8 @@
     "sur": 5.95
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "SO-Sep2026": {
   "uid": "SO-Sep2026",
@@ -9844,8 +9844,8 @@
     "sur": 9.09
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": 4.05
  },
  "SPCX-Sep2026": {
@@ -9881,8 +9881,8 @@
     "sur": 65.38
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "SPG-Sep2026": {
   "uid": "SPG-Sep2026",
@@ -10081,8 +10081,8 @@
     "sur": 10.69
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "SU-Sep2026": {
   "uid": "SU-Sep2026",
@@ -10130,8 +10130,8 @@
     "sur": 2.6
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "SYK-Sep2026": {
   "uid": "SYK-Sep2026",
@@ -10242,7 +10242,7 @@
   "date": "2026-12-03",
   "time": "pre",
   "fiscal_q": "Oct/2026",
-  "market_cap": 182818193000.0,
+  "market_cap": 179643711000.0,
   "eps_forecast": "1.76",
   "n_ests": "3",
   "updated": "2026-12-05T03:31:27Z",
@@ -10286,8 +10286,8 @@
   "move_tried": true,
   "move": -4.13,
   "history_tries": 1,
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 7
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 8
  },
  "TGT-Oct2026": {
   "uid": "TGT-Oct2026",
@@ -10334,8 +10334,8 @@
     "sur": 12.44
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": 4.97
  },
  "TJX-Oct2026": {
@@ -10383,8 +10383,8 @@
     "sur": 3.62
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": 7.36
  },
  "TM-Sep2026": {
@@ -10432,8 +10432,8 @@
     "sur": null
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": 8.39
  },
  "TMO-Sep2026": {
@@ -10686,8 +10686,8 @@
     "sur": 11.35
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "TT-Sep2026": {
   "uid": "TT-Sep2026",
@@ -10786,8 +10786,8 @@
     "sur": -3.89
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "TXN-Sep2026": {
   "uid": "TXN-Sep2026",
@@ -10937,8 +10937,8 @@
     "sur": 48.0
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "UNH-Sep2026": {
   "uid": "UNH-Sep2026",
@@ -11100,7 +11100,7 @@
   "date": "2027-01-15",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 86278021000.0,
+  "market_cap": 83239518000.0,
   "eps_forecast": "1.43",
   "n_ests": "10",
   "last_year_eps": "1.26",
@@ -11436,8 +11436,8 @@
     "sur": 8.74
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  },
  "WELL-Sep2026": {
   "uid": "WELL-Sep2026",
@@ -11494,14 +11494,14 @@
   "uid": "WFC-Dec2026",
   "symbol": "WFC",
   "name": "Wells Fargo & Company",
-  "date": "2027-01-13",
-  "time": "tbc",
+  "date": "2027-01-14",
+  "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 238256865000.0,
+  "market_cap": 230572130000.0,
   "eps_forecast": "1.86",
   "n_ests": "8",
   "last_year_eps": "1.76",
-  "updated": "2026-12-08T18:45:49Z",
+  "updated": "2026-12-12T07:58:45Z",
   "sector": "Finance",
   "industry": "Major Banks",
   "history_checked": "2026-12-09",
@@ -11730,8 +11730,8 @@
     "sur": 1.37
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10,
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11,
   "move": 0.46
  },
  "XOM-Sep2026": {
@@ -11780,7 +11780,7 @@
     "sur": 1.79
    }
   ],
-  "revenue_checked": "2026-12-11",
-  "revenue_tries": 10
+  "revenue_checked": "2026-12-12",
+  "revenue_tries": 11
  }
 }

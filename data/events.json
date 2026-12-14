@@ -5767,7 +5767,7 @@
    "odds": {
     "as_of": "2026-12-15",
     "cut": 2,
-    "hike": 77,
+    "hike": 79,
     "history": [
      {
       "cut": 6,
@@ -5850,11 +5850,11 @@
      {
       "cut": 2,
       "d": "2026-12-15",
-      "hike": 77,
-      "hold": 21
+      "hike": 79,
+      "hold": 19
      }
     ],
-    "hold": 21,
+    "hold": 19,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -5868,7 +5868,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270127",
-   "updated": "2026-12-14T14:02:40Z"
+   "updated": "2026-12-14T20:04:40Z"
   },
   {
    "attempts": 0,
@@ -6154,8 +6154,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-15",
-    "cut": 10,
-    "hike": 16,
+    "cut": 8,
+    "hike": 15,
     "history": [
      {
       "cut": 12,
@@ -6200,13 +6200,13 @@
       "hold": 71
      },
      {
-      "cut": 10,
+      "cut": 8,
       "d": "2026-12-15",
-      "hike": 16,
-      "hold": 74
+      "hike": 15,
+      "hold": 77
      }
     ],
-    "hold": 74,
+    "hold": 77,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionaustralia"
    },
@@ -6220,7 +6220,7 @@
    "time_source": "calendar",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20270209",
-   "updated": "2026-12-14T14:02:40Z"
+   "updated": "2026-12-14T20:04:40Z"
   },
   {
    "attempts": 0,
@@ -6772,8 +6772,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-15",
-    "cut": 7,
-    "hike": 55,
+    "cut": 6,
+    "hike": 56,
     "history": [
      {
       "cut": 6,
@@ -6854,9 +6854,9 @@
       "hold": 38
      },
      {
-      "cut": 7,
+      "cut": 6,
       "d": "2026-12-15",
-      "hike": 55,
+      "hike": 56,
       "hold": 38
      }
     ],
@@ -6874,7 +6874,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270317",
-   "updated": "2026-12-14T14:02:40Z"
+   "updated": "2026-12-14T20:04:40Z"
   },
   {
    "attempts": 0,
@@ -7483,7 +7483,7 @@
    "odds": {
     "as_of": "2026-12-15",
     "cut": 15,
-    "hike": 19,
+    "hike": 20,
     "history": [
      {
       "cut": 16,
@@ -7566,11 +7566,11 @@
      {
       "cut": 15,
       "d": "2026-12-15",
-      "hike": 19,
-      "hold": 66
+      "hike": 20,
+      "hold": 65
      }
     ],
-    "hold": 66,
+    "hold": 65,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -7584,7 +7584,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270428",
-   "updated": "2026-12-14T14:02:40Z"
+   "updated": "2026-12-14T20:04:40Z"
   },
   {
    "attempts": 0,
@@ -8150,7 +8150,7 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-15",
-    "cut": 15,
+    "cut": 16,
     "hike": 22,
     "history": [
      {
@@ -8232,13 +8232,13 @@
       "hold": 63
      },
      {
-      "cut": 15,
+      "cut": 16,
       "d": "2026-12-15",
       "hike": 22,
-      "hold": 63
+      "hold": 62
      }
     ],
-    "hold": 63,
+    "hold": 62,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -8252,7 +8252,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2026-12-14T14:02:40Z"
+   "updated": "2026-12-14T20:04:40Z"
   },
   {
    "attempts": 0,
@@ -10176,13 +10176,13 @@
   }
  ],
  "meta": {
-  "earnings_full": "2026-12-14T00:03:22Z",
-  "earnings_quick": "2026-12-14T18:57:48Z",
+  "earnings_full": "2026-12-14T20:04:40Z",
+  "earnings_quick": "2026-12-14T20:04:40Z",
   "failures": 0,
   "feed_checked": "2026-12-14T19:56:18Z",
   "holidays_checked": "2026-12-07T22:40:47Z",
-  "odds_checked": "2026-12-14T14:02:40Z",
+  "odds_checked": "2026-12-14T20:04:40Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "31616db3511c506b3aee3393e83fc715c5681cdb58d61a7d0ac54c8e3bd91e97"
+  "site_hash": "e9638c28cdc23c23ccb6171444790de4ecd57944c3517251db7a8cbf7db40d29"
  }
 }

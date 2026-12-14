@@ -653,12 +653,12 @@
    "source_name": "Westpac",
    "source_url": null,
    "start": "2026-11-09T23:30:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "calendar",
    "title": "AU Westpac Consumer Confidence",
    "uid": "au_westpac-20261110",
-   "updated": "2026-12-08T01:55:55Z"
+   "updated": "2026-12-14T13:45:41Z"
   },
   {
    "attempts": 1,
@@ -1928,12 +1928,12 @@
    "source_name": "People's Bank of China",
    "source_url": null,
    "start": "2026-11-20T01:00:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "calendar",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20261120",
-   "updated": "2026-12-08T01:55:55Z"
+   "updated": "2026-12-14T13:45:41Z"
   },
   {
    "attempts": 1,
@@ -3464,12 +3464,12 @@
    "source_name": "NAB",
    "source_url": null,
    "start": "2026-12-08T00:30:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "feed",
    "title": "AU NAB Business Confidence",
    "uid": "au_nab-20261208",
-   "updated": "2026-12-08T06:34:12Z"
+   "updated": "2026-12-14T13:45:41Z"
   },
   {
    "attempts": 6,
@@ -5753,7 +5753,7 @@
      "actual": null,
      "forecast": null,
      "label": "Fed funds rate (upper)",
-     "previous": null,
+     "previous": "4.25%",
      "previous_revised": null
     }
    ],
@@ -5864,7 +5864,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270127",
-   "updated": "2026-12-14T08:01:06Z"
+   "updated": "2026-12-14T13:45:41Z"
   },
   {
    "attempts": 0,
@@ -6753,7 +6753,7 @@
      "actual": null,
      "forecast": null,
      "label": "Fed funds rate (upper)",
-     "previous": null,
+     "previous": "4.25%",
      "previous_revised": null
     }
    ],
@@ -6864,7 +6864,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270317",
-   "updated": "2026-12-14T08:01:06Z"
+   "updated": "2026-12-14T13:45:41Z"
   },
   {
    "attempts": 0,
@@ -7463,7 +7463,7 @@
      "actual": null,
      "forecast": null,
      "label": "Fed funds rate (upper)",
-     "previous": null,
+     "previous": "4.25%",
      "previous_revised": null
     }
    ],
@@ -7574,7 +7574,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270428",
-   "updated": "2026-12-13T19:59:17Z"
+   "updated": "2026-12-14T13:45:41Z"
   },
   {
    "attempts": 0,
@@ -8131,7 +8131,7 @@
      "actual": null,
      "forecast": null,
      "label": "Fed funds rate (upper)",
-     "previous": null,
+     "previous": "4.25%",
      "previous_revised": null
     }
    ],
@@ -8242,7 +8242,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2026-12-13T19:59:17Z"
+   "updated": "2026-12-14T13:45:41Z"
   },
   {
    "attempts": 0,
@@ -8673,7 +8673,7 @@
      "actual": null,
      "forecast": null,
      "label": "Fed funds rate (upper)",
-     "previous": null,
+     "previous": "4.25%",
      "previous_revised": null
     }
    ],
@@ -8784,7 +8784,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270728",
-   "updated": "2026-12-14T08:01:06Z"
+   "updated": "2026-12-14T13:45:41Z"
   },
   {
    "attempts": 0,
@@ -9103,7 +9103,7 @@
      "actual": null,
      "forecast": null,
      "label": "Fed funds rate (upper)",
-     "previous": null,
+     "previous": "4.25%",
      "previous_revised": null
     }
    ],
@@ -9214,7 +9214,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270915",
-   "updated": "2026-12-14T02:00:31Z"
+   "updated": "2026-12-14T13:45:41Z"
   },
   {
    "attempts": 0,
@@ -9519,7 +9519,7 @@
      "actual": null,
      "forecast": null,
      "label": "Fed funds rate (upper)",
-     "previous": null,
+     "previous": "4.25%",
      "previous_revised": null
     }
    ],
@@ -9630,7 +9630,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20271027",
-   "updated": "2026-12-13T19:59:17Z"
+   "updated": "2026-12-14T13:45:41Z"
   },
   {
    "attempts": 0,
@@ -9858,7 +9858,7 @@
      "actual": null,
      "forecast": null,
      "label": "Fed funds rate (upper)",
-     "previous": null,
+     "previous": "4.25%",
      "previous_revised": null
     }
    ],
@@ -9875,7 +9875,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20271117",
-   "updated": "2026-11-30T04:25:06Z"
+   "updated": "2026-12-14T13:45:41Z"
   },
   {
    "attempts": 0,
@@ -10173,6 +10173,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-14T08:01:06Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "ede8623b785d8556e13098c1980129bcbb3457b4b4ee97123d99aedeb156552e"
+  "site_hash": "3343ec578d4b315d5f139a78a96d20ad1945eda62cb6bde32fabd5a162575d49"
  }
 }

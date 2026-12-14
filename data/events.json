@@ -4248,15 +4248,13 @@
    "updated": "2026-12-10T14:36:47Z"
   },
   {
-   "attempts": 4,
+   "attempts": 1,
    "doc_hash": null,
-   "doc_hashes": {
-    "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/latest": "db6707fec327ab875413357277ae20dc12258d38"
-   },
+   "doc_hashes": {},
    "event_id": "uk_gdp",
    "fields": [
     {
-     "actual": null,
+     "actual": "0.0%",
      "forecast": "0.1%",
      "label": "GDP m/m",
      "previous": "0.2%",
@@ -4264,7 +4262,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-14T14:36:30Z",
+   "last_attempt": "2026-12-14T14:54:17Z",
    "markets": {
     "computed": "2026-12-11T08:10:59Z",
     "rows": [
@@ -4298,17 +4296,23 @@
      }
     ]
    },
-   "period": null,
+   "period": "October 2026",
    "region": "UK",
+   "rules": 2,
+   "source_kind": "official",
    "source_name": "Office for National Statistics",
-   "source_url": null,
+   "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/latest",
    "start": "2026-12-11T07:00:00Z",
-   "status": "unconfirmed",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Real gross domestic product saw no growth in October 2026, registering flat at 0.0% compared with the prior month. This headline reading matched neither the market forecast of 0.1% growth nor the 0.2% expansion recorded previously in September 2026. Over the broader three-month period to October 2026, the economy expanded by 0.6% relative to the preceding three months.",
+    "Sector performance was mixed during October. Production output increased by 0.3% and construction output grew by 0.7%. However, these positive contributions were entirely offset by a 0.1% fall in the dominant services sector.",
+    "Looking at longer-term trends, real GDP grew by 2.1% in the three months to October 2026 compared with the same period a year ago. Services grew by 2.4% and production rose by 2.0% over that annual timeframe, while construction fell by 2.5%."
+   ],
    "time_source": "feed",
    "title": "GB GDP MoM",
    "uid": "uk_gdp-20261211",
-   "updated": "2026-12-14T14:45:02Z"
+   "updated": "2026-12-14T14:54:34Z"
   },
   {
    "attempts": 0,
@@ -10179,6 +10183,6 @@
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-14T14:02:40Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "c5271e99912c7b2507b725cf23ab393cc8b71ba0c1a37267e6c7dfacaf8724b1"
+  "site_hash": "17293d5c2d92972c3efc832cc8c9ee9c77a6c836b73d5c89f29bc512cfd331dc"
  }
 }

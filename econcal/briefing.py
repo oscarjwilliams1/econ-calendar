@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Daily markets briefing email (7:30 am AEST, Monday to Saturday, after the US close).
+"""Daily markets briefing email (8:00 am AEST, Monday to Saturday, after the US close).
 
 Overnight market moves, a few paragraphs of news (markets, economy, rates and commodities,
 M&A, companies, Australia), results from the last 24 hours, the day ahead in AEST, rate odds,

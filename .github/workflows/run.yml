@@ -91,5 +91,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # GitHub's own timer fires the morning briefing hours late, so this loop (which runs every
+          # ~9 minutes) starts it instead: 22:00 UTC Sun-Fri = 8:00 am AEST Mon-Sat.
+          if [ "$(date -u +%H)" -ge 22 ] && [ "$(date -u +%u)" != 6 ]; then
+            since=$(date -u -d '8 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+            sent=$(gh run list --workflow=briefing.yml -R "$GITHUB_REPOSITORY" --created ">=$since" --json databaseId --jq length)
+            if [ "$sent" = 0 ]; then gh workflow run briefing.yml -R "$GITHUB_REPOSITORY" --ref main; fi
+          fi
           sleep 480
           gh workflow run run.yml -R "$GITHUB_REPOSITORY" --ref main

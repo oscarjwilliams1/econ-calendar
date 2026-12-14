@@ -1,28 +1,43 @@
 name: daily-briefing
 
-# 7:30 am AEST (UTC+10, Brisbane), Monday to Saturday = 21:30 UTC Sunday to Friday.
-# The US close (4 pm New York) is 7:00 am AEST in winter and 6:00 am in summer, so 7:30 am is
+# 8:00 am AEST (UTC+10, Brisbane), Monday to Saturday = 22:00 UTC Sunday to Friday.
+# The US close (4 pm New York) is 7:00 am AEST in winter and 6:00 am in summer, so 8:00 am is
 # after the close all year. Monday gives the week ahead, Saturday recaps Friday's close.
+# GitHub's timer can be hours late, so run.yml's 9-minute loop also starts this at 22:00 UTC.
+# Whichever starts second sees the first and skips (see the guard step).
 # Timer and manual runs only: no pull_request trigger, so forks never see the secrets.
 on:
   schedule:
-    - cron: "30 21 * * 0-5"
+    - cron: "0 22 * * 0-5"
   workflow_dispatch:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   send:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Guard against a second briefing
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          since=$(date -u -d '8 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          others=$(gh run list --workflow=briefing.yml -R "$GITHUB_REPOSITORY" --created ">=$since" --json databaseId --jq "[.[] | select(.databaseId != $GITHUB_RUN_ID)] | length")
+          if [ "${{ github.event_name }}" = schedule ] && [ "$others" != 0 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.guard.outputs.skip != '1'
+        uses: actions/checkout@v4
+      - if: steps.guard.outputs.skip != '1'
+        uses: actions/setup-python@v5
         with:
           python-version: "3.11"  # runners no longer ship 3.9; local tests run on 3.9
-      - run: pip install -r requirements.txt
+      - if: steps.guard.outputs.skip != '1'
+        run: pip install -r requirements.txt
       - name: Send briefing
+        if: steps.guard.outputs.skip != '1'
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}

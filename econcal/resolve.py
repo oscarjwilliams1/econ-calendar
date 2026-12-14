@@ -15,13 +15,34 @@ WAIT_MIN = 8                     # minutes after release before the first look
 BACKOFF = [0, 10, 15, 20, 30, 45, 60]  # minutes between attempts
 NEWS_AFTER_MIN = 120             # news is only consulted this long after the release
 RUN_BUDGET_S = 600               # stop picking up new releases after this many seconds
+RULES_VERSION = 2                # bump when the reading rules improve: stuck releases get a fresh look
 MIN_TRIES = 4                    # never call a release "unconfirmed" before this many real attempts
 GIVE_UP = dt.timedelta(days=5)   # ...but stop trying this long after the settle window
+ZERO_WORDS = re.compile(r"\b(no growth|did not grow|no change|unchanged|flat|zero|was nil|stagnat\w*)\b", re.I)
 NUM = re.compile(r"-?\d+(?:[.,]\d+)?")
 FALLING = re.compile(r"\b(fell|fall|falls|falling|declin\w*|decreas\w*|down|contract\w*|minus|negative|dropped|drop|slipped|shrank|deficit)\b", re.I)
 HELD = re.compile(r"\b(unchanged|held|hold|holds|kept|keep|keeps|maintain\w*|leave|left|steady)\b[^.]{0,60}"
                   r"\b(cash rate|bank rate|policy rate|interest rates?|target range|key ECB interest rates|"
                   r"loan prime rates?|LPR|benchmark)", re.I)
+
+
+_UNI = {"¼": ".25", "½": ".5", "¾": ".75", "⅛": ".125", "⅜": ".375", "⅝": ".625", "⅞": ".875"}
+_FRAC = re.compile(r"(?<![\d/])(?:(\d+)[\s-]+)?(\d)/(\d{1,2})(?![\d/])")
+
+
+def _decimal_fractions(text):
+    """'4-1/4 percent' -> '4.25 percent': central banks print rate ranges as fractions."""
+    for k, v in _UNI.items():
+        text = re.sub(r"(\d)\s*" + k, lambda m: m.group(1) + v, text)
+        text = text.replace(k, "0" + v)
+
+    def one(m):
+        whole, a, b = m.group(1), int(m.group(2)), int(m.group(3))
+        if not b or a >= b:
+            return m.group(0)
+        val = (int(whole) if whole else 0) + a / b
+        return ("%.3f" % val).rstrip("0").rstrip(".") if val != int(val) else str(int(val))
+    return _FRAC.sub(one, text)
 
 
 def _digits_in(value, text):
@@ -30,13 +51,15 @@ def _digits_in(value, text):
     '0.4%' matches 'rose 0.4 percent'; '119K' matches '119,000'; '4.00%' matches '4 percent'
     only when followed by a percent unit; a negative value also needs a minus sign or a falling word.
     """
-    value, text = norm_minus(value or ""), norm_minus(text or "")
+    value, text = norm_minus(value or ""), _decimal_fractions(norm_minus(text or ""))
     m = NUM.search(value)
     if not m:
         return False
     negative = m.group(0).startswith("-")
     core = m.group(0).lstrip("-").replace(",", "")
     norm = text.replace(",", "")
+    if float(core.replace(",", ".") or 0) == 0 and ZERO_WORDS.search(norm):
+        return True  # statisticians write 0.0% as "no growth" / "unchanged"
     end = r"(?!\d|[.,]\d)"
     pats = [r"(?<![\d.])%s%s" % (re.escape(core), end)]
     if "." in core:
@@ -267,6 +290,9 @@ def run(store, now=None, log=print, max_calls=25, backfill=False):
         if rec["status"] == "unconfirmed" and rec["attempts"] < MIN_TRIES and not too_old:
             rec["status"] = "pending"  # given up on too early (e.g. the scheduler skipped runs): keep trying
             store.touch(rec)
+        if rec["status"] == "unconfirmed" and rec.get("rules", 1) < RULES_VERSION and not too_old:
+            rec.update(status="pending", attempts=0, last_attempt=None, doc_hashes={}, rules=RULES_VERSION)
+            store.touch(rec)  # a reading bug was fixed since we gave up on this one
         news_upgrade = rec["status"] == "confirmed" and rec.get("source_kind") == "news" and "news" not in ev["src"]
         if rec["status"] not in ("scheduled", "pending") and not news_upgrade:
             continue

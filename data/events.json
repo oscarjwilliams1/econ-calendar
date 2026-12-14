@@ -537,7 +537,7 @@
    "updated": "2026-11-30T04:30:21Z"
   },
   {
-   "attempts": 3,
+   "attempts": 1,
    "doc_hash": null,
    "doc_hashes": {},
    "event_id": "au_westpac",
@@ -551,7 +551,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-08T01:55:10Z",
+   "last_attempt": "2026-12-14T13:38:46Z",
    "markets": {
     "computed": "2026-11-30T04:24:58Z",
     "rows": [
@@ -653,7 +653,7 @@
    "source_name": "Westpac",
    "source_url": null,
    "start": "2026-11-09T23:30:00Z",
-   "status": "unconfirmed",
+   "status": "pending",
    "summary": [],
    "time_source": "calendar",
    "title": "AU Westpac Consumer Confidence",
@@ -1784,7 +1784,7 @@
    "updated": "2026-11-30T04:30:48Z"
   },
   {
-   "attempts": 3,
+   "attempts": 1,
    "doc_hash": null,
    "doc_hashes": {},
    "event_id": "cn_lpr",
@@ -1805,7 +1805,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-08T01:55:10Z",
+   "last_attempt": "2026-12-14T13:38:51Z",
    "markets": {
     "computed": "2026-11-30T04:24:58Z",
     "rows": [
@@ -1928,7 +1928,7 @@
    "source_name": "People's Bank of China",
    "source_url": null,
    "start": "2026-11-20T01:00:00Z",
-   "status": "unconfirmed",
+   "status": "pending",
    "summary": [],
    "time_source": "calendar",
    "title": "CN Loan Prime Rate",
@@ -3412,7 +3412,7 @@
    "updated": "2026-12-08T01:55:31Z"
   },
   {
-   "attempts": 8,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "au_nab",
    "fields": [
@@ -3425,7 +3425,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-08T05:52:24Z",
+   "last_attempt": "2026-12-14T13:38:30Z",
    "markets": {
     "computed": "2026-12-08T01:55:55Z",
     "rows": [
@@ -3464,7 +3464,7 @@
    "source_name": "NAB",
    "source_url": null,
    "start": "2026-12-08T00:30:00Z",
-   "status": "unconfirmed",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "AU NAB Business Confidence",
@@ -3666,14 +3666,12 @@
    "updated": "2026-12-08T04:36:21Z"
   },
   {
-   "attempts": 6,
-   "doc_hashes": {
-    "https://www.stats.gov.cn/english/PressRelease/202611/t20261111_1965808.html": "3472a629cc9e20f91970fcbe30388a1e088c97d2"
-   },
+   "attempts": 1,
+   "doc_hashes": {},
    "event_id": "cn_cpi",
    "fields": [
     {
-     "actual": null,
+     "actual": "0.6%",
      "forecast": "0.6%",
      "label": "CPI y/y",
      "previous": "0.7%",
@@ -3688,7 +3686,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-09T07:14:08Z",
+   "last_attempt": "2026-12-14T13:38:32Z",
    "markets": {
     "computed": "2026-12-09T04:50:18Z",
     "rows": [
@@ -3722,17 +3720,21 @@
      }
     ]
    },
-   "period": null,
+   "period": "November 2026",
    "region": "CN",
+   "source_kind": "official",
    "source_name": "National Bureau of Statistics of China",
-   "source_url": null,
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261210_1966056.html",
    "start": "2026-12-09T01:30:00Z",
-   "status": "unconfirmed",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "China's Consumer Price Index increased by 0.6% on a year-on-year basis in November 2026, slowing slightly compared to the prior reading of 0.7%. On a month-on-month basis, the consumer price index decreased by 0.2%. Urban areas experienced a year-on-year price increase of 0.7%, while rural areas recorded a growth of 0.6%.",
+    "Across major categories, food prices fell by 3.7% compared to the same period last year, driven down significantly by a 23.6% drop in fresh vegetables and a 9.0% decline in pork prices. Conversely, non-food prices rose by 1.6% year on year. Among the non-food components, transportation and telecommunication increased by 6.1%, health care and medical services grew by 2.9%, and education, culture and recreation rose by 1.6%. Meanwhile, residence prices decreased by 0.3%."
+   ],
    "time_source": "feed",
    "title": "CN Inflation Rate",
    "uid": "cn_cpi-20261209",
-   "updated": "2026-12-09T07:30:56Z"
+   "updated": "2026-12-14T13:38:41Z"
   },
   {
    "attempts": 6,
@@ -3820,15 +3822,13 @@
    "updated": "2026-12-09T17:35:01Z"
   },
   {
-   "attempts": 9,
+   "attempts": 1,
    "doc_hash": null,
-   "doc_hashes": {
-    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": "814efa5ed528bcd84e08073032c8f36c976765c6"
-   },
+   "doc_hashes": {},
    "event_id": "us_fed_rate",
    "fields": [
     {
-     "actual": null,
+     "actual": "4.25%",
      "forecast": "4.25%",
      "label": "Fed funds rate (upper)",
      "previous": "4.00%",
@@ -3836,7 +3836,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-10T00:54:42Z",
+   "last_attempt": "2026-12-14T13:38:28Z",
    "markets": {
     "computed": "2026-12-09T20:08:00Z",
     "rows": [
@@ -3961,17 +3961,22 @@
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
-   "period": null,
+   "period": "December 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "Federal Reserve",
-   "source_url": null,
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "start": "2026-12-09T19:00:00Z",
-   "status": "unconfirmed",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The Federal Open Market Committee voted unanimously to raise the target range for the federal funds rate by 1/4 percentage point, bringing the upper bound to 4.25 percent. This decision aligns with the ongoing effort to support a timely return of inflation to the 2 percent goal.",
+    "Economic activity continues to expand at a strong pace, supported by resilient domestic spending, strong productivity growth, and robust capital investment. Meanwhile, job gains have kept pace with the workforce and the unemployment rate has changed little.",
+    "Inflation remains elevated, prompting the Committee to take this policy action to deliver price stability. Voting for the monetary policy action were the 12 members of the Committee."
+   ],
    "time_source": "feed",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20261209",
-   "updated": "2026-12-10T01:03:09Z"
+   "updated": "2026-12-14T13:38:30Z"
   },
   {
    "attempts": 5,
@@ -4243,7 +4248,7 @@
    "updated": "2026-12-10T14:36:47Z"
   },
   {
-   "attempts": 9,
+   "attempts": 1,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/latest": "db6707fec327ab875413357277ae20dc12258d38"
@@ -4259,7 +4264,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-11T12:55:37Z",
+   "last_attempt": "2026-12-14T13:38:41Z",
    "markets": {
     "computed": "2026-12-11T08:10:59Z",
     "rows": [
@@ -4298,7 +4303,7 @@
    "source_name": "Office for National Statistics",
    "source_url": null,
    "start": "2026-12-11T07:00:00Z",
-   "status": "unconfirmed",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "GB GDP MoM",

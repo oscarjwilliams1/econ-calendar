@@ -383,3 +383,16 @@ class NewFeatures(unittest.TestCase):
     def test_aest(self):
         t = dt.datetime(2026, 12, 4, 13, 30, tzinfo=UTC)
         self.assertEqual(notes.aest(t), "Fri 4 Dec, 11:30 pm AEST")
+
+
+class RateReading(unittest.TestCase):
+    def test_fed_range_printed_as_fractions(self):
+        t = "raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent"
+        self.assertTrue(resolve._digits_in("4.25%", t))
+        self.assertFalse(resolve._digits_in("4.50%", t))
+        self.assertEqual(resolve._decimal_fractions("5¼ and 3/8"), "5.25 and 0.375")
+
+    def test_zero_written_as_words(self):
+        self.assertTrue(resolve._digits_in("0.0%", "GDP saw no growth in October"))
+        self.assertFalse(resolve._digits_in("0.0%", "GDP grew 0.3% in October"))
+        self.assertFalse(resolve._digits_in("0.4%", "no growth"))

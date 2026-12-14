@@ -4349,7 +4349,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": "4.9%",
+     "forecast": "5.0%",
      "label": "Industrial production y/y",
      "previous": "4.8%",
      "previous_revised": null
@@ -4368,7 +4368,7 @@
    "time_source": "feed",
    "title": "CN Industrial Production YoY",
    "uid": "cn_ip-20261215",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-14T21:50:25Z"
   },
   {
    "attempts": 0,
@@ -4440,7 +4440,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": "-0.2%",
+     "forecast": "-0.1%",
      "label": "PPI m/m",
      "previous": "0.3%",
      "previous_revised": null
@@ -4466,7 +4466,7 @@
    "time_source": "feed",
    "title": "US PPI",
    "uid": "us_ppi-20261215",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-14T21:50:25Z"
   },
   {
    "attempts": 0,
@@ -4720,7 +4720,7 @@
     },
     {
      "actual": null,
-     "forecast": "20.5K",
+     "forecast": "23.0K",
      "label": "Employment change",
      "previous": "-43.5K",
      "previous_revised": null
@@ -4739,7 +4739,7 @@
    "time_source": "feed",
    "title": "AU Unemployment Rate",
    "uid": "au_unemp-20261217",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-14T21:50:25Z"
   },
   {
    "attempts": 0,
@@ -5090,7 +5090,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": "-0.2%",
+     "forecast": "-0.3%",
      "label": "Retail sales m/m",
      "previous": "0.7%",
      "previous_revised": null
@@ -5109,7 +5109,7 @@
    "time_source": "feed",
    "title": "GB Retail Sales MoM",
    "uid": "uk_retail-20261218",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-14T21:50:25Z"
   },
   {
    "attempts": 0,
@@ -10179,10 +10179,10 @@
   "earnings_full": "2026-12-14T20:04:40Z",
   "earnings_quick": "2026-12-14T20:04:40Z",
   "failures": 0,
-  "feed_checked": "2026-12-14T20:51:25Z",
+  "feed_checked": "2026-12-14T21:50:25Z",
   "holidays_checked": "2026-12-07T22:40:47Z",
   "odds_checked": "2026-12-14T20:04:40Z",
   "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "e9638c28cdc23c23ccb6171444790de4ecd57944c3517251db7a8cbf7db40d29"
+  "site_hash": "140cff7b05a28cad65b1a2efb80b519986425921b79201dd1c465edc557c0dc2"
  }
 }

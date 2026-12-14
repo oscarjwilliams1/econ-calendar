@@ -5484,6 +5484,34 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "uk_gdp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "GDP m/m",
+     "previous": "0.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Office for National Statistics",
+   "source_url": null,
+   "start": "2027-01-15T07:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB GDP MoM",
+   "uid": "uk_gdp-20270115",
+   "updated": "2026-12-14T22:41:36Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "us_retail",
    "fields": [
@@ -10180,9 +10208,9 @@
   "earnings_quick": "2026-12-14T22:07:23Z",
   "failures": 0,
   "feed_checked": "2026-12-14T21:50:25Z",
-  "holidays_checked": "2026-12-07T22:40:47Z",
+  "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-14T20:04:40Z",
-  "schedule_refreshed": "2026-12-07T22:41:01Z",
-  "site_hash": "aa2d9374d71d2f88623ca5fa2704d913fa8d034c7020e698bb5cdd45768ed0ba"
+  "schedule_refreshed": "2026-12-14T22:41:35Z",
+  "site_hash": "c7274ad28ad9856c53935046741585a76515f9907b03c195706b6ae5a33c8bb6"
  }
 }

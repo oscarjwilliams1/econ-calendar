@@ -4665,7 +4665,7 @@
    "updated": "2026-12-15T14:41:46Z"
   },
   {
-   "attempts": 3,
+   "attempts": 4,
    "doc_hashes": {},
    "event_id": "au_pmi",
    "fields": [
@@ -4685,8 +4685,40 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-15T22:47:06Z",
-   "markets": null,
+   "last_attempt": "2026-12-15T23:12:06Z",
+   "markets": {
+    "computed": "2026-12-15T23:12:06Z",
+    "rows": [
+     {
+      "d5": 0.02,
+      "d60": 0.01,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "ASX 200",
+      "symbol": "^AXJO",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.0,
+      "d60": null,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": null,
+      "d60": null,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "AU",
    "source_name": "S&P Global",
@@ -4697,7 +4729,7 @@
    "time_source": "feed",
    "title": "AU S&P Global Flash PMIs",
    "uid": "au_pmi-20261216",
-   "updated": "2026-12-15T22:12:55Z"
+   "updated": "2026-12-15T23:12:06Z"
   },
   {
    "attempts": 0,
@@ -10413,6 +10445,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-15T20:24:13Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "b0dbfa9487b8157de36f56e8aa27b647a741d05bc4401be0e23bc4e38df5b2a2"
+  "site_hash": "ac395a742f60683ba873e2250676ffbc977e4684ea25393a2b803e8e3c1430d2"
  }
 }

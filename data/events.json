@@ -4315,7 +4315,7 @@
    "updated": "2026-12-14T14:54:34Z"
   },
   {
-   "attempts": 9,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "au_westpac",
    "fields": [
@@ -4328,7 +4328,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-15T05:24:31Z",
+   "last_attempt": "2026-12-15T05:41:34Z",
    "markets": {
     "computed": "2026-12-15T00:39:32Z",
     "rows": [
@@ -4364,15 +4364,16 @@
    },
    "period": null,
    "region": "AU",
+   "rules": 2,
    "source_name": "Westpac",
    "source_url": null,
    "start": "2026-12-14T23:30:00Z",
-   "status": "unconfirmed",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "AU Westpac Consumer Confidence",
    "uid": "au_westpac-20261215",
-   "updated": "2026-12-15T05:32:58Z"
+   "updated": "2026-12-15T05:41:34Z"
   },
   {
    "attempts": 1,
@@ -10308,10 +10309,10 @@
   "earnings_full": "2026-12-14T20:04:40Z",
   "earnings_quick": "2026-12-15T04:25:56Z",
   "failures": 0,
-  "feed_checked": "2026-12-15T04:42:41Z",
+  "feed_checked": "2026-12-15T05:41:34Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-15T02:12:00Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "36d594258c2f1217581bd97745e234827c6b576f3c87584db8403388d38d644d"
+  "site_hash": "46864779e2fe6aa83397a65c3f6e65b0e9d630b842626afed287476a7cb2b9d7"
  }
 }

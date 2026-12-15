@@ -4665,7 +4665,7 @@
    "updated": "2026-12-15T14:41:46Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hashes": {},
    "event_id": "au_pmi",
    "fields": [
@@ -4685,7 +4685,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-15T22:12:55Z",
+   "last_attempt": "2026-12-15T22:30:21Z",
    "markets": null,
    "period": null,
    "region": "AU",

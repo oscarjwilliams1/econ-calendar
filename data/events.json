@@ -4899,7 +4899,7 @@
    "odds": {
     "as_of": "2026-12-15",
     "cut": 2,
-    "hike": 85,
+    "hike": 78,
     "history": [
      {
       "cut": 2,
@@ -4982,11 +4982,11 @@
      {
       "cut": 2,
       "d": "2026-12-15",
-      "hike": 85,
-      "hold": 13
+      "hike": 78,
+      "hold": 20
      }
     ],
-    "hold": 13,
+    "hold": 20,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -5000,7 +5000,7 @@
    "time_source": "feed",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20261217",
-   "updated": "2026-12-15T02:12:00Z"
+   "updated": "2026-12-15T08:13:54Z"
   },
   {
    "attempts": 0,
@@ -6321,8 +6321,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-15",
-    "cut": 7,
-    "hike": 14,
+    "cut": 8,
+    "hike": 15,
     "history": [
      {
       "cut": 12,
@@ -6367,13 +6367,13 @@
       "hold": 71
      },
      {
-      "cut": 7,
+      "cut": 8,
       "d": "2026-12-15",
-      "hike": 14,
-      "hold": 79
+      "hike": 15,
+      "hold": 77
      }
     ],
-    "hold": 79,
+    "hold": 77,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionaustralia"
    },
@@ -6387,7 +6387,7 @@
    "time_source": "calendar",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20270209",
-   "updated": "2026-12-15T02:12:00Z"
+   "updated": "2026-12-15T08:13:53Z"
   },
   {
    "attempts": 0,
@@ -6939,8 +6939,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-15",
-    "cut": 7,
-    "hike": 56,
+    "cut": 6,
+    "hike": 58,
     "history": [
      {
       "cut": 6,
@@ -7021,13 +7021,13 @@
       "hold": 38
      },
      {
-      "cut": 7,
+      "cut": 6,
       "d": "2026-12-15",
-      "hike": 56,
-      "hold": 37
+      "hike": 58,
+      "hold": 36
      }
     ],
-    "hold": 37,
+    "hold": 36,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -7041,7 +7041,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270317",
-   "updated": "2026-12-15T02:12:00Z"
+   "updated": "2026-12-15T08:13:53Z"
   },
   {
    "attempts": 0,
@@ -7649,8 +7649,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-15",
-    "cut": 15,
-    "hike": 20,
+    "cut": 14,
+    "hike": 19,
     "history": [
      {
       "cut": 16,
@@ -7731,13 +7731,13 @@
       "hold": 66
      },
      {
-      "cut": 15,
+      "cut": 14,
       "d": "2026-12-15",
-      "hike": 20,
-      "hold": 65
+      "hike": 19,
+      "hold": 67
      }
     ],
-    "hold": 65,
+    "hold": 67,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -7751,7 +7751,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270428",
-   "updated": "2026-12-14T20:04:40Z"
+   "updated": "2026-12-15T08:13:53Z"
   },
   {
    "attempts": 0,
@@ -8859,8 +8859,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-15",
-    "cut": 12,
-    "hike": 6,
+    "cut": 13,
+    "hike": 9,
     "history": [
      {
       "cut": 11,
@@ -8941,13 +8941,13 @@
       "hold": 84
      },
      {
-      "cut": 12,
+      "cut": 13,
       "d": "2026-12-15",
-      "hike": 6,
-      "hold": 82
+      "hike": 9,
+      "hold": 78
      }
     ],
-    "hold": 82,
+    "hold": 78,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -8961,7 +8961,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270728",
-   "updated": "2026-12-15T02:12:00Z"
+   "updated": "2026-12-15T08:13:53Z"
   },
   {
    "attempts": 0,
@@ -10348,8 +10348,8 @@
   "failures": 0,
   "feed_checked": "2026-12-15T07:39:59Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
-  "odds_checked": "2026-12-15T02:12:00Z",
+  "odds_checked": "2026-12-15T08:13:54Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "b56908b5fb757ff8946a1311249fb7503b812e3944cb299892fa483d1d618daf"
+  "site_hash": "07e8bdcef103dbb0101b37d7ccac38093fceaca7c56b262769442b9eb89c0808"
  }
 }

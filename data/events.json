@@ -4501,12 +4501,12 @@
    "updated": "2026-12-15T03:10:40Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "uk_unemp",
    "fields": [
     {
-     "actual": null,
+     "actual": "4.7%",
      "forecast": "4.6%",
      "label": "Unemployment rate",
      "previous": "4.6%",
@@ -4521,19 +4521,24 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
+   "last_attempt": "2026-12-15T07:14:06Z",
    "markets": null,
-   "period": null,
+   "period": "August to October 2026",
    "region": "UK",
+   "source_kind": "official",
    "source_name": "Office for National Statistics",
-   "source_url": null,
+   "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest",
    "start": "2026-12-15T07:00:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The UK unemployment rate for the period from August to October 2026 was estimated at 4.7%. This reading represents a decrease compared with the previous year but sits slightly above the prior period reading. Meanwhile, the employment rate for people aged 16 to 64 years was estimated at 75.3%, which showed an increase of 0.4 percentage points on the year and 0.2 percentage points on the latest quarter. The economic inactivity rate for the same age group stood at 20.9%.",
+    "In addition to survey data, the UK Claimant Count for November 2026 increased to an estimated 1.697 million. Vacancies across the economy showed continued moderation, with early estimates for September to November 2026 indicating a decrease of 3,000 to 704,000 compared with the previous three-month period. Over the quarter, vacancy estimates fell across 11 of the 18 industry sectors, with construction seeing the largest decrease.",
+    "Growth in average weekly earnings showed further signs of cooling. Annual growth in regular pay, excluding bonuses, was 3.4% for August to October 2026, down from 3.6% in the previous period. Total pay growth including bonuses slowed to 3.3%. Real terms regular pay growth adjusted for inflation was down by 0.2% over the year."
+   ],
    "time_source": "feed",
    "title": "GB Unemployment Rate",
    "uid": "uk_unemp-20261215",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-15T07:14:09Z"
   },
   {
    "attempts": 0,
@@ -10313,6 +10318,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-15T02:12:00Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "327cc50d12000b57f7bfef845030fe14a446162c5e5c919c367cd1c6173a1aa8"
+  "site_hash": "1c24661f1f3e1d677800299de4c19bcd6b8d6464f058803c0025786a95b9ccfc"
  }
 }

@@ -4315,7 +4315,7 @@
    "updated": "2026-12-14T14:54:34Z"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "doc_hashes": {},
    "event_id": "au_westpac",
    "fields": [
@@ -4328,7 +4328,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-14T23:57:20Z",
+   "last_attempt": "2026-12-15T00:14:05Z",
    "markets": null,
    "period": null,
    "region": "AU",
@@ -10205,12 +10205,12 @@
  ],
  "meta": {
   "earnings_full": "2026-12-14T20:04:40Z",
-  "earnings_quick": "2026-12-14T22:07:23Z",
+  "earnings_quick": "2026-12-15T00:14:05Z",
   "failures": 0,
   "feed_checked": "2026-12-14T23:49:00Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-14T20:04:40Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "a50f16c6a99e33e83ff08a26c39b462b0e8192b9adcecf7bd7dec06719d82e13"
+  "site_hash": "f73de5727eccf673d719b696c0fad37c91a9b42ce887dbbed06f284b66b4c7cd"
  }
 }

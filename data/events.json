@@ -4573,39 +4573,43 @@
    "updated": "2026-12-15T08:05:19Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hash": null,
    "event_id": "us_ppi",
    "fields": [
     {
-     "actual": null,
+     "actual": "-0.1%",
      "forecast": "-0.1%",
      "label": "PPI m/m",
      "previous": "0.3%",
-     "previous_revised": null
+     "previous_revised": "0.1%"
     },
     {
-     "actual": null,
+     "actual": "0.4%",
      "forecast": "0.2%",
      "label": "Core PPI m/m",
      "previous": "0.3%",
-     "previous_revised": null
+     "previous_revised": "0.4%"
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-15T13:41:16Z",
+   "last_attempt": "2026-12-15T13:58:55Z",
    "markets": null,
-   "period": null,
+   "period": "November 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "U.S. Bureau of Labor Statistics",
-   "source_url": null,
+   "source_url": "https://www.bls.gov/news.release/ppi.nr0.htm",
    "start": "2026-12-15T13:30:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The Producer Price Index for final demand fell 0.1 percent in November, moving against the prior month's upward pace and coming in below expectations. On an unadjusted basis, final demand prices increased 5.7 percent for the 12 months ended in November. Meanwhile, the index for final demand less foods, energy, and trade services rose 0.4 percent during the month, maintaining the same rate as in October.",
+    "The overall monthly decline was driven by a sharp 1.4-percent drop in final demand goods, largely weighed down by a 6.8-percent decrease in final demand energy and an 0.8-percent decline in final demand foods. Within goods, gasoline prices fell significantly by 15.6 percent. In contrast, prices for final demand services moved up 0.5 percent following a decline of 0.2 percent in October, supported by an advance in trade services margins."
+   ],
    "time_source": "feed",
    "title": "US PPI",
    "uid": "us_ppi-20261215",
-   "updated": "2026-12-15T13:41:16Z"
+   "updated": "2026-12-15T13:59:02Z"
   },
   {
    "attempts": 0,
@@ -10350,6 +10354,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-15T08:13:54Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "b3452eb6e9447a8d370b80f7394e78838f90d51827eb4403a7b1e91e9d0b6b05"
+  "site_hash": "d2edbf83b5a5fe0a4ce908dcaaf45e8bfb0ead0fdff605360ca9a6a64201a480"
  }
 }

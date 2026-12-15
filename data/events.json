@@ -4573,7 +4573,7 @@
    "updated": "2026-12-15T08:05:19Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "us_ppi",
    "fields": [
@@ -4593,19 +4593,19 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-15T13:41:16Z",
    "markets": null,
    "period": null,
    "region": "US",
    "source_name": "U.S. Bureau of Labor Statistics",
    "source_url": null,
    "start": "2026-12-15T13:30:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "US PPI",
    "uid": "us_ppi-20261215",
-   "updated": "2026-12-14T21:50:25Z"
+   "updated": "2026-12-15T13:41:16Z"
   },
   {
    "attempts": 0,
@@ -10350,6 +10350,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-15T08:13:54Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "b2f4b86e877dd9a69f6e0e5523f770786b987e7b8d7e021ecccabbdd1cbd9d8c"
+  "site_hash": "b3452eb6e9447a8d370b80f7394e78838f90d51827eb4403a7b1e91e9d0b6b05"
  }
 }

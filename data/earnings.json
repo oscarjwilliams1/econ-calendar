@@ -1515,8 +1515,8 @@
   "fiscal_q": "Sep/2026",
   "market_cap": 188662039000.0,
   "eps_forecast": null,
-  "n_ests": "3",
-  "updated": "2026-12-15T10:44:34Z",
+  "n_ests": "1",
+  "updated": "2026-12-15T12:50:44Z",
   "sector": "Energy",
   "industry": "Coal Mining",
   "history_checked": "2026-12-02",
@@ -7200,9 +7200,9 @@
   "time": "post",
   "fiscal_q": "Nov/2026",
   "market_cap": 857207800000.0,
-  "eps_forecast": "38.01",
+  "eps_forecast": "38.22",
   "n_ests": "8",
-  "updated": "2026-12-12T07:59:19Z",
+  "updated": "2026-12-15T12:50:47Z",
   "last_year_eps": "4.61",
   "sector": "Technology",
   "industry": "Semiconductors",
@@ -7938,7 +7938,7 @@
   "market_cap": 293846680000.0,
   "eps_forecast": "1.56",
   "n_ests": "10",
-  "updated": "2026-12-15T08:39:05Z",
+  "updated": "2026-12-15T12:50:42Z",
   "last_year_eps": "1.95",
   "sector": "Technology",
   "industry": "Computer Software: Prepackaged Software",
@@ -7974,8 +7974,8 @@
     "sur": 51.16
    }
   ],
-  "eps": "1.95",
-  "surprise": null,
+  "eps": "1.68",
+  "surprise": 7.69,
   "move_tried": true
  },
  "ORLY-Sep2026": {

@@ -4594,7 +4594,60 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-15T13:58:55Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-15T14:41:46Z",
+    "rows": [
+     {
+      "d5": -0.23,
+      "d60": -0.38,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.3,
+      "d60": -0.35,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.22,
+      "d60": -0.34,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.4,
+      "d60": 0.4,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.01,
+      "d60": -0.07,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.16,
+      "d60": -0.65,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.05,
+      "d60": -0.01,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "November 2026",
    "region": "US",
    "source_kind": "official",
@@ -4609,7 +4662,7 @@
    "time_source": "feed",
    "title": "US PPI",
    "uid": "us_ppi-20261215",
-   "updated": "2026-12-15T13:59:02Z"
+   "updated": "2026-12-15T14:41:46Z"
   },
   {
    "attempts": 0,
@@ -10360,6 +10413,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-15T14:16:18Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "f7004c9474df7f5650d1164e85c265e69938883d1178a0d0bdc7a80d43940dbe"
+  "site_hash": "5d5cbcfcc365ad27ab7bf0339c4748b299fd4bd33b98e75b747a5acd8b74b6dc"
  }
 }

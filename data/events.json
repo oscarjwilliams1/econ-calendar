@@ -4853,7 +4853,7 @@
     },
     {
      "actual": null,
-     "forecast": "54.4",
+     "forecast": "54.5",
      "label": "Flash services PMI",
      "previous": "54.7",
      "previous_revised": null
@@ -4872,7 +4872,7 @@
    "time_source": "feed",
    "title": "US S&P Global Flash PMIs",
    "uid": "us_pmi-20261216",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-15T22:21:30Z"
   },
   {
    "attempts": 0,
@@ -10407,12 +10407,12 @@
  ],
  "meta": {
   "earnings_full": "2026-12-15T16:05:53Z",
-  "earnings_quick": "2026-12-15T20:15:18Z",
+  "earnings_quick": "2026-12-15T22:21:30Z",
   "failures": 0,
-  "feed_checked": "2026-12-15T21:22:57Z",
+  "feed_checked": "2026-12-15T22:21:30Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-15T20:24:13Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "25bb28633abcb2b7b295954814e9827bc8368d7a215a38236dfda9d395fa6c1c"
+  "site_hash": "b0dbfa9487b8157de36f56e8aa27b647a741d05bc4401be0e23bc4e38df5b2a2"
  }
 }

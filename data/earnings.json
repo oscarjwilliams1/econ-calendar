@@ -7936,7 +7936,7 @@
   "market_cap": 298140369000.0,
   "eps_forecast": "1.56",
   "n_ests": "10",
-  "updated": "2026-12-15T16:07:47Z",
+  "updated": "2026-12-15T22:21:42Z",
   "last_year_eps": "1.95",
   "sector": "Technology",
   "industry": "Computer Software: Prepackaged Software",
@@ -7977,7 +7977,8 @@
   "move_tried": true,
   "history_tries": 1,
   "revenue_checked": "2026-12-16",
-  "revenue_tries": 1
+  "revenue_tries": 1,
+  "move": 9.86
  },
  "ORLY-Sep2026": {
   "uid": "ORLY-Sep2026",

@@ -4375,12 +4375,12 @@
    "updated": "2026-12-15T00:39:32Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "cn_ip",
    "fields": [
     {
-     "actual": null,
+     "actual": "4.6%",
      "forecast": "5.0%",
      "label": "Industrial production y/y",
      "previous": "4.8%",
@@ -4388,27 +4388,31 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-15T02:11:44Z",
    "markets": null,
-   "period": null,
+   "period": "November 2026",
    "region": "CN",
+   "source_kind": "official",
    "source_name": "National Bureau of Statistics of China",
-   "source_url": null,
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html",
    "start": "2026-12-15T02:00:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Industrial production grew at a slower pace in November compared to the prior month. The total value added of industrial enterprises above the designated size increased by 4.6 percent year on year, coming in below the previous reading of 4.8 percent and the 5.0 percent forecast.",
+    "By sector, mining value added rose by 0.3 percent year on year, manufacturing grew by 4.8 percent, and the production and supply of electricity, heat power, gas and water increased by 7.3 percent. Advanced sectors demonstrated strong momentum, with equipment manufacturing expanding by 10.2 percent and high-tech manufacturing surging by 18.3 percent relative to the same period last year."
+   ],
    "time_source": "feed",
    "title": "CN Industrial Production YoY",
    "uid": "cn_ip-20261215",
-   "updated": "2026-12-14T21:50:25Z"
+   "updated": "2026-12-15T02:11:56Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "cn_retail",
    "fields": [
     {
-     "actual": null,
+     "actual": "0.5%",
      "forecast": "0.8%",
      "label": "Retail sales y/y",
      "previous": "0.4%",
@@ -4416,19 +4420,20 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-15T02:11:44Z",
    "markets": null,
-   "period": null,
+   "period": "November 2026",
    "region": "CN",
+   "source_kind": "official",
    "source_name": "National Bureau of Statistics of China",
-   "source_url": null,
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html",
    "start": "2026-12-15T02:00:00Z",
-   "status": "scheduled",
+   "status": "confirmed",
    "summary": [],
    "time_source": "feed",
    "title": "CN Retail Sales YoY",
    "uid": "cn_retail-20261215",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-15T02:12:00Z"
   },
   {
    "attempts": 0,
@@ -4792,7 +4797,7 @@
    "odds": {
     "as_of": "2026-12-15",
     "cut": 2,
-    "hike": 78,
+    "hike": 85,
     "history": [
      {
       "cut": 2,
@@ -4875,11 +4880,11 @@
      {
       "cut": 2,
       "d": "2026-12-15",
-      "hike": 78,
-      "hold": 20
+      "hike": 85,
+      "hold": 13
      }
     ],
-    "hold": 20,
+    "hold": 13,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -4893,7 +4898,7 @@
    "time_source": "feed",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20261217",
-   "updated": "2026-12-14T14:02:40Z"
+   "updated": "2026-12-15T02:12:00Z"
   },
   {
    "attempts": 0,
@@ -4921,7 +4926,7 @@
    "odds": {
     "as_of": "2026-12-15",
     "cut": 2,
-    "hike": 97,
+    "hike": 96,
     "history": [
      {
       "cut": 2,
@@ -5004,11 +5009,11 @@
      {
       "cut": 2,
       "d": "2026-12-15",
-      "hike": 97,
-      "hold": 1
+      "hike": 96,
+      "hold": 2
      }
     ],
-    "hold": 1,
+    "hold": 2,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisioneu"
    },
@@ -5022,7 +5027,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20261217",
-   "updated": "2026-12-14T14:02:40Z"
+   "updated": "2026-12-15T02:12:00Z"
   },
   {
    "attempts": 0,
@@ -6214,8 +6219,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-15",
-    "cut": 8,
-    "hike": 15,
+    "cut": 7,
+    "hike": 14,
     "history": [
      {
       "cut": 12,
@@ -6260,13 +6265,13 @@
       "hold": 71
      },
      {
-      "cut": 8,
+      "cut": 7,
       "d": "2026-12-15",
-      "hike": 15,
-      "hold": 77
+      "hike": 14,
+      "hold": 79
      }
     ],
-    "hold": 77,
+    "hold": 79,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionaustralia"
    },
@@ -6280,7 +6285,7 @@
    "time_source": "calendar",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20270209",
-   "updated": "2026-12-14T20:04:40Z"
+   "updated": "2026-12-15T02:12:00Z"
   },
   {
    "attempts": 0,
@@ -6832,7 +6837,7 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-15",
-    "cut": 6,
+    "cut": 7,
     "hike": 56,
     "history": [
      {
@@ -6914,13 +6919,13 @@
       "hold": 38
      },
      {
-      "cut": 6,
+      "cut": 7,
       "d": "2026-12-15",
       "hike": 56,
-      "hold": 38
+      "hold": 37
      }
     ],
-    "hold": 38,
+    "hold": 37,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -6934,7 +6939,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270317",
-   "updated": "2026-12-14T20:04:40Z"
+   "updated": "2026-12-15T02:12:00Z"
   },
   {
    "attempts": 0,
@@ -8210,7 +8215,7 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-15",
-    "cut": 16,
+    "cut": 17,
     "hike": 22,
     "history": [
      {
@@ -8292,13 +8297,13 @@
       "hold": 63
      },
      {
-      "cut": 16,
+      "cut": 17,
       "d": "2026-12-15",
       "hike": 22,
-      "hold": 62
+      "hold": 61
      }
     ],
-    "hold": 62,
+    "hold": 61,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -8312,7 +8317,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2026-12-14T20:04:40Z"
+   "updated": "2026-12-15T02:12:00Z"
   },
   {
    "attempts": 0,
@@ -8752,8 +8757,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-15",
-    "cut": 13,
-    "hike": 5,
+    "cut": 12,
+    "hike": 6,
     "history": [
      {
       "cut": 11,
@@ -8834,9 +8839,9 @@
       "hold": 84
      },
      {
-      "cut": 13,
+      "cut": 12,
       "d": "2026-12-15",
-      "hike": 5,
+      "hike": 6,
       "hold": 82
      }
     ],
@@ -8854,7 +8859,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270728",
-   "updated": "2026-12-14T14:02:40Z"
+   "updated": "2026-12-15T02:12:00Z"
   },
   {
    "attempts": 0,
@@ -10241,8 +10246,8 @@
   "failures": 0,
   "feed_checked": "2026-12-15T01:46:37Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
-  "odds_checked": "2026-12-14T20:04:40Z",
+  "odds_checked": "2026-12-15T02:12:00Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "b0b87ef28d10347df322ed0e0629fb59c0d3a1d99a5bcd253ef74094aafb5ee9"
+  "site_hash": "0913e9ecb118c92eb00f1f3a87f53106c4305dab73dcbbf77406778adc41ba59"
  }
 }

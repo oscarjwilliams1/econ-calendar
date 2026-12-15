@@ -4665,7 +4665,7 @@
    "updated": "2026-12-15T14:41:46Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "au_pmi",
    "fields": [
@@ -4685,19 +4685,19 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-15T22:12:55Z",
    "markets": null,
    "period": null,
    "region": "AU",
    "source_name": "S&P Global",
    "source_url": null,
    "start": "2026-12-15T22:00:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "AU S&P Global Flash PMIs",
    "uid": "au_pmi-20261216",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-15T22:12:55Z"
   },
   {
    "attempts": 0,
@@ -10413,6 +10413,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-15T20:24:13Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "ef8c82677002596d4eb1015d2a9a58b0a180845ccde874ba738c486e25e1d64c"
+  "site_hash": "25bb28633abcb2b7b295954814e9827bc8368d7a215a38236dfda9d395fa6c1c"
  }
 }

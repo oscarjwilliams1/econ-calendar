@@ -325,7 +325,8 @@ def run(store, now=None, log=print, max_calls=25, backfill=False):
             continue
         start = parse_iso(rec["start"])
         settled = start + dt.timedelta(hours=ev["settle_hours"])
-        too_old = now > settled + GIVE_UP
+        stale_rules = rec.get("rules", 1) < RULES_VERSION and now < start + dt.timedelta(days=30)
+        too_old = now > settled + GIVE_UP and not stale_rules  # new reading rules earn one more look
         if rec["status"] == "unconfirmed" and rec["attempts"] < MIN_TRIES and not too_old:
             rec["status"] = "pending"  # given up on too early (e.g. the scheduler skipped runs): keep trying
             store.touch(rec)
@@ -335,10 +336,11 @@ def run(store, now=None, log=print, max_calls=25, backfill=False):
         news_upgrade = rec["status"] == "confirmed" and rec.get("source_kind") == "news" and "news" not in ev["src"]
         if (rec["status"] == "confirmed" and "news" not in ev["src"] and ev["kind"] != "text"
                 and any(not f.get("actual") for f in rec["fields"])
-                and now < start + dt.timedelta(days=TOPUP_DAYS) and rec.get("topups", 0) < 6
+                and (now < start + dt.timedelta(days=TOPUP_DAYS) or stale_rules) and rec.get("topups", 0) < 6
                 and tried < max_calls and _due_topup(rec, now)):
             rec["topups"] = rec.get("topups", 0) + 1
             rec["last_topup"] = iso(now)
+            rec["rules"] = RULES_VERSION
             tried += 1
             try:
                 _topup(rec, store, now, log, cache)

@@ -1,5 +1,6 @@
 """After a release: read the official document (or news headlines as a fallback),
 have Gemini extract the actual figures and write the summary, and verify every number."""
+import copy
 import datetime as dt
 import hashlib
 import re
@@ -208,6 +209,11 @@ def _due(rec, now):
     return True
 
 
+def _due_topup(rec, now):
+    last = rec.get("last_topup")
+    return not last or now >= parse_iso(last) + dt.timedelta(hours=4)
+
+
 def _reason(ans):
     return ans.get("reason", "") if isinstance(ans, dict) else "unexpected answer"
 
@@ -218,6 +224,8 @@ def resolve_one(rec, store, now=None, log=print, cache=None):
     ev = BY_ID[rec["event_id"]]
     start = parse_iso(rec["start"])
     local_date = local_date_of(rec)
+    if "news" in ev["src"] and now < start + dt.timedelta(minutes=NEWS_AFTER_MIN):
+        return False  # news-only release: nothing to read yet, and this is not a failed attempt
     rec["attempts"] += 1
     rec["last_attempt"] = iso(now)
     if rec["status"] == "scheduled":
@@ -270,6 +278,28 @@ def resolve_one(rec, store, now=None, log=print, cache=None):
     return False
 
 
+TOPUP_DAYS = 3                   # a confirmed release with blank figures is re-read for this long
+
+
+def _topup(rec, store, now, log, cache):
+    """Re-read a confirmed release and fill only the figures that are still blank."""
+    trial = copy.deepcopy(rec)
+    trial.update(status="pending", doc_hashes={})
+    if not resolve_one(trial, store, now, lambda *_: None, cache):
+        return False
+    filled = False
+    for f, t in zip(rec["fields"], trial["fields"]):
+        if not f.get("actual") and t.get("actual"):
+            f["actual"] = t["actual"]
+            filled = True
+        if not f.get("previous") and t.get("previous"):
+            f["previous"] = t["previous"]
+    if filled:
+        log("  %s: filled in a missing figure" % rec["uid"])
+        store.touch(rec)
+    return filled
+
+
 def run(store, now=None, log=print, max_calls=25, backfill=False):
     """Resolve every due release. Returns (confirmed, attempted).
 
@@ -294,6 +324,21 @@ def run(store, now=None, log=print, max_calls=25, backfill=False):
             rec.update(status="pending", attempts=0, last_attempt=None, doc_hashes={}, rules=RULES_VERSION)
             store.touch(rec)  # a reading bug was fixed since we gave up on this one
         news_upgrade = rec["status"] == "confirmed" and rec.get("source_kind") == "news" and "news" not in ev["src"]
+        if (rec["status"] == "confirmed" and "news" not in ev["src"] and ev["kind"] != "text"
+                and any(not f.get("actual") for f in rec["fields"])
+                and now < start + dt.timedelta(days=TOPUP_DAYS) and rec.get("topups", 0) < 6
+                and tried < max_calls and _due_topup(rec, now)):
+            rec["topups"] = rec.get("topups", 0) + 1
+            rec["last_topup"] = iso(now)
+            tried += 1
+            try:
+                _topup(rec, store, now, log, cache)
+            except GeminiQuota as e:
+                log("  resolve: Gemini quota used up (%s); stopping for this run" % e)
+                break
+            except Exception as e:
+                log("  %s: top-up failed: %r" % (rec["uid"], e))
+            continue
         if rec["status"] not in ("scheduled", "pending") and not news_upgrade:
             continue
         past_settle = now > settled

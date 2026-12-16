@@ -3,41 +3,26 @@ name: daily-briefing
 # 8:00 am AEST (UTC+10, Brisbane), Monday to Saturday = 22:00 UTC Sunday to Friday.
 # The US close (4 pm New York) is 7:00 am AEST in winter and 6:00 am in summer, so 8:00 am is
 # after the close all year. Monday gives the week ahead, Saturday recaps Friday's close.
-# GitHub's timer can be hours late, so run.yml's 9-minute loop also starts this at 22:00 UTC.
-# Whichever starts second sees the first and skips (see the guard step).
-# Timer and manual runs only: no pull_request trigger, so forks never see the secrets.
+# GitHub's own timer fires hours late (and sometimes early), so it is not used here at all:
+# run.yml's 9-minute loop starts this at 22:00 UTC. Manual runs always send.
+# Manual and chained runs only: no pull_request trigger, so forks never see the secrets.
 on:
-  schedule:
-    - cron: "0 22 * * 0-5"
   workflow_dispatch:
 
 permissions:
   contents: read
-  actions: read
 
 jobs:
   send:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Guard against a second briefing
-        id: guard
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          since=$(date -u -d '8 hours ago' +%Y-%m-%dT%H:%M:%SZ)
-          others=$(gh run list --workflow=briefing.yml -R "$GITHUB_REPOSITORY" --created ">=$since" --json databaseId --jq "[.[] | select(.databaseId != $GITHUB_RUN_ID)] | length")
-          if [ "${{ github.event_name }}" = schedule ] && [ "$others" != 0 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; fi
-      - if: steps.guard.outputs.skip != '1'
-        uses: actions/checkout@v4
-      - if: steps.guard.outputs.skip != '1'
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"  # runners no longer ship 3.9; local tests run on 3.9
-      - if: steps.guard.outputs.skip != '1'
-        run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt
       - name: Send briefing
-        if: steps.guard.outputs.skip != '1'
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}

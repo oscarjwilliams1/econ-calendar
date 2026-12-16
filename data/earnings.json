@@ -503,8 +503,8 @@
     "sur": 1.55
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "AEM-Sep2026": {
   "uid": "AEM-Sep2026",
@@ -552,8 +552,8 @@
     "sur": 5.08
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "AMAT-Oct2026": {
   "uid": "AMAT-Oct2026",
@@ -1056,8 +1056,8 @@
     "sur": -5.11
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "AVGO-Oct2026": {
   "uid": "AVGO-Oct2026",
@@ -1503,25 +1503,25 @@
     "sur": 0.0
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "BHP-Sep2026": {
   "uid": "BHP-Sep2026",
   "symbol": "BHP",
   "name": "BHP Group Limited",
-  "date": "2026-12-15",
+  "date": "2026-12-22",
   "time": "tbc",
   "fiscal_q": "Sep/2026",
   "market_cap": 181143077000.0,
   "eps_forecast": null,
-  "n_ests": "1",
-  "updated": "2026-12-15T12:50:44Z",
+  "n_ests": "2",
+  "updated": "2026-12-16T12:11:38Z",
   "sector": "Energy",
   "industry": "Coal Mining",
   "history_checked": "2026-12-02",
   "history": [],
-  "forecast_checked": "2026-12-15",
+  "forecast_checked": "2026-12-16",
   "eps": null,
   "surprise": null
  },
@@ -2023,8 +2023,8 @@
     "sur": 3.26
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "BX-Sep2026": {
   "uid": "BX-Sep2026",
@@ -3237,8 +3237,8 @@
     "sur": 1.68
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "CTAS-Nov2026": {
   "uid": "CTAS-Nov2026",
@@ -3736,8 +3736,8 @@
     "sur": 11.54
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "ECL-Sep2026": {
   "uid": "ECL-Sep2026",
@@ -4142,8 +4142,8 @@
     "sur": 35.0
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "ETN-Sep2026": {
   "uid": "ETN-Sep2026",
@@ -4701,8 +4701,8 @@
     "sur": 6.25
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "HCA-Sep2026": {
   "uid": "HCA-Sep2026",
@@ -4943,8 +4943,8 @@
     "sur": 10.12
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "HWM-Sep2026": {
   "uid": "HWM-Sep2026",
@@ -5187,8 +5187,8 @@
     "sur": 12.0
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "INTC-Sep2026": {
   "uid": "INTC-Sep2026",
@@ -5481,7 +5481,9 @@
     "est": 2.43,
     "sur": 1.23
    }
-  ]
+  ],
+  "sector": "Health Care",
+  "industry": "Biotechnology: Pharmaceutical Preparations"
  },
  "JNJ-Sep2026": {
   "uid": "JNJ-Sep2026",
@@ -5724,8 +5726,8 @@
     "sur": 0.0
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "KO-Sep2026": {
   "uid": "KO-Sep2026",
@@ -5824,8 +5826,8 @@
     "sur": -2.01
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "LIN-Sep2026": {
   "uid": "LIN-Sep2026",
@@ -6075,8 +6077,8 @@
     "sur": 8.55
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "MA-Sep2026": {
   "uid": "MA-Sep2026",
@@ -7127,8 +7129,8 @@
     "sur": 6.7
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "MSI-Sep2026": {
   "uid": "MSI-Sep2026",
@@ -7578,8 +7580,8 @@
     "sur": 43.24
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "NKE-Nov2026": {
   "uid": "NKE-Nov2026",
@@ -7874,8 +7876,8 @@
     "sur": 2.01
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "ORCL-Aug2026": {
   "uid": "ORCL-Aug2026",
@@ -7923,8 +7925,8 @@
     "sur": 51.16
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "ORCL-Nov2026": {
   "uid": "ORCL-Nov2026",
@@ -8149,8 +8151,8 @@
   "history_checked": "2026-12-16",
   "history_tries": 15,
   "move": -3.74,
-  "revenue_checked": "2026-12-10",
-  "revenue_tries": 2
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 3
  },
  "PDD-Sep2026": {
   "uid": "PDD-Sep2026",
@@ -8349,8 +8351,8 @@
     "sur": 0.53
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "PGR-Sep2026": {
   "uid": "PGR-Sep2026",
@@ -9204,8 +9206,8 @@
     "sur": 16.67
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "SAP-Sep2026": {
   "uid": "SAP-Sep2026",
@@ -9253,8 +9255,8 @@
     "sur": 6.78
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "SBUX-Sep2026": {
   "uid": "SBUX-Sep2026",
@@ -9396,7 +9398,9 @@
     "est": 1.36,
     "sur": 2.21
    }
-  ]
+  ],
+  "sector": "Finance",
+  "industry": "Investment Bankers/Brokers/Service"
  },
  "SCHW-Sep2026": {
   "uid": "SCHW-Sep2026",
@@ -9495,8 +9499,8 @@
     "sur": -5.79
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "SHOP-Sep2026": {
   "uid": "SHOP-Sep2026",
@@ -9631,8 +9635,8 @@
     "sur": 71.09
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "SMFG-Sep2026": {
   "uid": "SMFG-Sep2026",
@@ -9729,8 +9733,8 @@
     "sur": 78.05
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "SNOW-Oct2026": {
   "uid": "SNOW-Oct2026",
@@ -10039,8 +10043,8 @@
     "sur": 65.38
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "SPG-Sep2026": {
   "uid": "SPG-Sep2026",
@@ -10239,8 +10243,8 @@
     "sur": 10.69
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "SU-Sep2026": {
   "uid": "SU-Sep2026",
@@ -10844,8 +10848,8 @@
     "sur": 11.35
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "TT-Sep2026": {
   "uid": "TT-Sep2026",
@@ -10944,8 +10948,8 @@
     "sur": -3.89
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "TXN-Sep2026": {
   "uid": "TXN-Sep2026",
@@ -11095,8 +11099,8 @@
     "sur": 48.0
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "UNH-Sep2026": {
   "uid": "UNH-Sep2026",
@@ -11594,8 +11598,8 @@
     "sur": 8.74
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  },
  "WELL-Sep2026": {
   "uid": "WELL-Sep2026",
@@ -11938,7 +11942,7 @@
     "sur": 1.79
    }
   ],
-  "revenue_checked": "2026-12-15",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-16",
+  "revenue_tries": 15
  }
 }

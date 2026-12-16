@@ -10564,13 +10564,13 @@
   }
  ],
  "meta": {
-  "earnings_full": "2026-12-15T16:05:53Z",
-  "earnings_quick": "2026-12-16T10:51:43Z",
+  "earnings_full": "2026-12-16T12:10:59Z",
+  "earnings_quick": "2026-12-16T12:10:59Z",
   "failures": 0,
-  "feed_checked": "2026-12-16T11:09:38Z",
+  "feed_checked": "2026-12-16T12:10:59Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T08:29:23Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "418f2da2b0495e4a93fe60c195d32a691ef143aa80e4df1b98aa3f864d1ee108"
+  "site_hash": "1c9b990bad8725c3299c229ac8510f48abb665e44dc2f5ec732f893f692b3144"
  }
 }

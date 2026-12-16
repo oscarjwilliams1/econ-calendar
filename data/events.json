@@ -4821,7 +4821,7 @@
    "updated": "2026-12-16T08:12:15Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "ea_pmi",
    "fields": [
@@ -4841,19 +4841,51 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
-   "markets": null,
+   "last_attempt": "2026-12-16T11:00:20Z",
+   "markets": {
+    "computed": "2026-12-16T11:00:20Z",
+    "rows": [
+     {
+      "d5": -0.08,
+      "d60": 0.0,
+      "label": "EUR/USD",
+      "symbol": "EURUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.11,
+      "d60": -0.34,
+      "label": "DAX",
+      "symbol": "^GDAXI",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.06,
+      "d60": 0.02,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     }
+    ]
+   },
    "period": null,
    "region": "EA",
    "source_name": "S&P Global / HCOB",
    "source_url": null,
    "start": "2026-12-16T09:00:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "EA HCOB Flash PMIs",
    "uid": "ea_pmi-20261216",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-16T11:01:05Z"
   },
   {
    "attempts": 0,
@@ -10499,6 +10531,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T08:29:23Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "2393d7e685f418e1a6a53ed4c5a9fa53cf6410a97a643e0b5446d9c88d0974b7"
+  "site_hash": "9089a5c56696026e84cfe09e6d83bb336d90e987d209321c3b20a5e6148aeaac"
  }
 }

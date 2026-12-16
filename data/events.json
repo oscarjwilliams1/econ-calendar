@@ -4963,39 +4963,44 @@
    "updated": "2026-12-16T11:53:42Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "us_retail",
    "fields": [
     {
-     "actual": null,
+     "actual": "0.0%",
      "forecast": "0.0%",
      "label": "Retail sales m/m",
      "previous": "0.2%",
-     "previous_revised": null
+     "previous_revised": "0.3%"
     },
     {
-     "actual": null,
+     "actual": "0.0%",
      "forecast": "-0.1%",
      "label": "Core retail sales m/m",
      "previous": "0.6%",
-     "previous_revised": null
+     "previous_revised": "0.8%"
     }
    ],
    "impact": 3,
-   "last_attempt": null,
+   "last_attempt": "2026-12-16T13:39:21Z",
    "markets": null,
-   "period": null,
+   "period": "November 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "U.S. Census Bureau",
-   "source_url": null,
+   "source_url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
    "start": "2026-12-16T13:30:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Advance estimates of U.S. retail and food services sales for November 2026 reached $748.7 billion, representing no change from the previous month and matching the 0.0 percent forecast. The October 2026 monthly percent change was revised upward from up 0.2 percent to up 0.3 percent. Total sales for the September 2026 through November 2026 period rose 6.6 percent compared to the same period a year ago.",
+    "Looking at specific categories, motor vehicle and parts dealers recorded 0.0 percent change for November, while electronics and appliance stores increased 1.1 percent and gasoline stations decreased 5.3 percent. Nonstore retailers grew by 0.9 percent and food services and drinking places rose by 0.8 percent.",
+    "On an annual basis, total retail and food services sales for November 2026 were up 6.2 percent from November 2025. Gasoline stations saw a significant annual increase of 19.5 percent, and nonstore retailers grew by 11.7 percent compared to the previous year."
+   ],
    "time_source": "feed",
    "title": "US Retail Sales MoM",
    "uid": "us_retail-20261216",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-16T13:39:31Z"
   },
   {
    "attempts": 0,
@@ -10571,6 +10576,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T08:29:23Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "1c9b990bad8725c3299c229ac8510f48abb665e44dc2f5ec732f893f692b3144"
+  "site_hash": "813b8903b6c514ab9c12b8e014b0c436bdfd44ac10c75c8db7ac00868da6c04b"
  }
 }

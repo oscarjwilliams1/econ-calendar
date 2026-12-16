@@ -1784,20 +1784,20 @@
    "updated": "2026-11-30T04:30:48Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hash": null,
    "doc_hashes": {},
    "event_id": "cn_lpr",
    "fields": [
     {
-     "actual": null,
+     "actual": "3.00%",
      "forecast": null,
      "label": "1-year LPR",
      "previous": null,
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "3.50%",
      "forecast": null,
      "label": "5-year LPR",
      "previous": null,
@@ -1805,7 +1805,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-14T13:38:51Z",
+   "last_attempt": "2026-12-16T06:45:11Z",
    "markets": {
     "computed": "2026-11-30T04:24:58Z",
     "rows": [
@@ -1923,17 +1923,21 @@
      }
     ]
    },
-   "period": null,
+   "period": "November 2026",
    "region": "CN",
+   "source_kind": "official",
    "source_name": "People's Bank of China",
-   "source_url": null,
+   "source_url": "https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/2026112015142928273/index.html",
    "start": "2026-11-20T01:00:00Z",
-   "status": "unconfirmed",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The National Interbank Funding Center, under the authorization of the People's Bank of China, released the Loan Prime Rate figures on November 20, 2026. According to the announcement, the benchmark lending rates are established with specific benchmarks for short term and long term borrowing.",
+    "The one-year loan prime rate is fixed at 3.00%. Meanwhile, the over-five-year loan prime rate is set at 3.50%. These benchmark rates remain effective until the subsequent release by the authorities."
+   ],
    "time_source": "calendar",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20261120",
-   "updated": "2026-12-14T13:45:41Z"
+   "updated": "2026-12-16T06:45:15Z"
   },
   {
    "attempts": 1,
@@ -3159,6 +3163,7 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-08T01:49:48Z",
+   "last_topup": "2026-12-16T06:45:11Z",
    "markets": {
     "computed": "2026-12-04T21:54:16Z",
     "rows": [
@@ -3215,6 +3220,7 @@
    },
    "period": "November 2026",
    "region": "US",
+   "rules": 3,
    "source_kind": "news",
    "source_name": "U.S. Bureau of Labor Statistics",
    "source_url": "https://news.google.com/rss/search?q=Non%20Farm%20Payrolls%20December%202026&hl=en-US&gl=US&ceid=US:en",
@@ -3226,6 +3232,7 @@
    ],
    "time_source": "feed",
    "title": "US Non Farm Payrolls",
+   "topups": 1,
    "uid": "us_nfp-20261204",
    "updated": "2026-12-08T01:49:51Z"
   },
@@ -3412,7 +3419,7 @@
    "updated": "2026-12-08T01:55:31Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hashes": {},
    "event_id": "au_nab",
    "fields": [
@@ -3425,7 +3432,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-14T13:38:30Z",
+   "last_attempt": "2026-12-16T06:45:11Z",
    "markets": {
     "computed": "2026-12-08T01:55:55Z",
     "rows": [
@@ -3464,12 +3471,12 @@
    "source_name": "NAB",
    "source_url": null,
    "start": "2026-12-08T00:30:00Z",
-   "status": "unconfirmed",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "AU NAB Business Confidence",
    "uid": "au_nab-20261208",
-   "updated": "2026-12-14T13:45:41Z"
+   "updated": "2026-12-16T06:45:55Z"
   },
   {
    "attempts": 6,
@@ -3678,7 +3685,7 @@
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "5.3%",
      "forecast": "5.2%",
      "label": "PPI y/y",
      "previous": "5.7%",
@@ -3687,6 +3694,7 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-14T13:38:32Z",
+   "last_topup": "2026-12-16T06:45:11Z",
    "markets": {
     "computed": "2026-12-09T04:50:18Z",
     "rows": [
@@ -3722,6 +3730,7 @@
    },
    "period": "November 2026",
    "region": "CN",
+   "rules": 3,
    "source_kind": "official",
    "source_name": "National Bureau of Statistics of China",
    "source_url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261210_1966056.html",
@@ -3733,8 +3742,9 @@
    ],
    "time_source": "feed",
    "title": "CN Inflation Rate",
+   "topups": 1,
    "uid": "cn_cpi-20261209",
-   "updated": "2026-12-14T13:38:41Z"
+   "updated": "2026-12-16T06:46:19Z"
   },
   {
    "attempts": 6,
@@ -5389,14 +5399,14 @@
      "actual": null,
      "forecast": null,
      "label": "1-year LPR",
-     "previous": null,
+     "previous": "3.00%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "5-year LPR",
-     "previous": null,
+     "previous": "3.50%",
      "previous_revised": null
     }
    ],
@@ -5413,7 +5423,7 @@
    "time_source": "estimate",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20261221",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-16T06:46:33Z"
   },
   {
    "attempts": 0,
@@ -5788,14 +5798,14 @@
      "actual": null,
      "forecast": null,
      "label": "1-year LPR",
-     "previous": null,
+     "previous": "3.00%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "5-year LPR",
-     "previous": null,
+     "previous": "3.50%",
      "previous_revised": null
     }
    ],
@@ -5812,7 +5822,7 @@
    "time_source": "estimate",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20270120",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-16T06:46:33Z"
   },
   {
    "attempts": 0,
@@ -6660,14 +6670,14 @@
      "actual": null,
      "forecast": null,
      "label": "1-year LPR",
-     "previous": null,
+     "previous": "3.00%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "5-year LPR",
-     "previous": null,
+     "previous": "3.50%",
      "previous_revised": null
     }
    ],
@@ -6684,7 +6694,7 @@
    "time_source": "estimate",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20270222",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-16T06:46:33Z"
   },
   {
    "attempts": 0,
@@ -7300,14 +7310,14 @@
      "actual": null,
      "forecast": null,
      "label": "1-year LPR",
-     "previous": null,
+     "previous": "3.00%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "5-year LPR",
-     "previous": null,
+     "previous": "3.50%",
      "previous_revised": null
     }
    ],
@@ -7324,7 +7334,7 @@
    "time_source": "estimate",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20270322",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-16T06:46:33Z"
   },
   {
    "attempts": 0,
@@ -7608,14 +7618,14 @@
      "actual": null,
      "forecast": null,
      "label": "1-year LPR",
-     "previous": null,
+     "previous": "3.00%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "5-year LPR",
-     "previous": null,
+     "previous": "3.50%",
      "previous_revised": null
     }
    ],
@@ -7632,7 +7642,7 @@
    "time_source": "estimate",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20270420",
-   "updated": "2026-11-30T04:21:39Z"
+   "updated": "2026-12-16T06:46:33Z"
   },
   {
    "attempts": 0,
@@ -8283,14 +8293,14 @@
      "actual": null,
      "forecast": null,
      "label": "1-year LPR",
-     "previous": null,
+     "previous": "3.00%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "5-year LPR",
-     "previous": null,
+     "previous": "3.50%",
      "previous_revised": null
     }
    ],
@@ -8307,7 +8317,7 @@
    "time_source": "estimate",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20270520",
-   "updated": "2026-11-30T17:19:09Z"
+   "updated": "2026-12-16T06:46:33Z"
   },
   {
    "attempts": 0,
@@ -10445,12 +10455,12 @@
  ],
  "meta": {
   "earnings_full": "2026-12-15T16:05:53Z",
-  "earnings_quick": "2026-12-16T04:39:31Z",
+  "earnings_quick": "2026-12-16T06:45:11Z",
   "failures": 0,
   "feed_checked": "2026-12-16T06:11:14Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T02:25:46Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "03811d537ba1fcd360a53893e5301f12bf13d736a32d79f3d51c459ccd2319b1"
+  "site_hash": "25cfe33d2617ef8515e1496eef4fb439c13757bbdcf1558efe2124b3561f3d7c"
  }
 }

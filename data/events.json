@@ -4748,19 +4748,19 @@
    "updated": "2026-12-16T01:43:41Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "uk_cpi",
    "fields": [
     {
-     "actual": null,
+     "actual": "3.6%",
      "forecast": "3.7%",
      "label": "CPI y/y",
      "previous": "3.6%",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "2.8%",
      "forecast": "2.9%",
      "label": "Core CPI y/y",
      "previous": "2.8%",
@@ -4768,19 +4768,23 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
+   "last_attempt": "2026-12-16T07:12:02Z",
    "markets": null,
-   "period": null,
+   "period": "November 2026",
    "region": "UK",
+   "source_kind": "official",
    "source_name": "Office for National Statistics",
-   "source_url": null,
+   "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/latest",
    "start": "2026-12-16T07:00:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The Consumer Prices Index (CPI) rose by 3.6% in the 12 months to November 2026, remaining unchanged from the previous month and matching the prior reading. Meanwhile, the core CPI annual inflation rate stood at 2.8% in November 2026, also unchanged for a second consecutive month compared with the prior period.",
+    "The transport division provided the largest downward contribution to the annual rates, driven notably by motor fuels where average petrol and diesel prices fell on the month. Additional downward pressure came from recreation and culture. These decreases were partially offset by upward contributions from clothing and footwear, as well as food and non-alcoholic beverages, which saw its 12-month inflation rate rise to 1.5%."
+   ],
    "time_source": "feed",
    "title": "GB Inflation Rate",
    "uid": "uk_cpi-20261216",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-16T07:12:04Z"
   },
   {
    "attempts": 0,
@@ -10457,10 +10461,10 @@
   "earnings_full": "2026-12-15T16:05:53Z",
   "earnings_quick": "2026-12-16T06:45:11Z",
   "failures": 0,
-  "feed_checked": "2026-12-16T06:11:14Z",
+  "feed_checked": "2026-12-16T07:12:02Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T02:25:46Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "25cfe33d2617ef8515e1496eef4fb439c13757bbdcf1558efe2124b3561f3d7c"
+  "site_hash": "2432bbd9d8e6d1d29126409be45f2a77bb2f43bef8f36f217024ca122f449387"
  }
 }

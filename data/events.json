@@ -3471,12 +3471,12 @@
    "source_name": "NAB",
    "source_url": null,
    "start": "2026-12-08T00:30:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "feed",
    "title": "AU NAB Business Confidence",
    "uid": "au_nab-20261208",
-   "updated": "2026-12-16T06:45:55Z"
+   "updated": "2026-12-16T07:38:05Z"
   },
   {
    "attempts": 6,
@@ -10465,6 +10465,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T02:25:46Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "8b2a4cc25ea696e3420f3bdc506ba82d6818bc6eb20d612c6d251fc95aca05f5"
+  "site_hash": "2a0a89b8e467ad69dcfb64bff1776d5443b09ffa63119cc2a6f27c6b3f38e6ee"
  }
 }

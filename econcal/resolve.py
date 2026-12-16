@@ -173,8 +173,8 @@ def _apply(rec, ev, ans, origin, url, check_text, store):
         prev_rev = norm_minus(str(prev_rev)) if prev_rev is not None and _digits_in(str(prev_rev), check_text) else None
         accepted[f["label"]] = (actual, prev_rev, prev)
     head = rec["fields"][0]["label"]
-    if ev["kind"] != "text" and not accepted[head][0]:
-        return False
+    if ev["kind"] != "text" and not any(v[0] for v in accepted.values()):
+        return False  # nothing in this document: it may be a sibling page (e.g. PPI next to CPI)
     # The summary may quote the source and the forecasts/previous values we gave it (they come from
     # our own data). A paragraph with any other number is dropped; the verified figures stand anyway.
     known = check_text + "\n" + "\n".join("%s %s" % (f.get("forecast") or "", f.get("previous") or "") for f in rec["fields"])
@@ -218,7 +218,7 @@ def _reason(ans):
     return ans.get("reason", "") if isinstance(ans, dict) else "unexpected answer"
 
 
-def resolve_one(rec, store, now=None, log=print, cache=None):
+def resolve_one(rec, store, now=None, log=print, cache=None, fill_all=False):
     now = now or now_utc()
     cache = cache if cache is not None else {}
     ev = BY_ID[rec["event_id"]]
@@ -234,6 +234,7 @@ def resolve_one(rec, store, now=None, log=print, cache=None):
     src = ev["src"]
     upgrading = rec["status"] == "confirmed"  # a news result waiting for the official release
 
+    got_any = False
     if "news" not in src:
         try:
             urls = candidate_urls(src, local_date)
@@ -256,10 +257,15 @@ def resolve_one(rec, store, now=None, log=print, cache=None):
             ans = ask_json(prompt, pdf_bytes=doc.get("data"))  # GeminiError handled by run()
             if _apply(rec, ev, ans, "official", url, doc["text"], store):
                 log("  %s: confirmed from %s" % (rec["uid"], url))
+                got_any = True
+                if fill_all and any(not f.get("actual") for f in rec["fields"]):
+                    continue  # figures can live on sibling pages: keep reading
                 return True
             rec.setdefault("doc_hashes", {})[url] = h
             log("  %s: not yet (%s)" % (rec["uid"], _reason(ans)))
 
+    if got_any:
+        return True
     if upgrading or now < start + dt.timedelta(minutes=NEWS_AFTER_MIN):
         return False
     query = src.get("news") or (ev["title"].split(" ", 1)[1] + " {Month} {yyyy}")
@@ -285,7 +291,7 @@ def _topup(rec, store, now, log, cache):
     """Re-read a confirmed release and fill only the figures that are still blank."""
     trial = copy.deepcopy(rec)
     trial.update(status="pending", doc_hashes={})
-    if not resolve_one(trial, store, now, lambda *_: None, cache):
+    if not resolve_one(trial, store, now, lambda *_: None, cache, fill_all=True):
         return False
     filled = False
     for f, t in zip(rec["fields"], trial["fields"]):

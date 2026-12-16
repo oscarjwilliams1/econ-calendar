@@ -193,7 +193,7 @@ EVENTS = [
     E("cn_cpi", "CN", "CN Inflation Rate", 2, "data",
       "Consumer and producer prices. China has been fighting deflation, so weak prints matter.",
       [("CPI y/y", r"^CPI y/y"), ("PPI y/y", r"^PPI y/y")], "09:30",
-      {"name": "National Bureau of Statistics of China", "listing": NBS_LIST, "link": r"Consumer Price"}),
+      {"name": "National Bureau of Statistics of China", "listing": NBS_LIST, "link": r"Consumer Price|Producer Price"}),
     E("cn_trade", "CN", "CN Balance of Trade", 2, "data",
       "Exports and imports. A read on global demand and on China's appetite for Australian commodities.",
       [("Trade balance", r"^Trade Balance"), ("Exports y/y", r"^USD-Denominated Exports y/y|^Exports y/y")], "11:00",
@@ -213,7 +213,8 @@ EVENTS = [
     E("cn_lpr", "CN", "CN Loan Prime Rate", 2, "decision",
       "China's benchmark lending rates, set monthly. Cuts signal policy easing.",
       [("1-year LPR", r"1-y Loan Prime Rate"), ("5-year LPR", r"5-y Loan Prime Rate")], "09:00",
-      {"name": "People's Bank of China", "news": "China loan prime rate LPR {month} {yyyy}"}),
+      {"name": "People's Bank of China", "listing": "https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/index.html",
+       "link": r"Announcement on Loan Prime Rate"}),
 
     # ---------------- UK ----------------
     E("uk_boe", "UK", "GB BoE Interest Rate Decision", 3, "decision",

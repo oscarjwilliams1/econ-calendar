@@ -5056,19 +5056,19 @@
    "updated": "2026-12-16T14:40:24Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "us_pmi",
    "fields": [
     {
-     "actual": null,
+     "actual": "52.2",
      "forecast": "54.0",
      "label": "Flash manufacturing PMI",
      "previous": "54.5",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "51.7",
      "forecast": "54.5",
      "label": "Flash services PMI",
      "previous": "54.7",
@@ -5076,19 +5076,76 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
-   "markets": null,
-   "period": null,
+   "last_attempt": "2026-12-16T16:46:21Z",
+   "markets": {
+    "computed": "2026-12-16T16:46:21Z",
+    "rows": [
+     {
+      "d5": -0.25,
+      "d60": -0.22,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.26,
+      "d60": -0.39,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.29,
+      "d60": -0.05,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -3.0,
+      "d60": -1.0,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.07,
+      "d60": 0.03,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.23,
+      "d60": -0.25,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.03,
+      "d60": -0.09,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "December 2026",
    "region": "US",
+   "source_kind": "news",
    "source_name": "S&P Global",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=S%26P%20Global%20US%20flash%20PMI%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-16T14:45:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The United States S&P Global Flash PMIs for December showed a cooling in business activity. The flash manufacturing PMI declined to 52.2, coming down from the previous 54.5. Meanwhile, the flash services PMI decreased to 51.7 compared to the prior reading of 54.7.",
+    "These figures point to a moderation in growth across both the manufacturing and services sectors as the year draws to a close, with actual prints falling below their previous figures."
+   ],
    "time_source": "feed",
    "title": "US S&P Global Flash PMIs",
    "uid": "us_pmi-20261216",
-   "updated": "2026-12-15T22:21:30Z"
+   "updated": "2026-12-16T16:46:24Z"
   },
   {
    "attempts": 0,
@@ -10635,6 +10692,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T14:31:51Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "3cb9fce3b3ba056f0cf9c3af0ffc131690e89df379779f785c87af9beb4dce77"
+  "site_hash": "c3fe551b83d6f83fad647b65ca2f6e1d64ea5a62e0619e4451910d9086bb629a"
  }
 }

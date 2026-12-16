@@ -396,3 +396,7 @@ class RateReading(unittest.TestCase):
         self.assertTrue(resolve._digits_in("0.0%", "GDP saw no growth in October"))
         self.assertFalse(resolve._digits_in("0.0%", "GDP grew 0.3% in October"))
         self.assertFalse(resolve._digits_in("0.4%", "no growth"))
+
+    def test_trailing_zero_decimals(self):
+        self.assertTrue(resolve._digits_in("3.00%", "the one-year LPR is 3.0% and"))
+        self.assertFalse(resolve._digits_in("3.05%", "the one-year LPR is 3.0% and"))

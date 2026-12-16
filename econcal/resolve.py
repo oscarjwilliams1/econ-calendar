@@ -16,7 +16,7 @@ WAIT_MIN = 8                     # minutes after release before the first look
 BACKOFF = [0, 10, 15, 20, 30, 45, 60]  # minutes between attempts
 NEWS_AFTER_MIN = 120             # news is only consulted this long after the release
 RUN_BUDGET_S = 600               # stop picking up new releases after this many seconds
-RULES_VERSION = 2                # bump when the reading rules improve: stuck releases get a fresh look
+RULES_VERSION = 3                # bump when the reading rules improve: stuck releases get a fresh look
 MIN_TRIES = 4                    # never call a release "unconfirmed" before this many real attempts
 GIVE_UP = dt.timedelta(days=5)   # ...but stop trying this long after the settle window
 ZERO_WORDS = re.compile(r"\b(no growth|did not grow|no change|unchanged|flat|zero|was nil|stagnat\w*)\b", re.I)
@@ -64,6 +64,9 @@ def _digits_in(value, text):
     end = r"(?!\d|[.,]\d)"
     pats = [r"(?<![\d.])%s%s" % (re.escape(core), end)]
     if "." in core:
+        one = "%.1f" % float(core)
+        if float(one) == float(core) and one != core:  # '3.00%' printed '3.0%'
+            pats.append(r"(?<![\d.])%s%s" % (re.escape(one), end))
         stripped = core.rstrip("0").rstrip(".")
         if stripped and stripped != core:  # '4.00%' printed '4 percent': only next to a % unit
             pats.append(r"(?<![\d.])%s%s\s*(%%|per ?cent|percent|pct)" % (re.escape(stripped), end))

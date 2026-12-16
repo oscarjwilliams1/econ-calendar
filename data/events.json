@@ -4821,19 +4821,19 @@
    "updated": "2026-12-16T08:12:15Z"
   },
   {
-   "attempts": 3,
+   "attempts": 4,
    "doc_hashes": {},
    "event_id": "ea_pmi",
    "fields": [
     {
-     "actual": null,
+     "actual": "52.1",
      "forecast": "52.9",
      "label": "Flash manufacturing PMI",
      "previous": "52.9",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "51.3",
      "forecast": "51.6",
      "label": "Flash services PMI",
      "previous": "51.2",
@@ -4841,7 +4841,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-16T11:36:33Z",
+   "last_attempt": "2026-12-16T12:02:13Z",
    "markets": {
     "computed": "2026-12-16T11:00:20Z",
     "rows": [
@@ -4875,17 +4875,21 @@
      }
     ]
    },
-   "period": null,
+   "period": "December 2026",
    "region": "EA",
+   "source_kind": "news",
    "source_name": "S&P Global / HCOB",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=HCOB%20eurozone%20flash%20PMI%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-16T09:00:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The Eurozone flash manufacturing PMI fell short of expectations, arriving lower at 52.1 compared to the previous reading of 52.9. Meanwhile, the broader flash PMI slipped to 51.3, down slightly from the prior period's 51.2.",
+    "The weaker-than-anticipated data was driven by disappointing readings across Germany and France. Following the soft economic figures, the euro dropped significantly, hitting fresh multi-month lows against major currencies."
+   ],
    "time_source": "feed",
    "title": "EA HCOB Flash PMIs",
    "uid": "ea_pmi-20261216",
-   "updated": "2026-12-16T11:01:05Z"
+   "updated": "2026-12-16T12:02:20Z"
   },
   {
    "attempts": 2,
@@ -10567,6 +10571,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T08:29:23Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "cd9c40a128e1d9c19ae605308dd3ab1f50248a8413cfb5967c53f68d0eec45c8"
+  "site_hash": "418f2da2b0495e4a93fe60c195d32a691ef143aa80e4df1b98aa3f864d1ee108"
  }
 }

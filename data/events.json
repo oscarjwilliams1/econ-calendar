@@ -4984,7 +4984,60 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-16T13:39:21Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-16T14:40:23Z",
+    "rows": [
+     {
+      "d5": -0.12,
+      "d60": -0.2,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.16,
+      "d60": -0.08,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.1,
+      "d60": -0.15,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.2,
+      "d60": -0.4,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.02,
+      "d60": -0.06,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.28,
+      "d60": 0.08,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.05,
+      "d60": 0.01,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "November 2026",
    "region": "US",
    "source_kind": "official",
@@ -5000,7 +5053,7 @@
    "time_source": "feed",
    "title": "US Retail Sales MoM",
    "uid": "us_retail-20261216",
-   "updated": "2026-12-16T13:39:31Z"
+   "updated": "2026-12-16T14:40:24Z"
   },
   {
    "attempts": 0,
@@ -10582,6 +10635,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T14:31:51Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "d34a21ace4a0174e0b9bf0ab4c7d343af8b9fba5506ac265e396f5b60092b954"
+  "site_hash": "0a519dcdfe5e011c105b9b54695f670aaee0943c3f33f920d376c16f2d08ac84"
  }
 }

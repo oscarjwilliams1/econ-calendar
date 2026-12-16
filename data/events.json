@@ -3419,7 +3419,7 @@
    "updated": "2026-12-08T01:55:31Z"
   },
   {
-   "attempts": 4,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "au_nab",
    "fields": [
@@ -3432,7 +3432,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-16T07:29:18Z",
+   "last_attempt": "2026-12-16T07:46:40Z",
    "markets": {
     "computed": "2026-12-08T01:55:55Z",
     "rows": [
@@ -3468,15 +3468,16 @@
    },
    "period": null,
    "region": "AU",
+   "rules": 3,
    "source_name": "NAB",
    "source_url": null,
    "start": "2026-12-08T00:30:00Z",
-   "status": "unconfirmed",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "AU NAB Business Confidence",
    "uid": "au_nab-20261208",
-   "updated": "2026-12-16T07:38:05Z"
+   "updated": "2026-12-16T07:46:40Z"
   },
   {
    "attempts": 6,
@@ -10465,6 +10466,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T02:25:46Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "2a0a89b8e467ad69dcfb64bff1776d5443b09ffa63119cc2a6f27c6b3f38e6ee"
+  "site_hash": "245045650b94993e4f6d0a38f9ff3a250273fcd282da14e42086da1741103df0"
  }
 }

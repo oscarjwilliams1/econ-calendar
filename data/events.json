@@ -5132,7 +5132,7 @@
     },
     {
      "actual": null,
-     "forecast": "23.0K",
+     "forecast": "21.5K",
      "label": "Employment change",
      "previous": "-43.5K",
      "previous_revised": null
@@ -5151,7 +5151,7 @@
    "time_source": "feed",
    "title": "AU Unemployment Rate",
    "uid": "au_unemp-20261217",
-   "updated": "2026-12-14T21:50:25Z"
+   "updated": "2026-12-16T15:14:02Z"
   },
   {
    "attempts": 0,
@@ -10631,10 +10631,10 @@
   "earnings_full": "2026-12-16T12:10:59Z",
   "earnings_quick": "2026-12-16T14:14:37Z",
   "failures": 0,
-  "feed_checked": "2026-12-16T14:14:38Z",
+  "feed_checked": "2026-12-16T15:14:02Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T14:31:51Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "0a519dcdfe5e011c105b9b54695f670aaee0943c3f33f920d376c16f2d08ac84"
+  "site_hash": "3cb9fce3b3ba056f0cf9c3af0ffc131690e89df379779f785c87af9beb4dce77"
  }
 }

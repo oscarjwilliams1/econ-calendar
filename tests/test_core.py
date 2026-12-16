@@ -341,7 +341,7 @@ class NewFeatures(unittest.TestCase):
             st = Store(os.path.join(d, "e.json"))
             st.upsert_schedule("us_nfp", dt.datetime(2026, 12, 4, 13, 30, tzinfo=dt.timezone.utc), "calendar")
             rec = st.sorted()[0]
-            rec.update(status="unconfirmed", attempts=1, last_attempt="2026-12-04T14:00:00Z")
+            rec.update(status="unconfirmed", attempts=1, last_attempt="2026-12-04T14:00:00Z", rules=resolve.RULES_VERSION)
             now = dt.datetime(2026, 12, 5, 6, 0, tzinfo=dt.timezone.utc)  # well past the 6 h settle window
             with mock.patch.object(resolve, "resolve_one", return_value=False) as r1:
                 resolve.run(st, now, log=lambda *a: None)

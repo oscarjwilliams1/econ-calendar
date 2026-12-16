@@ -4533,7 +4533,7 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-15T07:14:06Z",
-   "last_topup": "2026-12-16T14:05:26Z",
+   "last_topup": "2026-12-16T18:10:36Z",
    "markets": {
     "computed": "2026-12-15T08:05:19Z",
     "rows": [
@@ -4582,7 +4582,7 @@
    ],
    "time_source": "feed",
    "title": "GB Unemployment Rate",
-   "topups": 3,
+   "topups": 4,
    "uid": "uk_unemp-20261215",
    "updated": "2026-12-15T08:05:19Z"
   },
@@ -10688,7 +10688,7 @@
   "earnings_full": "2026-12-16T12:10:59Z",
   "earnings_quick": "2026-12-16T16:21:10Z",
   "failures": 0,
-  "feed_checked": "2026-12-16T17:11:52Z",
+  "feed_checked": "2026-12-16T18:10:36Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T14:31:51Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",

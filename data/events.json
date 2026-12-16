@@ -4325,7 +4325,7 @@
    "updated": "2026-12-14T14:54:34Z"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "doc_hashes": {},
    "event_id": "au_westpac",
    "fields": [
@@ -4338,7 +4338,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-16T06:36:45Z",
+   "last_attempt": "2026-12-16T06:55:10Z",
    "markets": {
     "computed": "2026-12-15T00:39:32Z",
     "rows": [

@@ -4770,7 +4770,39 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-16T07:12:02Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-16T08:12:14Z",
+    "rows": [
+     {
+      "d5": -0.07,
+      "d60": -0.25,
+      "label": "GBP/USD",
+      "symbol": "GBPUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "FTSE 100",
+      "symbol": "^FTSE",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.05,
+      "d60": -0.01,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     }
+    ]
+   },
    "period": "November 2026",
    "region": "UK",
    "source_kind": "official",
@@ -4785,7 +4817,7 @@
    "time_source": "feed",
    "title": "GB Inflation Rate",
    "uid": "uk_cpi-20261216",
-   "updated": "2026-12-16T07:12:04Z"
+   "updated": "2026-12-16T08:12:15Z"
   },
   {
    "attempts": 0,
@@ -10462,10 +10494,10 @@
   "earnings_full": "2026-12-15T16:05:53Z",
   "earnings_quick": "2026-12-16T06:45:11Z",
   "failures": 0,
-  "feed_checked": "2026-12-16T07:12:02Z",
+  "feed_checked": "2026-12-16T08:12:14Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T02:25:46Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "ebef177a7221549dbc0fd34a7f0123d6f9efe759d479fdf1ab705758e1552701"
+  "site_hash": "d7946d3963f9873f95fe0327bdb8710540f0e4726202546ba1870628b478d971"
  }
 }

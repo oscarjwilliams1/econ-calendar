@@ -4533,7 +4533,7 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-15T07:14:06Z",
-   "last_topup": "2026-12-16T05:54:25Z",
+   "last_topup": "2026-12-16T10:01:19Z",
    "markets": {
     "computed": "2026-12-15T08:05:19Z",
     "rows": [
@@ -4569,6 +4569,7 @@
    },
    "period": "August to October 2026",
    "region": "UK",
+   "rules": 3,
    "source_kind": "official",
    "source_name": "Office for National Statistics",
    "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/latest",
@@ -4581,7 +4582,7 @@
    ],
    "time_source": "feed",
    "title": "GB Unemployment Rate",
-   "topups": 1,
+   "topups": 2,
    "uid": "uk_unemp-20261215",
    "updated": "2026-12-15T08:05:19Z"
   },

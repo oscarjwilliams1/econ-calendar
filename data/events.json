@@ -3419,7 +3419,7 @@
    "updated": "2026-12-08T01:55:31Z"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "doc_hashes": {},
    "event_id": "au_nab",
    "fields": [
@@ -3432,7 +3432,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-16T06:45:11Z",
+   "last_attempt": "2026-12-16T07:03:30Z",
    "markets": {
     "computed": "2026-12-08T01:55:55Z",
     "rows": [

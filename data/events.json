@@ -4821,7 +4821,7 @@
    "updated": "2026-12-16T08:12:15Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hashes": {},
    "event_id": "ea_pmi",
    "fields": [
@@ -4841,7 +4841,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-16T11:00:20Z",
+   "last_attempt": "2026-12-16T11:18:01Z",
    "markets": {
     "computed": "2026-12-16T11:00:20Z",
     "rows": [

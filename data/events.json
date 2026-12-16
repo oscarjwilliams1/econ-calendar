@@ -4888,7 +4888,7 @@
    "updated": "2026-12-16T11:01:05Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hashes": {},
    "event_id": "uk_pmi",
    "fields": [
@@ -4900,15 +4900,15 @@
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "50.5",
      "forecast": "53.0",
      "label": "Flash services PMI",
      "previous": "52.0",
-     "previous_revised": null
+     "previous_revised": "53.3"
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-16T11:36:33Z",
+   "last_attempt": "2026-12-16T11:53:37Z",
    "markets": {
     "computed": "2026-12-16T11:36:33Z",
     "rows": [
@@ -4942,17 +4942,21 @@
      }
     ]
    },
-   "period": null,
+   "period": "December 2026",
    "region": "UK",
+   "source_kind": "news",
    "source_name": "S&P Global",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=S%26P%20Global%20UK%20flash%20PMI%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-16T09:30:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The UK private sector experienced a sharp slowdown in December, driven by a significant deterioration in the services sector. The flash services PMI dropped sharply to 50.5, missing expectations and falling from the previous figure of 53.3.",
+    "This weaker-than-expected business activity data triggered a notable market reaction, pushing the pound to test fresh troughs at 20-month lows as businesses reported a worryingly sharp growth slowdown before Christmas."
+   ],
    "time_source": "feed",
    "title": "GB S&P Global Flash PMIs",
    "uid": "uk_pmi-20261216",
-   "updated": "2026-12-16T11:36:45Z"
+   "updated": "2026-12-16T11:53:42Z"
   },
   {
    "attempts": 0,
@@ -10563,6 +10567,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T08:29:23Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "da67ef57af452ab6402c06816d13f6b8bbfa3439a27db6e68182fefde0040dd4"
+  "site_hash": "cd9c40a128e1d9c19ae605308dd3ab1f50248a8413cfb5967c53f68d0eec45c8"
  }
 }

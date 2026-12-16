@@ -4665,12 +4665,12 @@
    "updated": "2026-12-15T14:41:46Z"
   },
   {
-   "attempts": 6,
+   "attempts": 7,
    "doc_hashes": {},
    "event_id": "au_pmi",
    "fields": [
     {
-     "actual": null,
+     "actual": "45.7",
      "forecast": null,
      "label": "Flash manufacturing PMI",
      "previous": "48.7",
@@ -4685,7 +4685,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-16T00:36:38Z",
+   "last_attempt": "2026-12-16T01:43:34Z",
    "markets": {
     "computed": "2026-12-15T23:12:06Z",
     "rows": [
@@ -4719,17 +4719,21 @@
      }
     ]
    },
-   "period": null,
+   "period": "December 2026",
    "region": "AU",
+   "source_kind": "news",
    "source_name": "S&P Global",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=S%26P%20Global%20Australia%20flash%20PMI%20december%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-15T22:00:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Australia's private sector experienced no relief in December, with output contraction accelerating as new orders declined. The S&P Global Flash Manufacturing PMI dropped to 45.7, worsening from the previous reading of 48.7 and sinking the sector to a 2020-style low.",
+    "The broader private sector slump continued to reflect a mix of softer growth and elevated inflation, keeping economic conditions strained at the close of the year."
+   ],
    "time_source": "feed",
    "title": "AU S&P Global Flash PMIs",
    "uid": "au_pmi-20261216",
-   "updated": "2026-12-15T23:12:06Z"
+   "updated": "2026-12-16T01:43:41Z"
   },
   {
    "attempts": 0,
@@ -10445,6 +10449,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-15T20:24:13Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "ac395a742f60683ba873e2250676ffbc977e4684ea25393a2b803e8e3c1430d2"
+  "site_hash": "d3043880dedd3ec93d20a0ea0828134b07c361e75cde5b9ca90fe87ef52765a1"
  }
 }

@@ -4821,7 +4821,7 @@
    "updated": "2026-12-16T08:12:15Z"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "doc_hashes": {},
    "event_id": "ea_pmi",
    "fields": [
@@ -4841,7 +4841,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-16T11:18:01Z",
+   "last_attempt": "2026-12-16T11:36:33Z",
    "markets": {
     "computed": "2026-12-16T11:00:20Z",
     "rows": [
@@ -4888,7 +4888,7 @@
    "updated": "2026-12-16T11:01:05Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "uk_pmi",
    "fields": [
@@ -4908,19 +4908,51 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
-   "markets": null,
+   "last_attempt": "2026-12-16T11:36:33Z",
+   "markets": {
+    "computed": "2026-12-16T11:36:33Z",
+    "rows": [
+     {
+      "d5": -0.01,
+      "d60": -0.03,
+      "label": "GBP/USD",
+      "symbol": "GBPUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": -0.15,
+      "label": "FTSE 100",
+      "symbol": "^FTSE",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.03,
+      "d60": -0.32,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     }
+    ]
+   },
    "period": null,
    "region": "UK",
    "source_name": "S&P Global",
    "source_url": null,
    "start": "2026-12-16T09:30:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "GB S&P Global Flash PMIs",
    "uid": "uk_pmi-20261216",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-16T11:36:45Z"
   },
   {
    "attempts": 0,
@@ -10531,6 +10563,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T08:29:23Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "9089a5c56696026e84cfe09e6d83bb336d90e987d209321c3b20a5e6148aeaac"
+  "site_hash": "da67ef57af452ab6402c06816d13f6b8bbfa3439a27db6e68182fefde0040dd4"
  }
 }

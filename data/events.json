@@ -5197,7 +5197,39 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-17T00:46:01Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-17T01:36:59Z",
+    "rows": [
+     {
+      "d5": -0.02,
+      "d60": 0.08,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.02,
+      "d60": -0.2,
+      "label": "ASX 200",
+      "symbol": "^AXJO",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.12,
+      "d60": -0.03,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.1,
+      "d60": 0.1,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "November 2026",
    "region": "AU",
    "source_kind": "official",
@@ -5212,7 +5244,7 @@
    "time_source": "feed",
    "title": "AU Unemployment Rate",
    "uid": "au_unemp-20261217",
-   "updated": "2026-12-17T00:46:05Z"
+   "updated": "2026-12-17T01:36:59Z"
   },
   {
    "attempts": 0,
@@ -10728,6 +10760,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T20:34:09Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "b01a91cf743a5a8050bfb69c6418f5123a7a1ffd81f11b0ccb48869baebba13f"
+  "site_hash": "b20db7e72367d6e42da3a44d5cf9374b316c83d1757d6a91b453fd91370f24fb"
  }
 }

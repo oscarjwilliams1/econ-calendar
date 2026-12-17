@@ -5148,7 +5148,7 @@
    "updated": "2026-12-16T16:46:24Z"
   },
   {
-   "attempts": 7,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "au_mi_infl",
    "fields": [
@@ -5161,7 +5161,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-17T05:33:41Z",
+   "last_attempt": "2026-12-17T06:16:00Z",
    "markets": {
     "computed": "2026-12-17T02:02:11Z",
     "rows": [
@@ -5197,15 +5197,16 @@
    },
    "period": null,
    "region": "AU",
+   "rules": 3,
    "source_name": "Melbourne Institute",
    "source_url": null,
    "start": "2026-12-17T00:00:00Z",
-   "status": "unconfirmed",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "AU Consumer Inflation Expectations",
    "uid": "au_mi_infl-20261217",
-   "updated": "2026-12-17T06:07:28Z"
+   "updated": "2026-12-17T06:16:00Z"
   },
   {
    "attempts": 1,
@@ -10792,6 +10793,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T02:36:22Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "7ed5053528da061fead9498edb73aadb443fa859150a31568a9b8d05e99ed521"
+  "site_hash": "598abe7f805465b118d230e583517019beb6c86018049f7fec4a4dbaba441009"
  }
 }

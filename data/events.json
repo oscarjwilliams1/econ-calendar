@@ -5294,7 +5294,39 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-17T12:12:38Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-17T13:12:13Z",
+    "rows": [
+     {
+      "d5": -0.38,
+      "d60": -0.13,
+      "label": "GBP/USD",
+      "symbol": "GBPUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.22,
+      "d60": 0.35,
+      "label": "FTSE 100",
+      "symbol": "^FTSE",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.04,
+      "d60": -0.04,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     }
+    ]
+   },
    "odds": {
     "as_of": "2026-12-17",
     "cut": 2,
@@ -5404,7 +5436,7 @@
    "time_source": "feed",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20261217",
-   "updated": "2026-12-17T12:12:40Z"
+   "updated": "2026-12-17T13:12:13Z"
   },
   {
    "attempts": 0,
@@ -10798,6 +10830,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T08:42:27Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "61fb450b1b011a9aa08f93d7ffd14de26d410fbd69463053079b30fcb906e52f"
+  "site_hash": "161718a1c4fe6a805404d6e4d8d4c329d26e8f15017af1e78f9913017bdf8d14"
  }
 }

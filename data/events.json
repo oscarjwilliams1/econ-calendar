@@ -5439,7 +5439,7 @@
    "updated": "2026-12-17T13:12:13Z"
   },
   {
-   "attempts": 7,
+   "attempts": 8,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html": "aac9de14e512e167c193ef1a13bd9b51daa28700"
@@ -5462,7 +5462,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-17T16:58:14Z",
+   "last_attempt": "2026-12-17T18:00:05Z",
    "last_topup": "2026-12-17T17:09:43Z",
    "markets": {
     "computed": "2026-12-17T14:22:33Z",
@@ -5610,7 +5610,7 @@
    "updated": "2026-12-17T16:58:29Z"
   },
   {
-   "attempts": 7,
+   "attempts": 8,
    "doc_hashes": {
     "https://www.census.gov/construction/nrc/pdf/newresconst.pdf": "27d207a3e10a0e8c10174cfd7ef787c480562fc8"
    },
@@ -5624,7 +5624,7 @@
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "1.19M",
      "forecast": "1.26M",
      "label": "Housing starts",
      "previous": "1.31M",
@@ -5632,7 +5632,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-17T16:58:14Z",
+   "last_attempt": "2026-12-17T18:00:05Z",
    "markets": {
     "computed": "2026-12-17T14:40:10Z",
     "rows": [
@@ -5687,17 +5687,21 @@
      }
     ]
    },
-   "period": null,
+   "period": "November 2026",
    "region": "US",
+   "source_kind": "news",
    "source_name": "U.S. Census Bureau",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=Building%20Permits%20%26%20Housing%20Starts%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-17T13:30:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "U.S. housing starts fell 7.1% to 1.19 million in November, driven down by high mortgage rates that hindered demand and pushed single-family housing starts to a 6-1/2-year low. Meanwhile, building permits dropped 8.2%, shrinking the new-home pipeline for brokers and buyers.",
+    "Single-unit permits fell 4.4% month-over-month to 743K, while single-unit starts decreased 6.5% month-over-month to 786K. Additionally, 5-or-more unit starts declined 8.9% month-over-month to 389K as construction data reflected a subdued trend across the housing sector."
+   ],
    "time_source": "feed",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20261217",
-   "updated": "2026-12-17T14:40:11Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 1,
@@ -6362,7 +6366,7 @@
      "actual": null,
      "forecast": null,
      "label": "Housing starts",
-     "previous": null,
+     "previous": "1.19M",
      "previous_revised": null
     }
    ],
@@ -6379,7 +6383,7 @@
    "time_source": "calendar",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20270120",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 0,
@@ -7192,7 +7196,7 @@
      "actual": null,
      "forecast": null,
      "label": "Housing starts",
-     "previous": null,
+     "previous": "1.19M",
      "previous_revised": null
     }
    ],
@@ -7209,7 +7213,7 @@
    "time_source": "calendar",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20270218",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 0,
@@ -7591,7 +7595,7 @@
      "actual": null,
      "forecast": null,
      "label": "Housing starts",
-     "previous": null,
+     "previous": "1.19M",
      "previous_revised": null
     }
    ],
@@ -7608,7 +7612,7 @@
    "time_source": "calendar",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20270317",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 0,
@@ -8238,7 +8242,7 @@
      "actual": null,
      "forecast": null,
      "label": "Housing starts",
-     "previous": null,
+     "previous": "1.19M",
      "previous_revised": null
     }
    ],
@@ -8255,7 +8259,7 @@
    "time_source": "calendar",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20270420",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 0,
@@ -8815,7 +8819,7 @@
      "actual": null,
      "forecast": null,
      "label": "Housing starts",
-     "previous": null,
+     "previous": "1.19M",
      "previous_revised": null
     }
    ],
@@ -8832,7 +8836,7 @@
    "time_source": "calendar",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20270518",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 0,
@@ -9280,7 +9284,7 @@
      "actual": null,
      "forecast": null,
      "label": "Housing starts",
-     "previous": null,
+     "previous": "1.19M",
      "previous_revised": null
     }
    ],
@@ -9297,7 +9301,7 @@
    "time_source": "calendar",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20270617",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 0,
@@ -9413,7 +9417,7 @@
      "actual": null,
      "forecast": null,
      "label": "Housing starts",
-     "previous": null,
+     "previous": "1.19M",
      "previous_revised": null
     }
    ],
@@ -9430,7 +9434,7 @@
    "time_source": "calendar",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20270720",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 0,
@@ -9815,7 +9819,7 @@
      "actual": null,
      "forecast": null,
      "label": "Housing starts",
-     "previous": null,
+     "previous": "1.19M",
      "previous_revised": null
     }
    ],
@@ -9832,7 +9836,7 @@
    "time_source": "calendar",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20270817",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 0,
@@ -10189,7 +10193,7 @@
      "actual": null,
      "forecast": null,
      "label": "Housing starts",
-     "previous": null,
+     "previous": "1.19M",
      "previous_revised": null
     }
    ],
@@ -10206,7 +10210,7 @@
    "time_source": "calendar",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20270921",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 0,
@@ -10322,7 +10326,7 @@
      "actual": null,
      "forecast": null,
      "label": "Housing starts",
-     "previous": null,
+     "previous": "1.19M",
      "previous_revised": null
     }
    ],
@@ -10339,7 +10343,7 @@
    "time_source": "calendar",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20271019",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 0,
@@ -10696,7 +10700,7 @@
      "actual": null,
      "forecast": null,
      "label": "Housing starts",
-     "previous": null,
+     "previous": "1.19M",
      "previous_revised": null
     }
    ],
@@ -10713,7 +10717,7 @@
    "time_source": "calendar",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20271117",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 0,
@@ -10948,7 +10952,7 @@
      "actual": null,
      "forecast": null,
      "label": "Housing starts",
-     "previous": null,
+     "previous": "1.19M",
      "previous_revised": null
     }
    ],
@@ -10965,7 +10969,7 @@
    "time_source": "calendar",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20271216",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-17T18:00:11Z"
   },
   {
    "attempts": 0,
@@ -11039,6 +11043,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T14:48:47Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "b21b513a8a666fa2d4d97ab32c5b72075607b95f5f075acbb150b14ab9be6635"
+  "site_hash": "d00b6fc8ad2fa67a43dec639d233511734c07522f0ae7aec8cff27031f55e53d"
  }
 }

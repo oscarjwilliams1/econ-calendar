@@ -5439,7 +5439,7 @@
    "updated": "2026-12-17T13:12:13Z"
   },
   {
-   "attempts": 5,
+   "attempts": 6,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html": "aac9de14e512e167c193ef1a13bd9b51daa28700"
@@ -5462,7 +5462,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-17T15:05:55Z",
+   "last_attempt": "2026-12-17T15:56:55Z",
    "markets": {
     "computed": "2026-12-17T14:22:33Z",
     "rows": [
@@ -5603,7 +5603,7 @@
    "updated": "2026-12-17T14:22:34Z"
   },
   {
-   "attempts": 5,
+   "attempts": 6,
    "doc_hashes": {
     "https://www.census.gov/construction/nrc/pdf/newresconst.pdf": "27d207a3e10a0e8c10174cfd7ef787c480562fc8"
    },
@@ -5625,7 +5625,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-17T15:05:55Z",
+   "last_attempt": "2026-12-17T15:56:55Z",
    "markets": {
     "computed": "2026-12-17T14:40:10Z",
     "rows": [
@@ -11027,7 +11027,7 @@
  "meta": {
   "earnings_full": "2026-12-17T08:14:51Z",
   "earnings_quick": "2026-12-17T14:31:11Z",
-  "failures": 0,
+  "failures": 1,
   "feed_checked": "2026-12-17T14:57:28Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T14:48:47Z",

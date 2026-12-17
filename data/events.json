@@ -5148,7 +5148,7 @@
    "updated": "2026-12-16T16:46:24Z"
   },
   {
-   "attempts": 3,
+   "attempts": 4,
    "doc_hashes": {},
    "event_id": "au_mi_infl",
    "fields": [
@@ -5161,7 +5161,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-17T02:36:21Z",
+   "last_attempt": "2026-12-17T03:02:37Z",
    "markets": {
     "computed": "2026-12-17T02:02:11Z",
     "rows": [
@@ -10788,7 +10788,7 @@
   "earnings_full": "2026-12-16T12:10:59Z",
   "earnings_quick": "2026-12-17T02:53:32Z",
   "failures": 0,
-  "feed_checked": "2026-12-17T02:02:11Z",
+  "feed_checked": "2026-12-17T03:02:38Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T02:36:22Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",

@@ -5463,6 +5463,7 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-17T16:58:14Z",
+   "last_topup": "2026-12-17T17:09:43Z",
    "markets": {
     "computed": "2026-12-17T14:22:33Z",
     "rows": [
@@ -5592,6 +5593,7 @@
    },
    "period": "December 2026",
    "region": "EA",
+   "rules": 3,
    "source_kind": "news",
    "source_name": "European Central Bank",
    "source_url": "https://news.google.com/rss/search?q=ECB%20Interest%20Rate%20Decision%20December%202026&hl=en-US&gl=US&ceid=US:en",
@@ -5603,6 +5605,7 @@
    ],
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
+   "topups": 1,
    "uid": "ea_ecb-20261217",
    "updated": "2026-12-17T16:58:29Z"
   },
@@ -11032,7 +11035,7 @@
   "earnings_full": "2026-12-17T08:14:51Z",
   "earnings_quick": "2026-12-17T16:31:12Z",
   "failures": 0,
-  "feed_checked": "2026-12-17T16:05:40Z",
+  "feed_checked": "2026-12-17T17:09:43Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T14:48:47Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",

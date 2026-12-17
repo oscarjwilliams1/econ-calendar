@@ -5463,7 +5463,39 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-17T14:05:55Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-17T14:22:33Z",
+    "rows": [
+     {
+      "d5": 0.05,
+      "d60": -0.18,
+      "label": "EUR/USD",
+      "symbol": "EURUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.02,
+      "d60": -0.36,
+      "label": "DAX",
+      "symbol": "^GDAXI",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.05,
+      "d60": -0.17,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     }
+    ]
+   },
    "odds": {
     "as_of": "2026-12-17",
     "cut": 2,
@@ -5568,7 +5600,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20261217",
-   "updated": "2026-12-17T13:29:32Z"
+   "updated": "2026-12-17T14:22:34Z"
   },
   {
    "attempts": 3,
@@ -10840,6 +10872,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T08:42:27Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "bd3b9910f4e87740eebd890484c2bbaa2ac0169df8af135b0305153c8ced0e88"
+  "site_hash": "8f0a75eed5adadc7ee81766c8dc63efadaf299f5408f71b219ee0b0a08b0c81e"
  }
 }

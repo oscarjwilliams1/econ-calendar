@@ -268,7 +268,7 @@
   "last_year_eps": "3.94",
   "sector": "Consumer Discretionary",
   "industry": "Business Services",
-  "forecast_checked": "2026-12-16",
+  "forecast_checked": "2026-12-17",
   "eps_high": 3.98,
   "eps_low": 3.71,
   "rev_up": 0,
@@ -359,7 +359,7 @@
   "date": "2026-12-09",
   "time": "post",
   "fiscal_q": "Nov/2026",
-  "market_cap": 79758754000.0,
+  "market_cap": 77108306000.0,
   "eps_forecast": "5.11",
   "n_ests": "12",
   "updated": "2026-12-11T06:59:56Z",
@@ -402,8 +402,8 @@
   "surprise": 0.59,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 7,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 8,
   "move": -1.96
  },
  "ADI-Oct2026": {
@@ -1066,7 +1066,7 @@
   "date": "2026-12-09",
   "time": "post",
   "fiscal_q": "Oct/2026",
-  "market_cap": 1661796090000.0,
+  "market_cap": 1670531780000.0,
   "eps_forecast": "3.45",
   "n_ests": "11",
   "updated": "2026-12-11T07:00:02Z",
@@ -1109,8 +1109,8 @@
   "surprise": 4.35,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 7,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 8,
   "move": 1.99
  },
  "AXP-Sep2026": {
@@ -1320,7 +1320,7 @@
   "date": "2027-01-15",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 305403265000.0,
+  "market_cap": 305058251000.0,
   "eps_forecast": "1.12",
   "n_ests": "7",
   "last_year_eps": "0.98",
@@ -1513,7 +1513,7 @@
   "date": "2026-12-22",
   "time": "tbc",
   "fiscal_q": "Sep/2026",
-  "market_cap": 181143077000.0,
+  "market_cap": 180945273000.0,
   "eps_forecast": null,
   "n_ests": "2",
   "updated": "2026-12-16T12:11:38Z",
@@ -1521,7 +1521,7 @@
   "industry": "Coal Mining",
   "history_checked": "2026-12-02",
   "history": [],
-  "forecast_checked": "2026-12-16",
+  "forecast_checked": "2026-12-17",
   "eps": null,
   "surprise": null
  },
@@ -1575,6 +1575,21 @@
   "revenue_tries": 1,
   "revenue": 8893000000.0,
   "revenue_ly": 9008000000.0
+ },
+ "BLK-Dec2026": {
+  "uid": "BLK-Dec2026",
+  "symbol": "BLK",
+  "name": "BlackRock, Inc.",
+  "date": "2027-01-21",
+  "time": "tbc",
+  "fiscal_q": "Dec/2026",
+  "market_cap": 163863331000.0,
+  "eps_forecast": "15.49",
+  "n_ests": "7",
+  "last_year_eps": "13.16",
+  "updated": "2026-12-17T08:20:21Z",
+  "sector": "Finance",
+  "industry": "Investment Bankers/Brokers/Service"
  },
  "BLK-Sep2026": {
   "uid": "BLK-Sep2026",
@@ -1678,8 +1693,8 @@
   "move_tried": true,
   "move": 4.13,
   "history_tries": 1,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 13
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 14
  },
  "BMY-Sep2026": {
   "uid": "BMY-Sep2026",
@@ -1832,8 +1847,8 @@
   "move_tried": true,
   "move": -0.06,
   "history_tries": 1,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 13
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 14
  },
  "BNY-Dec2026": {
   "uid": "BNY-Dec2026",
@@ -1842,7 +1857,7 @@
   "date": "2027-01-12",
   "time": "tbc",
   "fiscal_q": "Dec/2026",
-  "market_cap": 91689148000.0,
+  "market_cap": 89394561000.0,
   "eps_forecast": "2.36",
   "n_ests": "7",
   "last_year_eps": "2.08",
@@ -2084,7 +2099,7 @@
   "date": "2027-01-14",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 175980872000.0,
+  "market_cap": 172620808000.0,
   "eps_forecast": "2.39",
   "n_ests": "8",
   "last_year_eps": "1.81",
@@ -2476,8 +2491,8 @@
   "move_tried": true,
   "move": 3.42,
   "history_tries": 1,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 12
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 13
  },
  "CMCSA-Sep2026": {
   "uid": "CMCSA-Sep2026",
@@ -2890,7 +2905,7 @@
   "date": "2026-12-10",
   "time": "post",
   "fiscal_q": "Nov/2026",
-  "market_cap": 460037784000.0,
+  "market_cap": 449053426000.0,
   "eps_forecast": "4.92",
   "n_ests": "11",
   "updated": "2026-12-12T07:58:59Z",
@@ -2933,8 +2948,8 @@
   "surprise": 0.2,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 6,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 7,
   "move": -1.64
  },
  "CP-Sep2026": {
@@ -3039,8 +3054,8 @@
   "move_tried": true,
   "move": -4.93,
   "history_tries": 1,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 13
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 14
  },
  "CRWD-Oct2026": {
   "uid": "CRWD-Oct2026",
@@ -3087,8 +3102,8 @@
     "sur": 20.0
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move_tried": true
  },
  "CSCO-Oct2026": {
@@ -3254,7 +3269,7 @@
   "last_year_eps": "1.21",
   "sector": "Industrials",
   "industry": "Garments and Clothing",
-  "forecast_checked": "2026-12-16",
+  "forecast_checked": "2026-12-17",
   "eps_high": 1.39,
   "eps_low": 1.34,
   "rev_up": 1,
@@ -3484,8 +3499,8 @@
     "sur": 26.04
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move_tried": true
  },
  "DELL-Oct2026": {
@@ -3533,8 +3548,8 @@
     "sur": 8.73
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move_tried": true
  },
  "DHR-Sep2026": {
@@ -4604,6 +4619,21 @@
   "revenue": 127577000000.0,
   "revenue_ly": 102345000000.0
  },
+ "GS-Dec2026": {
+  "uid": "GS-Dec2026",
+  "symbol": "GS",
+  "name": "The Goldman Sachs Group, Inc.",
+  "date": "2027-01-21",
+  "time": "tbc",
+  "fiscal_q": "Dec/2026",
+  "market_cap": 223179145000.0,
+  "eps_forecast": "15.38",
+  "n_ests": "8",
+  "last_year_eps": "14.01",
+  "updated": "2026-12-17T08:20:21Z",
+  "sector": "Finance",
+  "industry": "Investment Bankers/Brokers/Service"
+ },
  "GS-Sep2026": {
   "uid": "GS-Sep2026",
   "symbol": "GS",
@@ -4800,8 +4830,8 @@
     "sur": 7.94
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move": -2.84
  },
  "HDB-Dec2026": {
@@ -4811,7 +4841,7 @@
   "date": "2027-01-15",
   "time": "tbc",
   "fiscal_q": "Dec/2026",
-  "market_cap": 146750112000.0,
+  "market_cap": 148084195000.0,
   "eps_forecast": "0.41",
   "n_ests": "2",
   "last_year_eps": "0.43",
@@ -5055,7 +5085,7 @@
   "date": "2027-01-15",
   "time": "tbc",
   "fiscal_q": "Dec/2026",
-  "market_cap": 133357093000.0,
+  "market_cap": 132462084000.0,
   "eps_forecast": "0.43",
   "n_ests": "2",
   "last_year_eps": "0.35",
@@ -5450,7 +5480,7 @@
   "date": "2027-01-20",
   "time": "tbc",
   "fiscal_q": "Dec/2026",
-  "market_cap": 624793290000.0,
+  "market_cap": 615477020000.0,
   "eps_forecast": "2.65",
   "n_ests": "7",
   "last_year_eps": "2.46",
@@ -5543,7 +5573,7 @@
   "date": "2027-01-14",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 780988190000.0,
+  "market_cap": 771215590000.0,
   "eps_forecast": "5.91",
   "n_ests": "6",
   "last_year_eps": "5.23",
@@ -6027,8 +6057,8 @@
     "sur": 1.54
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move": -0.6
  },
  "LRCX-Sep2026": {
@@ -6429,8 +6459,8 @@
     "sur": 2.26
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move_tried": true
  },
  "MELI-Sep2026": {
@@ -6580,8 +6610,8 @@
     "sur": 14.29
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move": 1.28
  },
  "MMM-Dec2026": {
@@ -6591,7 +6621,7 @@
   "date": "2027-01-19",
   "time": "tbc",
   "fiscal_q": "Dec/2026",
-  "market_cap": 93791584000.0,
+  "market_cap": 92107047000.0,
   "eps_forecast": "2.05",
   "n_ests": "5",
   "last_year_eps": "1.83",
@@ -7029,8 +7059,23 @@
   "move_tried": true,
   "move": 0.16,
   "history_tries": 1,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 15
+ },
+ "MS-Dec2026": {
+  "uid": "MS-Dec2026",
+  "symbol": "MS",
+  "name": "Morgan Stanley",
+  "date": "2027-01-21",
+  "time": "tbc",
+  "fiscal_q": "Dec/2026",
+  "market_cap": 247645602000.0,
+  "eps_forecast": "2.91",
+  "n_ests": "7",
+  "last_year_eps": "2.68",
+  "updated": "2026-12-17T08:20:21Z",
+  "sector": "Finance",
+  "industry": "Investment Bankers/Brokers/Service"
  },
  "MS-Sep2026": {
   "uid": "MS-Sep2026",
@@ -7248,7 +7293,7 @@
   "last_year_eps": "4.61",
   "sector": "Technology",
   "industry": "Semiconductors",
-  "forecast_checked": "2026-12-16",
+  "forecast_checked": "2026-12-17",
   "eps_high": 39.62,
   "eps_low": 37.72,
   "rev_up": 2,
@@ -7326,8 +7371,8 @@
     "sur": 6.67
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move": -2.53
  },
  "NEE-Sep2026": {
@@ -7483,6 +7528,21 @@
   "revenue_ly": 562000000.0,
   "move": 0.81
  },
+ "NFLX-Dec2026": {
+  "uid": "NFLX-Dec2026",
+  "symbol": "NFLX",
+  "name": "Netflix, Inc.",
+  "date": "2027-01-21",
+  "time": "post",
+  "fiscal_q": "Dec/2026",
+  "market_cap": 240507503000.0,
+  "eps_forecast": "0.67",
+  "n_ests": "12",
+  "last_year_eps": "0.56",
+  "updated": "2026-12-17T08:20:21Z",
+  "sector": "Consumer Discretionary",
+  "industry": "Consumer Electronics/Video Chains"
+ },
  "NFLX-Sep2026": {
   "uid": "NFLX-Sep2026",
   "symbol": "NFLX",
@@ -7597,7 +7657,7 @@
   "last_year_eps": "0.53",
   "sector": "Consumer Discretionary",
   "industry": "Shoe Manufacturing",
-  "forecast_checked": "2026-12-16",
+  "forecast_checked": "2026-12-17",
   "eps_high": 0.4,
   "eps_low": 0.32,
   "rev_up": 3,
@@ -7777,8 +7837,8 @@
     "sur": 8.28
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move": -3.32
  },
  "NVO-Sep2026": {
@@ -7978,8 +8038,8 @@
   "surprise": 7.69,
   "move_tried": true,
   "history_tries": 1,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 1,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 2,
   "move": 9.86
  },
  "ORLY-Sep2026": {
@@ -8078,8 +8138,8 @@
     "sur": 38.78
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move": 16.95
  },
  "PBR-Sep2026": {
@@ -8454,6 +8514,21 @@
   "revenue_tries": 15,
   "move": 0.83
  },
+ "PLD-Dec2026": {
+  "uid": "PLD-Dec2026",
+  "symbol": "PLD",
+  "name": "Prologis, Inc.",
+  "date": "2027-01-21",
+  "time": "pre",
+  "fiscal_q": "Dec/2026",
+  "market_cap": 119907222000.0,
+  "eps_forecast": "1.55",
+  "n_ests": "2",
+  "last_year_eps": "1.44",
+  "updated": "2026-12-17T08:20:21Z",
+  "sector": "Real Estate",
+  "industry": "Real Estate Investment Trusts"
+ },
  "PLD-Sep2026": {
   "uid": "PLD-Sep2026",
   "symbol": "PLD",
@@ -8614,7 +8689,7 @@
   "date": "2027-01-15",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 76776546000.0,
+  "market_cap": 75550499000.0,
   "eps_forecast": "5.09",
   "n_ests": "8",
   "last_year_eps": "4.88",
@@ -9157,8 +9232,8 @@
   "move_tried": true,
   "move": -0.48,
   "history_tries": 1,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 12
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 13
  },
  "SAN-Sep2026": {
   "uid": "SAN-Sep2026",
@@ -9367,7 +9442,7 @@
   "date": "2027-01-20",
   "time": "tbc",
   "fiscal_q": "Dec/2026",
-  "market_cap": 157135749000.0,
+  "market_cap": 153821807000.0,
   "eps_forecast": "1.71",
   "n_ests": "11",
   "last_year_eps": "1.39",
@@ -9787,8 +9862,8 @@
   "move_tried": true,
   "move": -5.07,
   "history_tries": 1,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 13
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 14
  },
  "SNPS-Oct2026": {
   "uid": "SNPS-Oct2026",
@@ -9797,7 +9872,7 @@
   "date": "2026-12-08",
   "time": "post",
   "fiscal_q": "Oct/2026",
-  "market_cap": 86916801000.0,
+  "market_cap": 85703737000.0,
   "eps_forecast": "3.09",
   "n_ests": "6",
   "updated": "2026-12-09T23:14:11Z",
@@ -9840,8 +9915,8 @@
   "surprise": 9.39,
   "move_tried": true,
   "history_tries": 1,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 7,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 8,
   "move": 8.94
  },
  "SNY-Sep2026": {
@@ -9988,7 +10063,7 @@
   "date": "2027-01-19",
   "time": "tbc",
   "fiscal_q": "Dec/2026",
-  "market_cap": 1995737270000.0,
+  "market_cap": 2026973820000.0,
   "eps_forecast": "0.30",
   "n_ests": "8",
   "updated": "2026-12-15T16:07:06Z",
@@ -10448,8 +10523,8 @@
   "move_tried": true,
   "move": -4.13,
   "history_tries": 1,
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 12
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 13
  },
  "TGT-Oct2026": {
   "uid": "TGT-Oct2026",
@@ -10496,8 +10571,8 @@
     "sur": 12.44
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move": 4.97
  },
  "TJX-Oct2026": {
@@ -10545,8 +10620,8 @@
     "sur": 3.62
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move": 7.36
  },
  "TM-Sep2026": {
@@ -10700,6 +10775,21 @@
   "revenue": 23584000000.0,
   "revenue_ly": 21957000000.0
  },
+ "TRV-Dec2026": {
+  "uid": "TRV-Dec2026",
+  "symbol": "TRV",
+  "name": "The Travelers Companies, Inc.",
+  "date": "2027-01-21",
+  "time": "pre",
+  "fiscal_q": "Dec/2026",
+  "market_cap": 76381454000.0,
+  "eps_forecast": "9.73",
+  "n_ests": "11",
+  "last_year_eps": "11.13",
+  "updated": "2026-12-17T08:20:21Z",
+  "sector": "Finance",
+  "industry": "Property-Casualty Insurers"
+ },
  "TRV-Sep2026": {
   "uid": "TRV-Sep2026",
   "symbol": "TRV",
@@ -10801,6 +10891,21 @@
   "revenue_tries": 1,
   "revenue": 28046000000.0,
   "revenue_ly": 28095000000.0
+ },
+ "TSM-Dec2026": {
+  "uid": "TSM-Dec2026",
+  "symbol": "TSM",
+  "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+  "date": "2027-01-21",
+  "time": "tbc",
+  "fiscal_q": "Dec/2026",
+  "market_cap": 1646248460000.0,
+  "eps_forecast": "5.17",
+  "n_ests": "6",
+  "last_year_eps": "3.14",
+  "updated": "2026-12-17T08:20:21Z",
+  "sector": "Technology",
+  "industry": "Semiconductors"
  },
  "TSM-Sep2026": {
   "uid": "TSM-Sep2026",
@@ -11262,7 +11367,7 @@
   "date": "2027-01-15",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 80076349000.0,
+  "market_cap": 78673961000.0,
   "eps_forecast": "1.41",
   "n_ests": "9",
   "last_year_eps": "1.26",
@@ -11659,7 +11764,7 @@
   "date": "2027-01-14",
   "time": "pre",
   "fiscal_q": "Dec/2026",
-  "market_cap": 221956817000.0,
+  "market_cap": 219825504000.0,
   "eps_forecast": "1.85",
   "n_ests": "8",
   "last_year_eps": "1.76",
@@ -11892,8 +11997,8 @@
     "sur": 1.37
    }
   ],
-  "revenue_checked": "2026-12-16",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-17",
+  "revenue_tries": 16,
   "move": 0.46
  },
  "XOM-Sep2026": {

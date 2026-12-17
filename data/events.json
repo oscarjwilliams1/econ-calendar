@@ -5439,7 +5439,7 @@
    "updated": "2026-12-17T13:12:13Z"
   },
   {
-   "attempts": 8,
+   "attempts": 9,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html": "aac9de14e512e167c193ef1a13bd9b51daa28700"
@@ -5462,7 +5462,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-17T18:00:05Z",
+   "last_attempt": "2026-12-17T19:01:41Z",
    "last_topup": "2026-12-17T17:09:43Z",
    "markets": {
     "computed": "2026-12-17T14:22:33Z",
@@ -5610,7 +5610,7 @@
    "updated": "2026-12-17T16:58:29Z"
   },
   {
-   "attempts": 8,
+   "attempts": 9,
    "doc_hashes": {
     "https://www.census.gov/construction/nrc/pdf/newresconst.pdf": "27d207a3e10a0e8c10174cfd7ef787c480562fc8"
    },
@@ -5632,7 +5632,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-17T18:00:05Z",
+   "last_attempt": "2026-12-17T19:01:41Z",
    "last_topup": "2026-12-17T18:08:49Z",
    "markets": {
     "computed": "2026-12-17T14:40:10Z",

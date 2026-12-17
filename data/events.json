@@ -5439,8 +5439,11 @@
    "updated": "2026-12-17T13:12:13Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
+   "doc_hashes": {
+    "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html": "aac9de14e512e167c193ef1a13bd9b51daa28700"
+   },
    "event_id": "ea_ecb",
    "fields": [
     {
@@ -5459,7 +5462,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
+   "last_attempt": "2026-12-17T13:29:32Z",
    "markets": null,
    "odds": {
     "as_of": "2026-12-17",
@@ -5560,12 +5563,12 @@
    "source_name": "European Central Bank",
    "source_url": null,
    "start": "2026-12-17T13:15:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20261217",
-   "updated": "2026-12-17T08:42:27Z"
+   "updated": "2026-12-17T13:29:32Z"
   },
   {
    "attempts": 0,
@@ -10830,6 +10833,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T08:42:27Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "161718a1c4fe6a805404d6e4d8d4c329d26e8f15017af1e78f9913017bdf8d14"
+  "site_hash": "ff1e084829a1fbab4469ae0e5e0e54bc0c8456b83b77d8f45a72babc5159d1a0"
  }
 }

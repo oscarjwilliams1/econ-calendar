@@ -5626,7 +5626,60 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-17T14:31:11Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-17T14:40:10Z",
+    "rows": [
+     {
+      "d5": -0.15,
+      "d60": 0.05,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.2,
+      "d60": 0.12,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.15,
+      "d60": -0.21,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.8,
+      "d60": 0.2,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.15,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.19,
+      "d60": -0.62,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": -0.22,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "US",
    "source_name": "U.S. Census Bureau",
@@ -5637,7 +5690,7 @@
    "time_source": "feed",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20261217",
-   "updated": "2026-12-17T13:38:15Z"
+   "updated": "2026-12-17T14:40:11Z"
   },
   {
    "attempts": 1,
@@ -5654,7 +5707,60 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-17T13:38:15Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-17T14:40:10Z",
+    "rows": [
+     {
+      "d5": -0.15,
+      "d60": 0.05,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.2,
+      "d60": 0.12,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.15,
+      "d60": -0.21,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.8,
+      "d60": 0.2,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.15,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.19,
+      "d60": -0.62,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": -0.22,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "Week ending December 12, 2026",
    "region": "US",
    "source_kind": "official",
@@ -5670,7 +5776,7 @@
    "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261217",
-   "updated": "2026-12-17T13:40:02Z"
+   "updated": "2026-12-17T14:40:12Z"
   },
   {
    "attempts": 0,
@@ -10872,6 +10978,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T08:42:27Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "8f0a75eed5adadc7ee81766c8dc63efadaf299f5408f71b219ee0b0a08b0c81e"
+  "site_hash": "1be7a0a293276552517f9b5d37acbcd1ca9337bf5014ffb3b2bacb55f67269a7"
  }
 }

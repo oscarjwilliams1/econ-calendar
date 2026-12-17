@@ -5779,7 +5779,7 @@
    "updated": "2026-12-17T14:40:12Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "ea_ecb_presser",
    "fields": [
@@ -5792,19 +5792,55 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
-   "markets": null,
-   "period": null,
+   "last_attempt": "2026-12-17T15:47:53Z",
+   "markets": {
+    "computed": "2026-12-17T15:47:53Z",
+    "rows": [
+     {
+      "d5": 0.04,
+      "d60": -0.11,
+      "label": "EUR/USD",
+      "symbol": "EURUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.16,
+      "d60": -0.0,
+      "label": "DAX",
+      "symbol": "^GDAXI",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.04,
+      "d60": 0.69,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.4,
+      "d60": 3.2,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     }
+    ]
+   },
+   "period": "December 2026",
    "region": "EA",
+   "source_kind": "news",
    "source_name": "European Central Bank",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=ECB%20press%20conference%20interest%20rates%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-17T13:45:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The European Central Bank held its press conference on December 17, 2026, announcing another interest rate hike. Officials raised rates by a quarter point, bringing the deposit rate to 2.75% amid persistent energy inflation risks and a weakening euro.",
+    "During the press conference, leadership delivered hawkish signals as policymakers navigated ongoing economic uncertainties. The move marks a continued tightening cycle as the central bank addresses lingering price pressures."
+   ],
    "time_source": "feed",
    "title": "EA ECB Press Conference",
    "uid": "ea_ecb_presser-20261217",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-17T15:47:58Z"
   },
   {
    "attempts": 0,
@@ -10996,6 +11032,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T14:48:47Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "a5b667642cee97cf56a5a1fe4af9919bd1f9e617c5482149883a42c4686785b3"
+  "site_hash": "46002ebb6cc5840806754d0531495dce428c1b4a0474af392dba59c1f8ea4700"
  }
 }

@@ -5447,23 +5447,23 @@
    "event_id": "ea_ecb",
    "fields": [
     {
-     "actual": null,
+     "actual": "2.75%",
      "forecast": null,
      "label": "Deposit facility rate",
-     "previous": null,
+     "previous": "2.65%",
      "previous_revised": null
     },
     {
      "actual": "2.75%",
      "forecast": null,
      "label": "Main refi rate",
-     "previous": null,
+     "previous": "2.65%",
      "previous_revised": null
     }
    ],
    "impact": 3,
    "last_attempt": "2026-12-17T19:01:41Z",
-   "last_topup": "2026-12-17T17:09:43Z",
+   "last_topup": "2026-12-17T21:11:30Z",
    "markets": {
     "computed": "2026-12-17T14:22:33Z",
     "rows": [
@@ -5605,9 +5605,9 @@
    ],
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
-   "topups": 1,
+   "topups": 2,
    "uid": "ea_ecb-20261217",
-   "updated": "2026-12-17T16:58:29Z"
+   "updated": "2026-12-17T21:11:44Z"
   },
   {
    "attempts": 9,
@@ -6877,7 +6877,7 @@
      "actual": null,
      "forecast": null,
      "label": "Deposit facility rate",
-     "previous": null,
+     "previous": "2.75%",
      "previous_revised": null
     },
     {
@@ -6923,7 +6923,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20270204",
-   "updated": "2026-12-17T20:54:27Z"
+   "updated": "2026-12-17T21:11:44Z"
   },
   {
    "attempts": 0,
@@ -7832,7 +7832,7 @@
      "actual": null,
      "forecast": null,
      "label": "Deposit facility rate",
-     "previous": null,
+     "previous": "2.75%",
      "previous_revised": null
     },
     {
@@ -7856,7 +7856,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20270318",
-   "updated": "2026-12-17T17:01:06Z"
+   "updated": "2026-12-17T21:11:44Z"
   },
   {
    "attempts": 0,
@@ -8514,7 +8514,7 @@
      "actual": null,
      "forecast": null,
      "label": "Deposit facility rate",
-     "previous": null,
+     "previous": "2.75%",
      "previous_revised": null
     },
     {
@@ -8538,7 +8538,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20270429",
-   "updated": "2026-12-17T17:01:06Z"
+   "updated": "2026-12-17T21:11:44Z"
   },
   {
    "attempts": 0,
@@ -9154,7 +9154,7 @@
      "actual": null,
      "forecast": null,
      "label": "Deposit facility rate",
-     "previous": null,
+     "previous": "2.75%",
      "previous_revised": null
     },
     {
@@ -9178,7 +9178,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20270610",
-   "updated": "2026-12-17T17:01:06Z"
+   "updated": "2026-12-17T21:11:44Z"
   },
   {
    "attempts": 0,
@@ -9448,7 +9448,7 @@
      "actual": null,
      "forecast": null,
      "label": "Deposit facility rate",
-     "previous": null,
+     "previous": "2.75%",
      "previous_revised": null
     },
     {
@@ -9472,7 +9472,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20270722",
-   "updated": "2026-12-17T17:01:06Z"
+   "updated": "2026-12-17T21:11:44Z"
   },
   {
    "attempts": 0,
@@ -9913,7 +9913,7 @@
      "actual": null,
      "forecast": null,
      "label": "Deposit facility rate",
-     "previous": null,
+     "previous": "2.75%",
      "previous_revised": null
     },
     {
@@ -9937,7 +9937,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20270909",
-   "updated": "2026-12-17T17:01:06Z"
+   "updated": "2026-12-17T21:11:44Z"
   },
   {
    "attempts": 0,
@@ -10542,7 +10542,7 @@
      "actual": null,
      "forecast": null,
      "label": "Deposit facility rate",
-     "previous": null,
+     "previous": "2.75%",
      "previous_revised": null
     },
     {
@@ -10566,7 +10566,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20271028",
-   "updated": "2026-12-17T17:01:06Z"
+   "updated": "2026-12-17T21:11:44Z"
   },
   {
    "attempts": 0,
@@ -10913,7 +10913,7 @@
      "actual": null,
      "forecast": null,
      "label": "Deposit facility rate",
-     "previous": null,
+     "previous": "2.75%",
      "previous_revised": null
     },
     {
@@ -10937,7 +10937,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20271216",
-   "updated": "2026-12-17T17:01:06Z"
+   "updated": "2026-12-17T21:11:44Z"
   },
   {
    "attempts": 0,
@@ -11042,10 +11042,10 @@
   "earnings_full": "2026-12-17T08:14:51Z",
   "earnings_quick": "2026-12-17T20:35:18Z",
   "failures": 0,
-  "feed_checked": "2026-12-17T20:10:04Z",
+  "feed_checked": "2026-12-17T21:11:30Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T20:54:27Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "1ab52fd98b278f8f398a44d1087582b4d8a88108647b812aef4ec70a860c5bef"
+  "site_hash": "1337c6d85ebf4f77aa4e5c18dc3ee1f86435a5ac2c328f19230ceeb3895f9a78"
  }
 }

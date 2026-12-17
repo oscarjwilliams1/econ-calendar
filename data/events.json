@@ -5148,7 +5148,7 @@
    "updated": "2026-12-16T16:46:24Z"
   },
   {
-   "attempts": 6,
+   "attempts": 7,
    "doc_hashes": {},
    "event_id": "au_mi_infl",
    "fields": [
@@ -5161,7 +5161,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-17T04:26:05Z",
+   "last_attempt": "2026-12-17T05:33:41Z",
    "markets": {
     "computed": "2026-12-17T02:02:11Z",
     "rows": [

@@ -5200,12 +5200,12 @@
    "source_name": "Melbourne Institute",
    "source_url": null,
    "start": "2026-12-17T00:00:00Z",
-   "status": "pending",
+   "status": "unconfirmed",
    "summary": [],
    "time_source": "feed",
    "title": "AU Consumer Inflation Expectations",
    "uid": "au_mi_infl-20261217",
-   "updated": "2026-12-17T02:02:14Z"
+   "updated": "2026-12-17T06:07:28Z"
   },
   {
    "attempts": 1,
@@ -10792,6 +10792,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T02:36:22Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "fc14584db2355956860c48f506078c533b546268a785221b637badb2865c94fe"
+  "site_hash": "7ed5053528da061fead9498edb73aadb443fa859150a31568a9b8d05e99ed521"
  }
 }

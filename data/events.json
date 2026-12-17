@@ -5176,19 +5176,19 @@
    "updated": "2026-12-13T06:24:37Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "au_unemp",
    "fields": [
     {
-     "actual": null,
+     "actual": "4.8%",
      "forecast": "4.9%",
      "label": "Unemployment rate",
      "previous": "4.9%",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "17,900",
      "forecast": "21.5K",
      "label": "Employment change",
      "previous": "-43.5K",
@@ -5196,19 +5196,23 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
+   "last_attempt": "2026-12-17T00:46:01Z",
    "markets": null,
-   "period": null,
+   "period": "November 2026",
    "region": "AU",
+   "source_kind": "official",
    "source_name": "Australian Bureau of Statistics",
-   "source_url": null,
+   "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
    "start": "2026-12-17T00:30:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Australia's unemployment rate edged down to 4.8% in seasonally adjusted terms for November 2026, improving slightly from the prior month's reading of 4.9%. Total employment increased by 17,900 people, recovering from the previous contraction.",
+    "The broader employment indicators showed mixed results across components. Full-time employment decreased by 41,800 people, whereas part-time employment increased by 59,700 people. Meanwhile, the national participation rate remained steady at 66.5%, and monthly hours worked in all jobs decreased by 5 million hours to 1,997 million hours."
+   ],
    "time_source": "feed",
    "title": "AU Unemployment Rate",
    "uid": "au_unemp-20261217",
-   "updated": "2026-12-16T15:14:02Z"
+   "updated": "2026-12-17T00:46:05Z"
   },
   {
    "attempts": 0,
@@ -6093,14 +6097,14 @@
      "actual": null,
      "forecast": null,
      "label": "Unemployment rate",
-     "previous": null,
+     "previous": "4.8%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Employment change",
-     "previous": null,
+     "previous": "17,900",
      "previous_revised": null
     }
    ],
@@ -6117,7 +6121,7 @@
    "time_source": "calendar",
    "title": "AU Unemployment Rate",
    "uid": "au_unemp-20270121",
-   "updated": "2026-11-30T04:21:26Z"
+   "updated": "2026-12-17T00:46:52Z"
   },
   {
    "attempts": 0,
@@ -6835,14 +6839,14 @@
      "actual": null,
      "forecast": null,
      "label": "Unemployment rate",
-     "previous": null,
+     "previous": "4.8%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Employment change",
-     "previous": null,
+     "previous": "17,900",
      "previous_revised": null
     }
    ],
@@ -6859,7 +6863,7 @@
    "time_source": "calendar",
    "title": "AU Unemployment Rate",
    "uid": "au_unemp-20270218",
-   "updated": "2026-11-30T04:21:26Z"
+   "updated": "2026-12-17T00:46:52Z"
   },
   {
    "attempts": 0,
@@ -10718,12 +10722,12 @@
  ],
  "meta": {
   "earnings_full": "2026-12-16T12:10:59Z",
-  "earnings_quick": "2026-12-16T22:40:34Z",
+  "earnings_quick": "2026-12-17T00:46:01Z",
   "failures": 0,
   "feed_checked": "2026-12-17T00:04:20Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-16T20:34:09Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "3ebc188ca482424038a5e1674cedd4d2155df725470b2f3d19d0074186f27125"
+  "site_hash": "b01a91cf743a5a8050bfb69c6418f5123a7a1ffd81f11b0ccb48869baebba13f"
  }
 }

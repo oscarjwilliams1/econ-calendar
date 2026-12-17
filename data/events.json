@@ -5571,7 +5571,7 @@
    "updated": "2026-12-17T13:29:32Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "us_housing",
    "fields": [
@@ -5591,47 +5591,52 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-17T13:38:15Z",
    "markets": null,
    "period": null,
    "region": "US",
    "source_name": "U.S. Census Bureau",
    "source_url": null,
    "start": "2026-12-17T13:30:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "US Building Permits & Housing Starts",
    "uid": "us_housing-20261217",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-17T13:38:15Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "us_claims",
    "fields": [
     {
-     "actual": null,
+     "actual": "181K",
      "forecast": "195K",
      "label": "Initial claims",
      "previous": "193K",
-     "previous_revised": null
+     "previous_revised": "195K"
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-17T13:38:15Z",
    "markets": null,
-   "period": null,
+   "period": "Week ending December 12, 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "U.S. Department of Labor",
-   "source_url": null,
+   "source_url": "https://www.dol.gov/ui/data.pdf",
    "start": "2026-12-17T13:30:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The advance figure for seasonally adjusted initial claims dropped to 181,000 for the week ending December 12, coming in below the previous reading and the initial estimate. The prior week level was revised upward from 193,000 to 195,000. Meanwhile, the four-week moving average stood at 187,000, representing a decrease of 5,250 from the previous week revised average of 192,250.",
+    "On an unadjusted basis, actual initial claims under state programs totaled 208,581 for the week ending December 12, marking a decrease of 58,093 from the previous week. Seasonal factors had anticipated a smaller decrease of 42,496. In federal programs, initial claims filed by former Federal civilian employees reached 840, while newly discharged veterans filed 474 claims.",
+    "Across state reporting for the week ending December 5, the highest insured unemployment rates were observed in New Jersey at 2.3 percent, Washington at 2.3 percent, and California at 2.1 percent. During the week ending December 5, the largest increases in unadjusted initial claims occurred in California with 15,831 more claims, New York with 9,858, and Texas with 6,288."
+   ],
    "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261217",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-17T13:40:02Z"
   },
   {
    "attempts": 0,
@@ -10833,6 +10838,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T08:42:27Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "ff1e084829a1fbab4469ae0e5e0e54bc0c8456b83b77d8f45a72babc5159d1a0"
+  "site_hash": "bd3b9910f4e87740eebd890484c2bbaa2ac0169df8af135b0305153c8ced0e88"
  }
 }

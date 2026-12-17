@@ -5280,12 +5280,12 @@
    "updated": "2026-12-17T01:36:59Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "uk_boe",
    "fields": [
     {
-     "actual": null,
+     "actual": "4.00%",
      "forecast": "4.25%",
      "label": "Bank Rate",
      "previous": "4.00%",
@@ -5293,7 +5293,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
+   "last_attempt": "2026-12-17T12:12:38Z",
    "markets": null,
    "odds": {
     "as_of": "2026-12-17",
@@ -5389,17 +5389,22 @@
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
-   "period": null,
+   "period": "December 2026",
    "region": "UK",
+   "source_kind": "official",
    "source_name": "Bank of England",
-   "source_url": null,
+   "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
    "start": "2026-12-17T12:00:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "At its meeting ending on 16 December 2026, the Bank of England Monetary Policy Committee voted by a majority of 5-4 to maintain Bank Rate at 4.00%, against a forecast of 4.25% and a prior reading of 4.00%. Four members preferred to increase Bank Rate by 0.25 percentage points to 4.25%. UK consumer price index inflation was 3.6% in November, while services price inflation stood at 3.7%, both unchanged from the previous month. CPI inflation is expected to peak at around 4% in mid-2027.",
+    "Global energy prices have fallen since the previous meeting but remain elevated compared to pre-conflict levels. UK economic activity has shown resilience, with GDP increasing by 0.7% in 2026 Q3, supported by strong business-to-business services and AI-related investment, though the housing market remained weak. Labour market slack has remained broadly stable, with the unemployment rate estimated at 4.7% in the three months to October.",
+    "The five members voting to maintain Bank Rate judged that the evidence did not justify a back-to-back increase, noting limited second-round effects and a lower projected inflation peak, while leaving open the possibility of a further increase as soon as February. The four dissenting members argued that policy was not sufficiently restrictive given elevated energy prices, stalled underlying disinflation, and strong activity, warning that waiting could require larger tightening later."
+   ],
    "time_source": "feed",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20261217",
-   "updated": "2026-12-17T08:42:27Z"
+   "updated": "2026-12-17T12:12:40Z"
   },
   {
    "attempts": 0,
@@ -10793,6 +10798,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-17T08:42:27Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "1602bc8d689f54dba245278c9b9df208f62aefba8ffe2364bdd74bb08559024e"
+  "site_hash": "61fb450b1b011a9aa08f93d7ffd14de26d410fbd69463053079b30fcb906e52f"
  }
 }

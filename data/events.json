@@ -5921,19 +5921,19 @@
    "updated": "2026-12-18T08:06:11Z"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "doc_hashes": {},
    "event_id": "us_umich",
    "fields": [
     {
-     "actual": null,
+     "actual": "56.4",
      "forecast": "55.8",
      "label": "Consumer sentiment",
      "previous": "55.7",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "3.5%",
      "forecast": null,
      "label": "1y inflation expectations",
      "previous": "3.5%",
@@ -5941,19 +5941,24 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-18T15:24:11Z",
+   "last_attempt": "2026-12-18T15:42:38Z",
    "markets": null,
-   "period": null,
+   "period": "December 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "University of Michigan Surveys of Consumers",
-   "source_url": null,
+   "source_url": "https://www.sca.isr.umich.edu/",
    "start": "2026-12-18T15:00:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Consumer sentiment rose to 56.4 in December, beating the previous month reading of 51.5 and coming in above the 55.8 forecast. The index increased for the second consecutive month, gaining about five index points with widespread improvements observed across various income, education, homeownership, and geographic groups. Despite the monthly increase, overall consumer sentiment remained subdued compared to the 52.9 level recorded in December 2025 and stayed below the February 2026 level seen prior to the Iran conflict.",
+    "Looking at the main components, the current economic conditions index ticked up to 52.9 from 49.4 in November, while the index of consumer expectations climbed to 58.7 from 52.9. Buying conditions for durables advanced due to favorable holiday pricing, though consumers do not expect these low prices to persist. Meanwhile, year-ahead inflation expectations ticked down to 3.5% from 3.7% in the prior month, while long-run inflation expectations edged down to 3.2% from 3.3%.",
+    "Despite the slight softening in inflation expectations, consumers continued to report overwhelmingly that inflation rather than unemployment will cause greater hardship over the next one or two years. Furthermore, at least 65% of consumers expect interest rates to rise in the year ahead, marking the fourth straight month with this outlook. Interviews for this release were completed between November 17 and December 14."
+   ],
    "time_source": "feed",
    "title": "US Michigan Consumer Sentiment",
    "uid": "us_umich-20261218",
-   "updated": "2026-12-18T15:13:38Z"
+   "updated": "2026-12-18T15:42:44Z"
   },
   {
    "attempts": 0,
@@ -11100,6 +11105,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-18T15:04:54Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "afe27ab6cf119bd4a8158e2ca6a40bd4c78edfc46e89d4d0a12fd90fcfe83bdb"
+  "site_hash": "1c5b509b5958f97ab4cc0540897e1115fb4b14cba582618d54872663567e90ed"
  }
 }

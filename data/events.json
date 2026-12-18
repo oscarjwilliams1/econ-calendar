@@ -5942,7 +5942,60 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-18T15:42:38Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-18T16:08:33Z",
+    "rows": [
+     {
+      "d5": -0.01,
+      "d60": 0.82,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.08,
+      "d60": 0.77,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.05,
+      "d60": 0.83,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.2,
+      "d60": 0.4,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.03,
+      "d60": -0.03,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.14,
+      "d60": 0.11,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.14,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "December 2026",
    "region": "US",
    "source_kind": "official",
@@ -5958,7 +6011,7 @@
    "time_source": "feed",
    "title": "US Michigan Consumer Sentiment",
    "uid": "us_umich-20261218",
-   "updated": "2026-12-18T15:42:44Z"
+   "updated": "2026-12-18T16:08:34Z"
   },
   {
    "attempts": 0,
@@ -11105,6 +11158,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-18T15:04:54Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "1c5b509b5958f97ab4cc0540897e1115fb4b14cba582618d54872663567e90ed"
+  "site_hash": "118c27dbd60360cc925714b86c20b703a3c06a06a72bf7a50370840c13dbefe1"
  }
 }

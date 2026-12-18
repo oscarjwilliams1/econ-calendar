@@ -5857,32 +5857,36 @@
    "updated": "2026-12-17T15:47:58Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hash": null,
    "event_id": "uk_retail",
    "fields": [
     {
-     "actual": null,
+     "actual": "0.3%",
      "forecast": "-0.3%",
      "label": "Retail sales m/m",
      "previous": "0.7%",
-     "previous_revised": null
+     "previous_revised": "0.6%"
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-18T07:13:12Z",
+   "last_attempt": "2026-12-18T07:23:16Z",
    "markets": null,
-   "period": null,
+   "period": "November 2026",
    "region": "UK",
+   "source_kind": "official",
    "source_name": "Office for National Statistics",
-   "source_url": null,
+   "source_url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/latest",
    "start": "2026-12-18T07:00:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Retail sales volumes in Great Britain increased by 0.3% over the month to November 2026, beating the forecast of a 0.3% fall. This monthly expansion follows a growth rate of 0.6% in October 2026, which was revised down from the previously reported 0.7%, and a decline of 0.7% in September 2026, which was also revised down from an initial 0.6% fall. Over the wider three-month period leading to November 2026, total retail sales volumes rose by 0.1% compared with the preceding three months.",
+    "The growth in November was largely supported by non-food stores, which experienced a monthly increase of 1.1% driven by early product releases, promotions, and games and console sales. Fuel sales volumes also posted gains following a drop in price, while online clothing retailers benefited from Black Friday sales. In contrast, food stores experienced a pullback in volumes following higher purchasing levels in October. Non-seasonally adjusted figures indicated a strong Black Friday effect with a monthly increase of 12.4%."
+   ],
    "time_source": "feed",
    "title": "GB Retail Sales MoM",
    "uid": "uk_retail-20261218",
-   "updated": "2026-12-18T07:13:12Z"
+   "updated": "2026-12-18T07:23:17Z"
   },
   {
    "attempts": 0,
@@ -11046,6 +11050,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-18T02:58:00Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "c7ccd9bedca56df9580807ede6d28c46c7bbf9dfaa7d759df2165301f4852794"
+  "site_hash": "a79ef08fe451c465876238c464b5286222bcf4b713e446a7da3c707a25a4c593"
  }
 }

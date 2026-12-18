@@ -5921,7 +5921,7 @@
    "updated": "2026-12-18T08:06:11Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "us_umich",
    "fields": [
@@ -5941,19 +5941,19 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-18T15:13:38Z",
    "markets": null,
    "period": null,
    "region": "US",
    "source_name": "University of Michigan Surveys of Consumers",
    "source_url": null,
    "start": "2026-12-18T15:00:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "US Michigan Consumer Sentiment",
    "uid": "us_umich-20261218",
-   "updated": "2026-12-13T06:24:37Z"
+   "updated": "2026-12-18T15:13:38Z"
   },
   {
    "attempts": 0,
@@ -11100,6 +11100,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-18T15:04:54Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "f377e27bef978f8a1bb61f8811d7a82f48a58a958a4f4c90d4eb7ee5f3025864"
+  "site_hash": "afe27ab6cf119bd4a8158e2ca6a40bd4c78edfc46e89d4d0a12fd90fcfe83bdb"
  }
 }

@@ -5857,7 +5857,7 @@
    "updated": "2026-12-17T15:47:58Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "uk_retail",
    "fields": [
@@ -5870,19 +5870,19 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-18T07:13:12Z",
    "markets": null,
    "period": null,
    "region": "UK",
    "source_name": "Office for National Statistics",
    "source_url": null,
    "start": "2026-12-18T07:00:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "GB Retail Sales MoM",
    "uid": "uk_retail-20261218",
-   "updated": "2026-12-14T21:50:25Z"
+   "updated": "2026-12-18T07:13:12Z"
   },
   {
    "attempts": 0,
@@ -11042,10 +11042,10 @@
   "earnings_full": "2026-12-18T04:22:58Z",
   "earnings_quick": "2026-12-18T06:27:27Z",
   "failures": 0,
-  "feed_checked": "2026-12-18T06:10:33Z",
+  "feed_checked": "2026-12-18T07:13:12Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-18T02:58:00Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "13e8fd658b42abfaed616d40123835001320dcab70d25c4956b7c9f69182e965"
+  "site_hash": "c7ccd9bedca56df9580807ede6d28c46c7bbf9dfaa7d759df2165301f4852794"
  }
 }

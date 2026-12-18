@@ -5871,7 +5871,39 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-18T07:23:16Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-18T08:06:10Z",
+    "rows": [
+     {
+      "d5": 0.02,
+      "d60": -0.14,
+      "label": "GBP/USD",
+      "symbol": "GBPUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "FTSE 100",
+      "symbol": "^FTSE",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.04,
+      "d60": 0.07,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     }
+    ]
+   },
    "period": "November 2026",
    "region": "UK",
    "source_kind": "official",
@@ -5886,7 +5918,7 @@
    "time_source": "feed",
    "title": "GB Retail Sales MoM",
    "uid": "uk_retail-20261218",
-   "updated": "2026-12-18T07:23:17Z"
+   "updated": "2026-12-18T08:06:11Z"
   },
   {
    "attempts": 0,
@@ -11050,6 +11082,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-18T02:58:00Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "a79ef08fe451c465876238c464b5286222bcf4b713e446a7da3c707a25a4c593"
+  "site_hash": "c0738e572e50ad3fa76c1df67a17ea8a945a6983d8cf01ddd00bf012608e1ccd"
  }
 }

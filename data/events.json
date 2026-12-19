@@ -6661,8 +6661,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-19",
-    "cut": 2,
-    "hike": 82,
+    "cut": 3,
+    "hike": 81,
     "history": [
      {
       "cut": 3,
@@ -6743,9 +6743,9 @@
       "hold": 17
      },
      {
-      "cut": 2,
+      "cut": 3,
       "d": "2026-12-19",
-      "hike": 82,
+      "hike": 81,
       "hold": 16
      }
     ],
@@ -6763,7 +6763,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270127",
-   "updated": "2026-12-18T15:04:53Z"
+   "updated": "2026-12-19T09:20:16Z"
   },
   {
    "attempts": 0,
@@ -6930,7 +6930,7 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-19",
-    "cut": 4,
+    "cut": 3,
     "hike": 74,
     "history": [
      {
@@ -6946,13 +6946,13 @@
       "hold": 22
      },
      {
-      "cut": 4,
+      "cut": 3,
       "d": "2026-12-19",
       "hike": 74,
-      "hold": 22
+      "hold": 23
      }
     ],
-    "hold": 22,
+    "hold": 23,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -6966,7 +6966,7 @@
    "time_source": "calendar",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20270204",
-   "updated": "2026-12-19T03:16:26Z"
+   "updated": "2026-12-19T09:20:16Z"
   },
   {
    "attempts": 0,
@@ -7106,7 +7106,7 @@
    "odds": {
     "as_of": "2026-12-19",
     "cut": 6,
-    "hike": 14,
+    "hike": 15,
     "history": [
      {
       "cut": 12,
@@ -7177,11 +7177,11 @@
      {
       "cut": 6,
       "d": "2026-12-19",
-      "hike": 14,
-      "hold": 80
+      "hike": 15,
+      "hold": 79
      }
     ],
-    "hold": 80,
+    "hold": 79,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionaustralia"
    },
@@ -7195,7 +7195,7 @@
    "time_source": "calendar",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20270209",
-   "updated": "2026-12-19T03:16:26Z"
+   "updated": "2026-12-19T09:20:16Z"
   },
   {
    "attempts": 0,
@@ -11156,8 +11156,8 @@
   "failures": 0,
   "feed_checked": "2026-12-19T08:35:34Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
-  "odds_checked": "2026-12-19T03:16:26Z",
+  "odds_checked": "2026-12-19T09:20:16Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "7e82fc42f9dbc31e5fd7f102507943a659a271210b51e5e75e796757f359567a"
+  "site_hash": "6b888ea5717cdccc3822d16f96f9b0a9d52b38dcbdd2596887350c738f7fb594"
  }
 }

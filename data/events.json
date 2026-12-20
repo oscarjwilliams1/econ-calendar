@@ -6020,14 +6020,14 @@
    "fields": [
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "3.00%",
      "label": "1-year LPR",
      "previous": "3.00%",
      "previous_revised": null
     },
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "3.50%",
      "label": "5-year LPR",
      "previous": "3.50%",
      "previous_revised": null
@@ -6043,10 +6043,66 @@
    "start": "2026-12-21T01:00:00Z",
    "status": "scheduled",
    "summary": [],
-   "time_source": "estimate",
+   "time_source": "feed",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20261221",
-   "updated": "2026-12-16T06:46:33Z"
+   "updated": "2026-12-20T06:08:02Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "au_rba_minutes",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Minutes",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Reserve Bank of Australia",
+   "source_url": null,
+   "start": "2026-12-22T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "AU RBA Meeting Minutes",
+   "uid": "au_rba_minutes-20261222",
+   "updated": "2026-12-20T06:08:02Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_cb_conf",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "101.6",
+     "label": "Consumer confidence",
+     "previous": "103.3",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "The Conference Board",
+   "source_url": null,
+   "start": "2026-12-22T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "US CB Consumer Confidence",
+   "uid": "us_cb_conf-20261222",
+   "updated": "2026-12-20T06:08:02Z"
   },
   {
    "attempts": 0,
@@ -6055,23 +6111,23 @@
    "fields": [
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "0.2%",
      "label": "Core PCE m/m",
-     "previous": null,
+     "previous": "0.3%",
      "previous_revised": null
     },
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "0.3%",
      "label": "Personal spending m/m",
-     "previous": null,
+     "previous": "0.3%",
      "previous_revised": null
     },
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "0.3%",
      "label": "Personal income m/m",
-     "previous": null,
+     "previous": "0.7%",
      "previous_revised": null
     }
    ],
@@ -6085,10 +6141,10 @@
    "start": "2026-12-23T13:30:00Z",
    "status": "scheduled",
    "summary": [],
-   "time_source": "calendar",
+   "time_source": "feed",
    "title": "US Core PCE & Personal Spending",
    "uid": "us_pce-20261223",
-   "updated": "2026-11-30T04:21:29Z"
+   "updated": "2026-12-20T06:08:02Z"
   },
   {
    "attempts": 0,
@@ -6097,9 +6153,9 @@
    "fields": [
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "4.3%",
      "label": "GDP q/q (annualised)",
-     "previous": null,
+     "previous": "4.3%",
      "previous_revised": null
     }
    ],
@@ -6113,10 +6169,45 @@
    "start": "2026-12-23T13:30:00Z",
    "status": "scheduled",
    "summary": [],
-   "time_source": "calendar",
+   "time_source": "feed",
    "title": "US GDP Growth Rate QoQ",
    "uid": "us_gdp-20261223",
-   "updated": "2026-11-30T04:21:29Z"
+   "updated": "2026-12-20T06:08:02Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_durables",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "-0.5%",
+     "label": "Durable goods m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": "0.4%",
+     "label": "Core durable goods m/m",
+     "previous": "0.5%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Census Bureau",
+   "source_url": null,
+   "start": "2026-12-23T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "US Durable Goods Orders",
+   "uid": "us_durables-20261223",
+   "updated": "2026-12-20T06:08:02Z"
   },
   {
    "attempts": 0,
@@ -6125,7 +6216,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": null,
+     "forecast": "190K",
      "label": "Initial claims",
      "previous": "181K",
      "previous_revised": null
@@ -6141,10 +6232,10 @@
    "start": "2026-12-24T13:30:00Z",
    "status": "scheduled",
    "summary": [],
-   "time_source": "estimate",
+   "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261224",
-   "updated": "2026-12-04T05:09:45Z"
+   "updated": "2026-12-20T06:08:02Z"
   },
   {
    "attempts": 0,
@@ -11172,10 +11263,10 @@
   "earnings_full": "2026-12-19T20:33:10Z",
   "earnings_quick": "2026-12-20T04:41:02Z",
   "failures": 0,
-  "feed_checked": "2026-12-20T05:08:32Z",
+  "feed_checked": "2026-12-20T06:08:02Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-20T03:32:33Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "036fe2c66f1786258979ea6df55aea9856f7727163aa2ad3be429013fe66a3a2"
+  "site_hash": "420371750d7206e91823daf8522091b84605b6f052723df550b1dc94bb6ff64b"
  }
 }

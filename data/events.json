@@ -6014,7 +6014,7 @@
    "updated": "2026-12-18T16:08:34Z"
   },
   {
-   "attempts": 3,
+   "attempts": 4,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/2026092013580173281/index.html": "4c93287850a0a44939e7b7e4bfd3b453e2ce186d",
@@ -6039,7 +6039,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-21T01:51:33Z",
+   "last_attempt": "2026-12-21T02:17:33Z",
    "markets": {
     "computed": "2026-12-21T02:08:46Z",
     "rows": [

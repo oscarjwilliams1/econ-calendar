@@ -6014,7 +6014,7 @@
    "updated": "2026-12-18T16:08:34Z"
   },
   {
-   "attempts": 8,
+   "attempts": 9,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/2026092013580173281/index.html": "4c93287850a0a44939e7b7e4bfd3b453e2ce186d",
@@ -6039,7 +6039,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-21T05:46:47Z",
+   "last_attempt": "2026-12-21T06:47:00Z",
    "markets": {
     "computed": "2026-12-21T02:08:46Z",
     "rows": [
@@ -6075,19 +6075,19 @@
    },
    "period": "December 2026",
    "region": "CN",
-   "source_kind": "news",
+   "source_kind": "official",
    "source_name": "People's Bank of China",
-   "source_url": "https://news.google.com/rss/search?q=Loan%20Prime%20Rate%20December%202026&hl=en-US&gl=US&ceid=US:en",
+   "source_url": "https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/2026122113491498387/index.html",
    "start": "2026-12-21T01:00:00Z",
    "status": "confirmed",
    "summary": [
-    "China kept its benchmark lending rates unchanged for the final fixing of the year. The 1-year loan prime rate remained steady at 3.0%, while the 5-year loan prime rate held at 3.5%.",
-    "This decision marks no movement for 19 straight months as authorities maintained current monetary policy settings through the end of the year."
+    "The People’s Bank of China released the Loan Prime Rate figures through the National Interbank Funding Center on December 21, 2026. The one-year rate was reported at 3.0 percent, matching the forecast and prior reading. The over-five-year rate was registered at 3.5 percent, also matching the forecast and previous figures.",
+    "Both key lending benchmarks remained unchanged from their prior levels. The announced rates will remain effective until the next scheduled release by the authorities."
    ],
    "time_source": "feed",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20261221",
-   "updated": "2026-12-21T03:44:38Z"
+   "updated": "2026-12-21T06:47:03Z"
   },
   {
    "attempts": 0,
@@ -11326,6 +11326,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-21T03:44:38Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "c9edb4141e7f89ec18b288d1e3aec22c5a664518fe2f6782bd34fcdfb765d299"
+  "site_hash": "5d2187b17e7d34d7afbfd7545b0e96ab3ac1f5aff93dfd19a8968cb7fb9366d6"
  }
 }

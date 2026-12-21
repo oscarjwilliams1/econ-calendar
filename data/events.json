@@ -6014,8 +6014,13 @@
    "updated": "2026-12-18T16:08:34Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
+   "doc_hashes": {
+    "https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/2026092013580173281/index.html": "4c93287850a0a44939e7b7e4bfd3b453e2ce186d",
+    "https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/2026102014240299288/index.html": "c73e709aef1a8ec03d7fef54f2dae1967e75b00e",
+    "https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/2026112015142928273/index.html": "8da21effcf24af72adfd094436a93baa0a4a2557"
+   },
    "event_id": "cn_lpr",
    "fields": [
     {
@@ -6034,19 +6039,19 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-21T01:14:56Z",
    "markets": null,
    "period": null,
    "region": "CN",
    "source_name": "People's Bank of China",
    "source_url": null,
    "start": "2026-12-21T01:00:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20261221",
-   "updated": "2026-12-20T06:08:02Z"
+   "updated": "2026-12-21T01:14:56Z"
   },
   {
    "attempts": 0,
@@ -11285,6 +11290,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-20T21:40:31Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "aae1b5f209acbed045d034a0a9ad39ac0cc5d3fd2d335aa1d4e756102dcc9b3e"
+  "site_hash": "ffccb3f232e5e574d6a2e65622148d2d14bcb4b7968b97ebcddfb00f60f65a4b"
  }
 }

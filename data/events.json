@@ -6546,6 +6546,41 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "uk_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.7%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Claimant count change",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Office for National Statistics",
+   "source_url": null,
+   "start": "2027-01-19T07:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB Unemployment Rate",
+   "uid": "uk_unemp-20270119",
+   "updated": "2026-12-21T22:47:25Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "cn_lpr",
    "fields": [
@@ -6578,6 +6613,41 @@
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20270120",
    "updated": "2026-12-16T06:46:33Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "uk_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.6%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI y/y",
+     "previous": "2.8%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Office for National Statistics",
+   "source_url": null,
+   "start": "2027-01-20T07:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB Inflation Rate",
+   "uid": "uk_cpi-20270120",
+   "updated": "2026-12-21T22:47:25Z"
   },
   {
    "attempts": 0,
@@ -6676,6 +6746,34 @@
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270121",
    "updated": "2026-12-04T05:09:45Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "uk_retail",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Retail sales m/m",
+     "previous": "0.3%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "UK",
+   "source_name": "Office for National Statistics",
+   "source_url": null,
+   "start": "2027-01-22T07:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "GB Retail Sales MoM",
+   "uid": "uk_retail-20270122",
+   "updated": "2026-12-21T22:47:25Z"
   },
   {
    "attempts": 0,
@@ -8240,6 +8338,41 @@
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20270323",
    "updated": "2026-12-08T03:46:01Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "au_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.8%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Employment change",
+     "previous": "17,900",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "AU",
+   "source_name": "Australian Bureau of Statistics",
+   "source_url": null,
+   "start": "2027-03-25T00:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "AU Unemployment Rate",
+   "uid": "au_unemp-20270325",
+   "updated": "2026-12-21T22:47:25Z"
   },
   {
    "attempts": 0,
@@ -11333,11 +11466,11 @@
  "meta": {
   "earnings_full": "2026-12-21T12:43:12Z",
   "earnings_quick": "2026-12-21T20:53:07Z",
-  "failures": 0,
+  "failures": 1,
   "feed_checked": "2026-12-21T22:38:39Z",
-  "holidays_checked": "2026-12-14T22:41:16Z",
+  "holidays_checked": "2026-12-21T22:47:09Z",
   "odds_checked": "2026-12-21T22:04:17Z",
-  "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "f67ed60c637bddda87095c495ab337d14cc08405670e3e3f18be08861f3d8bbd"
+  "schedule_refreshed": "2026-12-21T22:47:24Z",
+  "site_hash": "bcd87432dd51c4fe8d37995685d49bebbe33660c6407f6f699c1d73044eae3ed"
  }
 }

@@ -6014,7 +6014,7 @@
    "updated": "2026-12-18T16:08:34Z"
   },
   {
-   "attempts": 5,
+   "attempts": 6,
    "doc_hash": null,
    "doc_hashes": {
     "https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/2026092013580173281/index.html": "4c93287850a0a44939e7b7e4bfd3b453e2ce186d",
@@ -6024,14 +6024,14 @@
    "event_id": "cn_lpr",
    "fields": [
     {
-     "actual": null,
+     "actual": "3.00%",
      "forecast": "3.00%",
      "label": "1-year LPR",
      "previous": "3.00%",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "3.50%",
      "forecast": "3.50%",
      "label": "5-year LPR",
      "previous": "3.50%",
@@ -6039,7 +6039,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-21T02:51:49Z",
+   "last_attempt": "2026-12-21T03:44:31Z",
    "markets": {
     "computed": "2026-12-21T02:08:46Z",
     "rows": [
@@ -6073,17 +6073,21 @@
      }
     ]
    },
-   "period": null,
+   "period": "December 2026",
    "region": "CN",
+   "source_kind": "news",
    "source_name": "People's Bank of China",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=Loan%20Prime%20Rate%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-21T01:00:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "China kept its benchmark lending rates unchanged for the final fixing of the year. The 1-year loan prime rate remained steady at 3.0%, while the 5-year loan prime rate held at 3.5%.",
+    "This decision marks no movement for 19 straight months as authorities maintained current monetary policy settings through the end of the year."
+   ],
    "time_source": "feed",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20261221",
-   "updated": "2026-12-21T02:08:46Z"
+   "updated": "2026-12-21T03:44:38Z"
   },
   {
    "attempts": 0,
@@ -7059,7 +7063,7 @@
    "odds": {
     "as_of": "2026-12-21",
     "cut": 2,
-    "hike": 76,
+    "hike": 73,
     "history": [
      {
       "cut": 34,
@@ -7088,11 +7092,11 @@
      {
       "cut": 2,
       "d": "2026-12-21",
-      "hike": 76,
-      "hold": 22
+      "hike": 73,
+      "hold": 25
      }
     ],
-    "hold": 22,
+    "hold": 25,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -7106,7 +7110,7 @@
    "time_source": "calendar",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20270204",
-   "updated": "2026-12-20T21:40:31Z"
+   "updated": "2026-12-21T03:44:38Z"
   },
   {
    "attempts": 0,
@@ -7134,7 +7138,7 @@
    "odds": {
     "as_of": "2026-12-21",
     "cut": 2,
-    "hike": 11,
+    "hike": 10,
     "history": [
      {
       "cut": 25,
@@ -7163,11 +7167,11 @@
      {
       "cut": 2,
       "d": "2026-12-21",
-      "hike": 11,
-      "hold": 87
+      "hike": 10,
+      "hold": 88
      }
     ],
-    "hold": 87,
+    "hold": 88,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisioneu"
    },
@@ -7181,7 +7185,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20270204",
-   "updated": "2026-12-20T21:40:31Z"
+   "updated": "2026-12-21T03:44:38Z"
   },
   {
    "attempts": 0,
@@ -9289,8 +9293,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-21",
-    "cut": 13,
-    "hike": 23,
+    "cut": 11,
+    "hike": 26,
     "history": [
      {
       "cut": 17,
@@ -9371,13 +9375,13 @@
       "hold": 64
      },
      {
-      "cut": 13,
+      "cut": 11,
       "d": "2026-12-21",
-      "hike": 23,
-      "hold": 64
+      "hike": 26,
+      "hold": 63
      }
     ],
-    "hold": 64,
+    "hold": 63,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -9391,7 +9395,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2026-12-20T21:40:31Z"
+   "updated": "2026-12-21T03:44:38Z"
   },
   {
    "attempts": 0,
@@ -11320,8 +11324,8 @@
   "failures": 0,
   "feed_checked": "2026-12-21T03:25:35Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
-  "odds_checked": "2026-12-20T21:40:31Z",
+  "odds_checked": "2026-12-21T03:44:38Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "4250cf8a5e90d4b19fa00858ddd364c575444687930d884c322d48ab4bf8f054"
+  "site_hash": "c9edb4141e7f89ec18b288d1e3aec22c5a664518fe2f6782bd34fcdfb765d299"
  }
 }

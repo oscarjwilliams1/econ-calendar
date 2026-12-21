@@ -6040,7 +6040,39 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-21T01:51:33Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-21T02:08:46Z",
+    "rows": [
+     {
+      "d5": -0.0,
+      "d60": 0.04,
+      "label": "USD/CNH",
+      "symbol": "CNH=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.03,
+      "d60": 0.06,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Hang Seng",
+      "symbol": "^HSI",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.54,
+      "d60": 0.55,
+      "label": "Copper",
+      "symbol": "HG=F",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "CN",
    "source_name": "People's Bank of China",
@@ -6051,7 +6083,7 @@
    "time_source": "feed",
    "title": "CN Loan Prime Rate",
    "uid": "cn_lpr-20261221",
-   "updated": "2026-12-21T01:14:56Z"
+   "updated": "2026-12-21T02:08:46Z"
   },
   {
    "attempts": 0,
@@ -11290,6 +11322,6 @@
   "holidays_checked": "2026-12-14T22:41:16Z",
   "odds_checked": "2026-12-20T21:40:31Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "ffccb3f232e5e574d6a2e65622148d2d14bcb4b7968b97ebcddfb00f60f65a4b"
+  "site_hash": "4250cf8a5e90d4b19fa00858ddd364c575444687930d884c322d48ab4bf8f054"
  }
 }

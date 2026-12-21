@@ -1589,7 +1589,8 @@
   "last_year_eps": "13.16",
   "updated": "2026-12-17T08:20:21Z",
   "sector": "Finance",
-  "industry": "Investment Bankers/Brokers/Service"
+  "industry": "Investment Bankers/Brokers/Service",
+  "history_checked": "2026-12-21"
  },
  "BLK-Sep2026": {
   "uid": "BLK-Sep2026",
@@ -1847,8 +1848,8 @@
   "move_tried": true,
   "move": -0.06,
   "history_tries": 1,
-  "revenue_checked": "2026-12-17",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-21",
+  "revenue_tries": 15
  },
  "BNY-Dec2026": {
   "uid": "BNY-Dec2026",
@@ -3054,8 +3055,8 @@
   "move_tried": true,
   "move": -4.93,
   "history_tries": 1,
-  "revenue_checked": "2026-12-17",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-21",
+  "revenue_tries": 15
  },
  "CRWD-Oct2026": {
   "uid": "CRWD-Oct2026",
@@ -3102,8 +3103,8 @@
     "sur": 20.0
    }
   ],
-  "revenue_checked": "2026-12-17",
-  "revenue_tries": 16,
+  "revenue_checked": "2026-12-21",
+  "revenue_tries": 17,
   "move_tried": true
  },
  "CSCO-Oct2026": {
@@ -3499,8 +3500,8 @@
     "sur": 26.04
    }
   ],
-  "revenue_checked": "2026-12-17",
-  "revenue_tries": 16,
+  "revenue_checked": "2026-12-21",
+  "revenue_tries": 17,
   "move_tried": true
  },
  "DELL-Oct2026": {
@@ -3548,8 +3549,8 @@
     "sur": 8.73
    }
   ],
-  "revenue_checked": "2026-12-17",
-  "revenue_tries": 16,
+  "revenue_checked": "2026-12-21",
+  "revenue_tries": 17,
   "move_tried": true
  },
  "DHR-Sep2026": {
@@ -4632,7 +4633,8 @@
   "last_year_eps": "14.01",
   "updated": "2026-12-17T08:20:21Z",
   "sector": "Finance",
-  "industry": "Investment Bankers/Brokers/Service"
+  "industry": "Investment Bankers/Brokers/Service",
+  "history_checked": "2026-12-21"
  },
  "GS-Sep2026": {
   "uid": "GS-Sep2026",
@@ -6459,8 +6461,8 @@
     "sur": 2.26
    }
   ],
-  "revenue_checked": "2026-12-17",
-  "revenue_tries": 16,
+  "revenue_checked": "2026-12-21",
+  "revenue_tries": 17,
   "move_tried": true
  },
  "MELI-Sep2026": {
@@ -7059,8 +7061,8 @@
   "move_tried": true,
   "move": 0.16,
   "history_tries": 1,
-  "revenue_checked": "2026-12-17",
-  "revenue_tries": 15
+  "revenue_checked": "2026-12-21",
+  "revenue_tries": 16
  },
  "MS-Dec2026": {
   "uid": "MS-Dec2026",
@@ -9862,8 +9864,8 @@
   "move_tried": true,
   "move": -5.07,
   "history_tries": 1,
-  "revenue_checked": "2026-12-17",
-  "revenue_tries": 14
+  "revenue_checked": "2026-12-21",
+  "revenue_tries": 15
  },
  "SNPS-Oct2026": {
   "uid": "SNPS-Oct2026",

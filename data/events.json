@@ -7063,7 +7063,7 @@
    "odds": {
     "as_of": "2026-12-22",
     "cut": 2,
-    "hike": 77,
+    "hike": 76,
     "history": [
      {
       "cut": 34,
@@ -7098,11 +7098,11 @@
      {
       "cut": 2,
       "d": "2026-12-22",
-      "hike": 77,
-      "hold": 21
+      "hike": 76,
+      "hold": 22
      }
     ],
-    "hold": 21,
+    "hold": 22,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -7116,7 +7116,7 @@
    "time_source": "calendar",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20270204",
-   "updated": "2026-12-21T15:58:20Z"
+   "updated": "2026-12-21T22:04:17Z"
   },
   {
    "attempts": 0,
@@ -7273,8 +7273,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-22",
-    "cut": 4,
-    "hike": 8,
+    "cut": 3,
+    "hike": 7,
     "history": [
      {
       "cut": 8,
@@ -7355,13 +7355,13 @@
       "hold": 83
      },
      {
-      "cut": 4,
+      "cut": 3,
       "d": "2026-12-22",
-      "hike": 8,
-      "hold": 88
+      "hike": 7,
+      "hold": 90
      }
     ],
-    "hold": 88,
+    "hold": 90,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionaustralia"
    },
@@ -7375,7 +7375,7 @@
    "time_source": "calendar",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20270209",
-   "updated": "2026-12-21T15:58:20Z"
+   "updated": "2026-12-21T22:04:17Z"
   },
   {
    "attempts": 0,
@@ -9305,8 +9305,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-22",
-    "cut": 12,
-    "hike": 29,
+    "cut": 10,
+    "hike": 30,
     "history": [
      {
       "cut": 17,
@@ -9387,13 +9387,13 @@
       "hold": 64
      },
      {
-      "cut": 12,
+      "cut": 10,
       "d": "2026-12-22",
-      "hike": 29,
-      "hold": 59
+      "hike": 30,
+      "hold": 60
      }
     ],
-    "hold": 59,
+    "hold": 60,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -9407,7 +9407,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2026-12-21T15:58:20Z"
+   "updated": "2026-12-21T22:04:17Z"
   },
   {
    "attempts": 0,
@@ -11336,8 +11336,8 @@
   "failures": 0,
   "feed_checked": "2026-12-21T21:38:13Z",
   "holidays_checked": "2026-12-14T22:41:16Z",
-  "odds_checked": "2026-12-21T15:58:20Z",
+  "odds_checked": "2026-12-21T22:04:17Z",
   "schedule_refreshed": "2026-12-14T22:41:35Z",
-  "site_hash": "3d25b1d01ce5458e58f7ad9aca4e30b5fbb12badb594d5ca5a81c12af6d2bb55"
+  "site_hash": "f67ed60c637bddda87095c495ab337d14cc08405670e3e3f18be08861f3d8bbd"
  }
 }

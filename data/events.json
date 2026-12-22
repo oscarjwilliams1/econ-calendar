@@ -6155,12 +6155,12 @@
    "updated": "2026-12-22T01:35:04Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "us_cb_conf",
    "fields": [
     {
-     "actual": null,
+     "actual": "92.2",
      "forecast": "101.6",
      "label": "Consumer confidence",
      "previous": "103.3",
@@ -6168,19 +6168,76 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
-   "markets": null,
-   "period": null,
+   "last_attempt": "2026-12-22T17:00:43Z",
+   "markets": {
+    "computed": "2026-12-22T17:00:43Z",
+    "rows": [
+     {
+      "d5": -0.13,
+      "d60": -0.02,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.13,
+      "d60": -0.16,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.11,
+      "d60": -0.03,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.2,
+      "d60": 0.7,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.0,
+      "d60": 0.04,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.06,
+      "d60": -0.09,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.03,
+      "d60": -0.01,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
+   "period": "December 2026",
    "region": "US",
+   "source_kind": "news",
    "source_name": "The Conference Board",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=Conference%20Board%20consumer%20confidence%20index%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-22T15:00:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "US consumer confidence fell significantly in December, dropping to 92.2 and reversing much of the positive momentum seen in the previous month. The previous reading was also noted at 103.3.",
+    "Reporting indicates that the downturn was driven by persistent anxieties surrounding the job market and inflation, alongside a stock market selloff that helped erase post-election gains."
+   ],
    "time_source": "feed",
    "title": "US CB Consumer Confidence",
    "uid": "us_cb_conf-20261222",
-   "updated": "2026-12-20T06:08:02Z"
+   "updated": "2026-12-22T17:00:45Z"
   },
   {
    "attempts": 0,
@@ -11514,12 +11571,12 @@
  ],
  "meta": {
   "earnings_full": "2026-12-22T08:50:15Z",
-  "earnings_quick": "2026-12-22T14:57:32Z",
+  "earnings_quick": "2026-12-22T17:00:43Z",
   "failures": 0,
   "feed_checked": "2026-12-22T16:51:41Z",
   "holidays_checked": "2026-12-21T22:47:09Z",
   "odds_checked": "2026-12-22T16:25:27Z",
   "schedule_refreshed": "2026-12-21T22:47:24Z",
-  "site_hash": "a1c93ffe2ac16414678c6f92e0138e7aecf8098db16cf1b59fb27f2958999a11"
+  "site_hash": "3ee2bbab4636d38bd81533d1a0f2d586b10ff7967bbc5238a88a05418c4ead07"
  }
 }

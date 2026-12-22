@@ -6104,7 +6104,39 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-22T00:41:31Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-22T01:35:04Z",
+    "rows": [
+     {
+      "d5": -0.03,
+      "d60": -0.06,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.04,
+      "d60": -0.28,
+      "label": "ASX 200",
+      "symbol": "^AXJO",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": -0.03,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.11,
+      "d60": -0.41,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "November 2026",
    "region": "AU",
    "source_kind": "official",
@@ -6120,7 +6152,7 @@
    "time_source": "feed",
    "title": "AU RBA Meeting Minutes",
    "uid": "au_rba_minutes-20261222",
-   "updated": "2026-12-22T00:41:34Z"
+   "updated": "2026-12-22T01:35:04Z"
   },
   {
    "attempts": 0,
@@ -11476,6 +11508,6 @@
   "holidays_checked": "2026-12-21T22:47:09Z",
   "odds_checked": "2026-12-21T22:04:17Z",
   "schedule_refreshed": "2026-12-21T22:47:24Z",
-  "site_hash": "1b5aa38bbadb513470632f46610e10c4c84a4caa8cf8e04dace4f2fc7b3fd3fd"
+  "site_hash": "b4358de7e8d7f5903bd1613c2f2a74be6a14d5cd2153a3c02398fcd20873d88b"
  }
 }

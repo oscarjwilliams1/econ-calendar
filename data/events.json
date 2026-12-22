@@ -6090,7 +6090,7 @@
    "updated": "2026-12-21T06:47:03Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "au_rba_minutes",
    "fields": [
@@ -6103,19 +6103,24 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-22T00:41:31Z",
    "markets": null,
-   "period": null,
+   "period": "November 2026",
    "region": "AU",
+   "source_kind": "official",
    "source_name": "Reserve Bank of Australia",
-   "source_url": null,
+   "source_url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-11-03.html",
    "start": "2026-12-22T00:30:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "At its November 2026 meeting, the Reserve Bank of Australia Monetary Policy Board decided to raise the cash rate target by 25 basis points to 4.85 per cent. Market pricing had implied an 85 per cent probability of an increase, and almost all tracked market economists expected the move. The decision followed September quarter inflation figures that exceeded expectations in both headline and underlying terms, alongside staff projections showing that inflation would remain above 3 per cent until late 2027.",
+    "The upside surprises in inflation were driven by domestic capacity pressures, higher market services inflation, and rising costs associated with the Middle East conflict, which pushed crude oil and refined petroleum prices up by 20 to 25 per cent since August. Economic growth slowed below potential in 2026, though near-term activity received support from strong investment in data centres. Meanwhile, housing market turnover weakened significantly, and the unemployment rate rose to 5.1 per cent by the end of the forecast period.",
+    "Six members voted in favour of increasing the cash rate target to 4.85 per cent, while three members voted to leave the rate unchanged at 4.60 per cent. The majority judged that forward-looking inflationary pressures had risen and current policy was not clearly restrictive enough. The Board resolved to remain attentive to incoming data and stated its commitment to doing what is necessary to bring inflation sustainably back to target."
+   ],
    "time_source": "feed",
    "title": "AU RBA Meeting Minutes",
    "uid": "au_rba_minutes-20261222",
-   "updated": "2026-12-20T06:08:02Z"
+   "updated": "2026-12-22T00:41:34Z"
   },
   {
    "attempts": 0,
@@ -11467,10 +11472,10 @@
   "earnings_full": "2026-12-21T12:43:12Z",
   "earnings_quick": "2026-12-21T22:56:12Z",
   "failures": 0,
-  "feed_checked": "2026-12-21T23:40:46Z",
+  "feed_checked": "2026-12-22T00:41:31Z",
   "holidays_checked": "2026-12-21T22:47:09Z",
   "odds_checked": "2026-12-21T22:04:17Z",
   "schedule_refreshed": "2026-12-21T22:47:24Z",
-  "site_hash": "bcd87432dd51c4fe8d37995685d49bebbe33660c6407f6f699c1d73044eae3ed"
+  "site_hash": "1b5aa38bbadb513470632f46610e10c4c84a4caa8cf8e04dace4f2fc7b3fd3fd"
  }
 }

@@ -402,8 +402,8 @@
   "surprise": 0.59,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-22",
-  "revenue_tries": 13,
+  "revenue_checked": "2026-12-23",
+  "revenue_tries": 14,
   "move": -1.96
  },
  "ADI-Oct2026": {
@@ -1109,8 +1109,8 @@
   "surprise": 4.35,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-22",
-  "revenue_tries": 13,
+  "revenue_checked": "2026-12-23",
+  "revenue_tries": 14,
   "move": 1.99
  },
  "AXP-Sep2026": {
@@ -1694,8 +1694,8 @@
   "move_tried": true,
   "move": 4.13,
   "history_tries": 1,
-  "revenue_checked": "2026-12-22",
-  "revenue_tries": 19
+  "revenue_checked": "2026-12-23",
+  "revenue_tries": 20
  },
  "BMY-Sep2026": {
   "uid": "BMY-Sep2026",
@@ -1891,7 +1891,8 @@
     "est": 1.97,
     "sur": 5.58
    }
-  ]
+  ],
+  "forecast_checked": "2026-12-23"
  },
  "BNY-Sep2026": {
   "uid": "BNY-Sep2026",
@@ -2492,8 +2493,8 @@
   "move_tried": true,
   "move": 3.42,
   "history_tries": 1,
-  "revenue_checked": "2026-12-22",
-  "revenue_tries": 18
+  "revenue_checked": "2026-12-23",
+  "revenue_tries": 19
  },
  "CMCSA-Sep2026": {
   "uid": "CMCSA-Sep2026",
@@ -2949,8 +2950,8 @@
   "surprise": 0.2,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-22",
-  "revenue_tries": 12,
+  "revenue_checked": "2026-12-23",
+  "revenue_tries": 13,
   "move": -1.64
  },
  "CP-Sep2026": {
@@ -8040,8 +8041,8 @@
   "surprise": 7.69,
   "move_tried": true,
   "history_tries": 1,
-  "revenue_checked": "2026-12-22",
-  "revenue_tries": 7,
+  "revenue_checked": "2026-12-23",
+  "revenue_tries": 8,
   "move": 9.86
  },
  "ORLY-Sep2026": {
@@ -9234,8 +9235,8 @@
   "move_tried": true,
   "move": -0.48,
   "history_tries": 1,
-  "revenue_checked": "2026-12-22",
-  "revenue_tries": 18
+  "revenue_checked": "2026-12-23",
+  "revenue_tries": 19
  },
  "SAN-Sep2026": {
   "uid": "SAN-Sep2026",
@@ -9917,8 +9918,8 @@
   "surprise": 9.39,
   "move_tried": true,
   "history_tries": 1,
-  "revenue_checked": "2026-12-22",
-  "revenue_tries": 13,
+  "revenue_checked": "2026-12-23",
+  "revenue_tries": 14,
   "move": 8.94
  },
  "SNY-Sep2026": {
@@ -10525,8 +10526,8 @@
   "move_tried": true,
   "move": -4.13,
   "history_tries": 1,
-  "revenue_checked": "2026-12-22",
-  "revenue_tries": 18
+  "revenue_checked": "2026-12-23",
+  "revenue_tries": 19
  },
  "TGT-Oct2026": {
   "uid": "TGT-Oct2026",

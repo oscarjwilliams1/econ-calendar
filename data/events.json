@@ -6240,26 +6240,26 @@
    "updated": "2026-12-22T17:00:45Z"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "doc_hash": null,
    "event_id": "us_pce",
    "fields": [
     {
-     "actual": null,
+     "actual": "0.2%",
      "forecast": "0.2%",
      "label": "Core PCE m/m",
      "previous": "0.3%",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "0.4%",
      "forecast": "0.3%",
      "label": "Personal spending m/m",
      "previous": "0.3%",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "0.3%",
      "forecast": "0.3%",
      "label": "Personal income m/m",
      "previous": "0.7%",
@@ -6267,19 +6267,24 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-23T14:03:12Z",
+   "last_attempt": "2026-12-23T14:20:31Z",
    "markets": null,
-   "period": null,
+   "period": "November 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": null,
+   "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
    "start": "2026-12-23T13:30:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Personal income increased 0.3 percent in November, slowing down from the 0.8 percent increase recorded in October. Meanwhile, personal consumption expenditures grew by 0.4 percent during the month, which was higher than the prior month's 0.2 percent increase. The core PCE price index rose by 0.2 percent, coming in below the previous reading of 0.3 percent.",
+    "The growth in personal income was driven by increases in compensation, proprietors' income, and personal income receipts on assets, though these gains were partly offset by lower government social benefits. On the spending side, current-dollar personal consumption expenditures increased by $89.2 billion, which included an $18.8 billion rise in spending on goods and a $70.4 billion increase in spending on services. Personal saving stood at $1.04 trillion, resulting in a personal saving rate of 4.2 percent.",
+    "Looking at broader price trends, the overall PCE price index increased by 0.1 percent for the month and 3.8 percent from one year ago. The core PCE price index, which excludes food and energy, rose 3.4 percent compared to the same month one year prior. Real disposable personal income and real personal consumption expenditures both increased by 0.3 percent over the monthly period."
+   ],
    "time_source": "feed",
    "title": "US Core PCE & Personal Spending",
    "uid": "us_pce-20261223",
-   "updated": "2026-12-23T13:45:24Z"
+   "updated": "2026-12-23T14:20:41Z"
   },
   {
    "attempts": 1,
@@ -11616,6 +11621,6 @@
   "holidays_checked": "2026-12-21T22:47:09Z",
   "odds_checked": "2026-12-23T10:40:24Z",
   "schedule_refreshed": "2026-12-21T22:47:24Z",
-  "site_hash": "08129161af99aff591124649d0118b82c8bda744911ce41dabeeb8bff977fabe"
+  "site_hash": "2fdf894ce7a35dfdce0fd9962afb483c1f5763a02981ba65d3112c4de2530df4"
  }
 }

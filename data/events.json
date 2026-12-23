@@ -6240,7 +6240,7 @@
    "updated": "2026-12-22T17:00:45Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hash": null,
    "event_id": "us_pce",
    "fields": [
@@ -6267,7 +6267,7 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-23T13:45:24Z",
+   "last_attempt": "2026-12-23T14:03:12Z",
    "markets": null,
    "period": null,
    "region": "US",
@@ -6351,6 +6351,37 @@
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20261223",
    "updated": "2026-12-23T13:45:40Z"
+  },
+  {
+   "attempts": 1,
+   "doc_hashes": {},
+   "event_id": "us_claims",
+   "fields": [
+    {
+     "actual": "181K",
+     "forecast": "190K",
+     "label": "Initial claims",
+     "previous": "181K",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": "2026-12-23T14:03:12Z",
+   "markets": null,
+   "period": "Week ending December 19, 2026",
+   "region": "US",
+   "source_kind": "official",
+   "source_name": "U.S. Department of Labor",
+   "source_url": "https://www.dol.gov/ui/data.pdf",
+   "start": "2026-12-23T13:30:00Z",
+   "status": "confirmed",
+   "summary": [
+    "On an unadjusted basis, actual initial claims under state programs totaled 218,957 during the week ending December 19, reflecting an increase of 10,517 or 5.0 percent from the prior week. Regional figures showed notable state level shifts in unadjusted initial claims for the week ending December 12, with the largest increases occurring in Tennessee at plus 1,733 and Kentucky at plus 1,058. Conversely, California recorded the largest decrease at minus 10,770, followed by New York at minus 8,471 and Texas at minus 8,068."
+   ],
+   "time_source": "feed",
+   "title": "US Initial Jobless Claims",
+   "uid": "us_claims-20261223",
+   "updated": "2026-12-23T14:03:18Z"
   },
   {
    "attempts": 0,
@@ -11581,10 +11612,10 @@
   "earnings_full": "2026-12-23T04:57:51Z",
   "earnings_quick": "2026-12-23T13:08:26Z",
   "failures": 0,
-  "feed_checked": "2026-12-23T12:59:57Z",
+  "feed_checked": "2026-12-23T14:03:13Z",
   "holidays_checked": "2026-12-21T22:47:09Z",
   "odds_checked": "2026-12-23T10:40:24Z",
   "schedule_refreshed": "2026-12-21T22:47:24Z",
-  "site_hash": "857f775de1535cc60c98438d13254144dde75760b4c6da5310caab8d10bef89e"
+  "site_hash": "08129161af99aff591124649d0118b82c8bda744911ce41dabeeb8bff977fabe"
  }
 }

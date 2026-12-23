@@ -6268,7 +6268,60 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-23T14:20:31Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-23T14:38:04Z",
+    "rows": [
+     {
+      "d5": -0.09,
+      "d60": -0.25,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.17,
+      "d60": -0.25,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.07,
+      "d60": -0.21,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.4,
+      "d60": -0.4,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.35,
+      "d60": 0.4,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.18,
+      "d60": -0.63,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": -0.17,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "November 2026",
    "region": "US",
    "source_kind": "official",
@@ -6284,7 +6337,7 @@
    "time_source": "feed",
    "title": "US Core PCE & Personal Spending",
    "uid": "us_pce-20261223",
-   "updated": "2026-12-23T14:20:41Z"
+   "updated": "2026-12-23T14:38:05Z"
   },
   {
    "attempts": 1,
@@ -6301,7 +6354,60 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-23T13:45:24Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-23T14:38:04Z",
+    "rows": [
+     {
+      "d5": -0.09,
+      "d60": -0.25,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.17,
+      "d60": -0.25,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.07,
+      "d60": -0.21,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.4,
+      "d60": -0.4,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.35,
+      "d60": 0.4,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.18,
+      "d60": -0.63,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": -0.17,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "Q3 2026",
    "region": "US",
    "source_kind": "official",
@@ -6317,7 +6423,7 @@
    "time_source": "feed",
    "title": "US GDP Growth Rate QoQ",
    "uid": "us_gdp-20261223",
-   "updated": "2026-12-23T13:45:27Z"
+   "updated": "2026-12-23T14:38:05Z"
   },
   {
    "attempts": 1,
@@ -6341,7 +6447,60 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-23T13:45:24Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-23T14:38:04Z",
+    "rows": [
+     {
+      "d5": -0.09,
+      "d60": -0.25,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.17,
+      "d60": -0.24,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.07,
+      "d60": -0.21,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.4,
+      "d60": -0.4,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.35,
+      "d60": 0.4,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.18,
+      "d60": -0.63,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": -0.17,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "November 2026",
    "region": "US",
    "source_kind": "official",
@@ -6355,7 +6514,7 @@
    "time_source": "feed",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20261223",
-   "updated": "2026-12-23T13:45:40Z"
+   "updated": "2026-12-23T14:38:06Z"
   },
   {
    "attempts": 1,
@@ -6372,7 +6531,60 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-23T14:03:12Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-23T14:38:04Z",
+    "rows": [
+     {
+      "d5": -0.09,
+      "d60": -0.24,
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.17,
+      "d60": -0.24,
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.07,
+      "d60": -0.21,
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.4,
+      "d60": -0.4,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.35,
+      "d60": 0.4,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.18,
+      "d60": -0.63,
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.01,
+      "d60": -0.17,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "Week ending December 19, 2026",
    "region": "US",
    "source_kind": "official",
@@ -6386,7 +6598,7 @@
    "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261223",
-   "updated": "2026-12-23T14:03:18Z"
+   "updated": "2026-12-23T14:38:06Z"
   },
   {
    "attempts": 0,
@@ -11621,6 +11833,6 @@
   "holidays_checked": "2026-12-21T22:47:09Z",
   "odds_checked": "2026-12-23T10:40:24Z",
   "schedule_refreshed": "2026-12-21T22:47:24Z",
-  "site_hash": "2fdf894ce7a35dfdce0fd9962afb483c1f5763a02981ba65d3112c4de2530df4"
+  "site_hash": "31bcb056f6895fda81d829ef43094847772be0d989b4d51fa7bfd4dfc75480eb"
  }
 }

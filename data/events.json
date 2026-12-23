@@ -6240,7 +6240,7 @@
    "updated": "2026-12-22T17:00:45Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "us_pce",
    "fields": [
@@ -6267,62 +6267,67 @@
     }
    ],
    "impact": 3,
-   "last_attempt": null,
+   "last_attempt": "2026-12-23T13:45:24Z",
    "markets": null,
    "period": null,
    "region": "US",
    "source_name": "U.S. Bureau of Economic Analysis",
    "source_url": null,
    "start": "2026-12-23T13:30:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "US Core PCE & Personal Spending",
    "uid": "us_pce-20261223",
-   "updated": "2026-12-20T06:08:02Z"
+   "updated": "2026-12-23T13:45:24Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hash": null,
    "event_id": "us_gdp",
    "fields": [
     {
-     "actual": null,
+     "actual": "4.3%",
      "forecast": "4.3%",
      "label": "GDP q/q (annualised)",
      "previous": "4.3%",
-     "previous_revised": null
+     "previous_revised": "4.3%"
     }
    ],
    "impact": 3,
-   "last_attempt": null,
+   "last_attempt": "2026-12-23T13:45:24Z",
    "markets": null,
-   "period": null,
+   "period": "Q3 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "U.S. Bureau of Economic Analysis",
-   "source_url": null,
+   "source_url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
    "start": "2026-12-23T13:30:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Real gross domestic product increased at an annual rate of 4.3 percent in the third quarter of 2026, matching the second estimate and following a 2.2 percent increase in the second quarter. The third estimate showed upward revisions to investment and exports that were offset by a downward revision to consumer spending, while imports were revised down.",
+    "From an industry perspective, real value added increased 9.4 percent for private goods-producing industries, 3.7 percent for private services-producing industries, and 0.8 percent for government. The leading industry contributors were information and durable goods manufacturing, while the leading offset was a decrease in wholesale trade. Real final sales to private domestic purchasers increased 5.5 percent, and real gross domestic income increased 4.6 percent.",
+    "Regionally, real GDP increased in all 50 states and the District of Columbia in the third quarter. The percent change at an annual rate ranged from 8.8 percent in North Dakota to 1.3 percent in Kansas. Additionally, current-dollar personal income increased $286.5 billion, or 4.3 percent at an annual rate, with gains across all states and the District of Columbia."
+   ],
    "time_source": "feed",
    "title": "US GDP Growth Rate QoQ",
    "uid": "us_gdp-20261223",
-   "updated": "2026-12-20T06:08:02Z"
+   "updated": "2026-12-23T13:45:27Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "us_durables",
    "fields": [
     {
-     "actual": null,
+     "actual": "-1.6%",
      "forecast": "-0.7%",
      "label": "Durable goods m/m",
      "previous": "0.2%",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "-1.5%",
      "forecast": "0.4%",
      "label": "Core durable goods m/m",
      "previous": "0.5%",
@@ -6330,19 +6335,22 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-23T13:45:24Z",
    "markets": null,
-   "period": null,
+   "period": "November 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "U.S. Census Bureau",
-   "source_url": null,
+   "source_url": "https://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf",
    "start": "2026-12-23T13:30:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "New orders for manufactured durable goods in November decreased by 1.6 percent to $340.6 billion following five consecutive monthly increases. This headline decline came in weaker than the market forecast of a 0.7 percent drop. The previous month's increase was reported at 0.1 percent."
+   ],
    "time_source": "feed",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20261223",
-   "updated": "2026-12-22T17:46:57Z"
+   "updated": "2026-12-23T13:45:40Z"
   },
   {
    "attempts": 0,
@@ -6941,14 +6949,14 @@
      "actual": null,
      "forecast": null,
      "label": "Durable goods m/m",
-     "previous": null,
+     "previous": "-1.6%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Core durable goods m/m",
-     "previous": null,
+     "previous": "-1.5%",
      "previous_revised": null
     }
    ],
@@ -6965,7 +6973,7 @@
    "time_source": "calendar",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20270127",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-23T13:45:40Z"
   },
   {
    "attempts": 0,
@@ -7842,14 +7850,14 @@
      "actual": null,
      "forecast": null,
      "label": "Durable goods m/m",
-     "previous": null,
+     "previous": "-1.6%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Core durable goods m/m",
-     "previous": null,
+     "previous": "-1.5%",
      "previous_revised": null
     }
    ],
@@ -7866,7 +7874,7 @@
    "time_source": "calendar",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20270225",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-23T13:45:40Z"
   },
   {
    "attempts": 0,
@@ -8489,14 +8497,14 @@
      "actual": null,
      "forecast": null,
      "label": "Durable goods m/m",
-     "previous": null,
+     "previous": "-1.6%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Core durable goods m/m",
-     "previous": null,
+     "previous": "-1.5%",
      "previous_revised": null
     }
    ],
@@ -8513,7 +8521,7 @@
    "time_source": "calendar",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20270325",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-23T13:45:40Z"
   },
   {
    "attempts": 0,
@@ -8832,14 +8840,14 @@
      "actual": null,
      "forecast": null,
      "label": "Durable goods m/m",
-     "previous": null,
+     "previous": "-1.6%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Core durable goods m/m",
-     "previous": null,
+     "previous": "-1.5%",
      "previous_revised": null
     }
    ],
@@ -8856,7 +8864,7 @@
    "time_source": "calendar",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20270427",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-23T13:45:40Z"
   },
   {
    "attempts": 0,
@@ -9472,14 +9480,14 @@
      "actual": null,
      "forecast": null,
      "label": "Durable goods m/m",
-     "previous": null,
+     "previous": "-1.6%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Core durable goods m/m",
-     "previous": null,
+     "previous": "-1.5%",
      "previous_revised": null
     }
    ],
@@ -9496,7 +9504,7 @@
    "time_source": "calendar",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20270527",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-23T13:45:40Z"
   },
   {
    "attempts": 0,
@@ -9874,14 +9882,14 @@
      "actual": null,
      "forecast": null,
      "label": "Durable goods m/m",
-     "previous": null,
+     "previous": "-1.6%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Core durable goods m/m",
-     "previous": null,
+     "previous": "-1.5%",
      "previous_revised": null
     }
    ],
@@ -9898,7 +9906,7 @@
    "time_source": "calendar",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20270625",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-23T13:45:40Z"
   },
   {
    "attempts": 0,
@@ -10042,14 +10050,14 @@
      "actual": null,
      "forecast": null,
      "label": "Durable goods m/m",
-     "previous": null,
+     "previous": "-1.6%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Core durable goods m/m",
-     "previous": null,
+     "previous": "-1.5%",
      "previous_revised": null
     }
    ],
@@ -10066,7 +10074,7 @@
    "time_source": "calendar",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20270728",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-23T13:45:40Z"
   },
   {
    "attempts": 0,
@@ -10409,14 +10417,14 @@
      "actual": null,
      "forecast": null,
      "label": "Durable goods m/m",
-     "previous": null,
+     "previous": "-1.6%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Core durable goods m/m",
-     "previous": null,
+     "previous": "-1.5%",
      "previous_revised": null
     }
    ],
@@ -10433,7 +10441,7 @@
    "time_source": "calendar",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20270825",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-23T13:45:40Z"
   },
   {
    "attempts": 0,
@@ -10755,14 +10763,14 @@
      "actual": null,
      "forecast": null,
      "label": "Durable goods m/m",
-     "previous": null,
+     "previous": "-1.6%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Core durable goods m/m",
-     "previous": null,
+     "previous": "-1.5%",
      "previous_revised": null
     }
    ],
@@ -10779,7 +10787,7 @@
    "time_source": "calendar",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20270927",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-23T13:45:40Z"
   },
   {
    "attempts": 0,
@@ -10888,14 +10896,14 @@
      "actual": null,
      "forecast": null,
      "label": "Durable goods m/m",
-     "previous": null,
+     "previous": "-1.6%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Core durable goods m/m",
-     "previous": null,
+     "previous": "-1.5%",
      "previous_revised": null
     }
    ],
@@ -10912,7 +10920,7 @@
    "time_source": "calendar",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20271027",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-23T13:45:40Z"
   },
   {
    "attempts": 0,
@@ -11318,14 +11326,14 @@
      "actual": null,
      "forecast": null,
      "label": "Durable goods m/m",
-     "previous": null,
+     "previous": "-1.6%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Core durable goods m/m",
-     "previous": null,
+     "previous": "-1.5%",
      "previous_revised": null
     }
    ],
@@ -11342,7 +11350,7 @@
    "time_source": "calendar",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20271124",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-23T13:45:40Z"
   },
   {
    "attempts": 0,
@@ -11542,14 +11550,14 @@
      "actual": null,
      "forecast": null,
      "label": "Durable goods m/m",
-     "previous": null,
+     "previous": "-1.6%",
      "previous_revised": null
     },
     {
      "actual": null,
      "forecast": null,
      "label": "Core durable goods m/m",
-     "previous": null,
+     "previous": "-1.5%",
      "previous_revised": null
     }
    ],
@@ -11566,7 +11574,7 @@
    "time_source": "calendar",
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20271222",
-   "updated": "2026-11-30T04:24:59Z"
+   "updated": "2026-12-23T13:45:40Z"
   }
  ],
  "meta": {
@@ -11577,6 +11585,6 @@
   "holidays_checked": "2026-12-21T22:47:09Z",
   "odds_checked": "2026-12-23T10:40:24Z",
   "schedule_refreshed": "2026-12-21T22:47:24Z",
-  "site_hash": "eaff10ed16558ad8eba17e592bafdc2ed59b419f6e809ec239bf6f5d7ca8fae4"
+  "site_hash": "857f775de1535cc60c98438d13254144dde75760b4c6da5310caab8d10bef89e"
  }
 }

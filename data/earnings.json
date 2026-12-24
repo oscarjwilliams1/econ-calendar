@@ -402,8 +402,8 @@
   "surprise": 0.59,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-24",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-25",
+  "revenue_tries": 16,
   "move": -1.96
  },
  "ADI-Oct2026": {
@@ -1109,8 +1109,8 @@
   "surprise": 4.35,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-24",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-25",
+  "revenue_tries": 16,
   "move": 1.99
  },
  "AXP-Sep2026": {
@@ -1353,7 +1353,8 @@
     "est": 0.96,
     "sur": 2.08
    }
-  ]
+  ],
+  "forecast_checked": "2026-12-25"
  },
  "BAC-Sep2026": {
   "uid": "BAC-Sep2026",
@@ -1892,7 +1893,7 @@
     "sur": 5.58
    }
   ],
-  "forecast_checked": "2026-12-24"
+  "forecast_checked": "2026-12-25"
  },
  "BNY-Sep2026": {
   "uid": "BNY-Sep2026",
@@ -2135,7 +2136,7 @@
     "sur": 9.7
    }
   ],
-  "forecast_checked": "2026-12-24"
+  "forecast_checked": "2026-12-25"
  },
  "C-Sep2026": {
   "uid": "C-Sep2026",
@@ -2951,8 +2952,8 @@
   "surprise": 0.2,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-24",
-  "revenue_tries": 14,
+  "revenue_checked": "2026-12-25",
+  "revenue_tries": 15,
   "move": -1.64
  },
  "CP-Sep2026": {
@@ -5611,7 +5612,7 @@
     "sur": 7.39
    }
   ],
-  "forecast_checked": "2026-12-24"
+  "forecast_checked": "2026-12-25"
  },
  "JPM-Sep2026": {
   "uid": "JPM-Sep2026",
@@ -8043,8 +8044,8 @@
   "surprise": 7.69,
   "move_tried": true,
   "history_tries": 1,
-  "revenue_checked": "2026-12-24",
-  "revenue_tries": 9,
+  "revenue_checked": "2026-12-25",
+  "revenue_tries": 10,
   "move": 9.86
  },
  "ORLY-Sep2026": {
@@ -9920,8 +9921,8 @@
   "surprise": 9.39,
   "move_tried": true,
   "history_tries": 1,
-  "revenue_checked": "2026-12-24",
-  "revenue_tries": 15,
+  "revenue_checked": "2026-12-25",
+  "revenue_tries": 16,
   "move": 8.94
  },
  "SNY-Sep2026": {
@@ -11802,7 +11803,8 @@
     "est": 1.66,
     "sur": 6.02
    }
-  ]
+  ],
+  "forecast_checked": "2026-12-25"
  },
  "WFC-Sep2026": {
   "uid": "WFC-Sep2026",

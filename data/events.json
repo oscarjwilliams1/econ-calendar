@@ -7814,8 +7814,8 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-25",
-    "cut": 4,
-    "hike": 9,
+    "cut": 5,
+    "hike": 10,
     "history": [
      {
       "cut": 8,
@@ -7896,13 +7896,13 @@
       "hold": 87
      },
      {
-      "cut": 4,
+      "cut": 5,
       "d": "2026-12-25",
-      "hike": 9,
-      "hold": 87
+      "hike": 10,
+      "hold": 85
      }
     ],
-    "hold": 87,
+    "hold": 85,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionaustralia"
    },
@@ -7916,7 +7916,7 @@
    "time_source": "calendar",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20270209",
-   "updated": "2026-12-24T17:08:17Z"
+   "updated": "2026-12-24T23:15:21Z"
   },
   {
    "attempts": 0,
@@ -9882,7 +9882,7 @@
    "odds": {
     "as_of": "2026-12-25",
     "cut": 6,
-    "hike": 35,
+    "hike": 33,
     "history": [
      {
       "cut": 13,
@@ -9965,11 +9965,11 @@
      {
       "cut": 6,
       "d": "2026-12-25",
-      "hike": 35,
-      "hold": 59
+      "hike": 33,
+      "hold": 61
      }
     ],
-    "hold": 59,
+    "hold": 61,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -9983,7 +9983,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2026-12-24T17:08:17Z"
+   "updated": "2026-12-24T23:15:21Z"
   },
   {
    "attempts": 0,
@@ -10424,7 +10424,7 @@
    "odds": {
     "as_of": "2026-12-25",
     "cut": 14,
-    "hike": 4,
+    "hike": 7,
     "history": [
      {
       "cut": 12,
@@ -10507,11 +10507,11 @@
      {
       "cut": 14,
       "d": "2026-12-25",
-      "hike": 4,
-      "hold": 82
+      "hike": 7,
+      "hold": 79
      }
     ],
-    "hold": 82,
+    "hold": 79,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -10525,7 +10525,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270728",
-   "updated": "2026-12-24T17:08:17Z"
+   "updated": "2026-12-24T23:15:21Z"
   },
   {
    "attempts": 0,
@@ -11908,12 +11908,12 @@
  ],
  "meta": {
   "earnings_full": "2026-12-24T21:11:11Z",
-  "earnings_quick": "2026-12-24T21:11:11Z",
+  "earnings_quick": "2026-12-24T23:15:21Z",
   "failures": 0,
   "feed_checked": "2026-12-24T22:49:54Z",
   "holidays_checked": "2026-12-21T22:47:09Z",
-  "odds_checked": "2026-12-24T17:08:17Z",
+  "odds_checked": "2026-12-24T23:15:21Z",
   "schedule_refreshed": "2026-12-21T22:47:24Z",
-  "site_hash": "8c805ecf615c4d23de0e4e63fe95b30be62ad07b016bc1306cd767c8ada15d8a"
+  "site_hash": "26ef03e8720c177191967b1ae14246f8b60ff2b2094ba46d394bf5b09e542d55"
  }
 }

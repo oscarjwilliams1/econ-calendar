@@ -402,8 +402,8 @@
   "surprise": 0.59,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-23",
-  "revenue_tries": 14,
+  "revenue_checked": "2026-12-24",
+  "revenue_tries": 15,
   "move": -1.96
  },
  "ADI-Oct2026": {
@@ -1109,8 +1109,8 @@
   "surprise": 4.35,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-23",
-  "revenue_tries": 14,
+  "revenue_checked": "2026-12-24",
+  "revenue_tries": 15,
   "move": 1.99
  },
  "AXP-Sep2026": {
@@ -1892,7 +1892,7 @@
     "sur": 5.58
    }
   ],
-  "forecast_checked": "2026-12-23"
+  "forecast_checked": "2026-12-24"
  },
  "BNY-Sep2026": {
   "uid": "BNY-Sep2026",
@@ -2134,7 +2134,8 @@
     "est": 1.65,
     "sur": 9.7
    }
-  ]
+  ],
+  "forecast_checked": "2026-12-24"
  },
  "C-Sep2026": {
   "uid": "C-Sep2026",
@@ -2493,8 +2494,8 @@
   "move_tried": true,
   "move": 3.42,
   "history_tries": 1,
-  "revenue_checked": "2026-12-23",
-  "revenue_tries": 19
+  "revenue_checked": "2026-12-24",
+  "revenue_tries": 20
  },
  "CMCSA-Sep2026": {
   "uid": "CMCSA-Sep2026",
@@ -2950,8 +2951,8 @@
   "surprise": 0.2,
   "move_tried": true,
   "history_tries": 2,
-  "revenue_checked": "2026-12-23",
-  "revenue_tries": 13,
+  "revenue_checked": "2026-12-24",
+  "revenue_tries": 14,
   "move": -1.64
  },
  "CP-Sep2026": {
@@ -5609,7 +5610,8 @@
     "est": 4.87,
     "sur": 7.39
    }
-  ]
+  ],
+  "forecast_checked": "2026-12-24"
  },
  "JPM-Sep2026": {
   "uid": "JPM-Sep2026",
@@ -8041,8 +8043,8 @@
   "surprise": 7.69,
   "move_tried": true,
   "history_tries": 1,
-  "revenue_checked": "2026-12-23",
-  "revenue_tries": 8,
+  "revenue_checked": "2026-12-24",
+  "revenue_tries": 9,
   "move": 9.86
  },
  "ORLY-Sep2026": {
@@ -9235,8 +9237,8 @@
   "move_tried": true,
   "move": -0.48,
   "history_tries": 1,
-  "revenue_checked": "2026-12-23",
-  "revenue_tries": 19
+  "revenue_checked": "2026-12-24",
+  "revenue_tries": 20
  },
  "SAN-Sep2026": {
   "uid": "SAN-Sep2026",
@@ -9918,8 +9920,8 @@
   "surprise": 9.39,
   "move_tried": true,
   "history_tries": 1,
-  "revenue_checked": "2026-12-23",
-  "revenue_tries": 14,
+  "revenue_checked": "2026-12-24",
+  "revenue_tries": 15,
   "move": 8.94
  },
  "SNY-Sep2026": {

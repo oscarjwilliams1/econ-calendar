@@ -7667,7 +7667,7 @@
    "odds": {
     "as_of": "2026-12-25",
     "cut": 2,
-    "hike": 5,
+    "hike": 4,
     "history": [
      {
       "cut": 25,
@@ -7720,11 +7720,11 @@
      {
       "cut": 2,
       "d": "2026-12-25",
-      "hike": 5,
-      "hold": 93
+      "hike": 4,
+      "hold": 94
      }
     ],
-    "hold": 93,
+    "hold": 94,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisioneu"
    },
@@ -7738,7 +7738,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20270204",
-   "updated": "2026-12-25T05:20:11Z"
+   "updated": "2026-12-25T11:23:45Z"
   },
   {
    "attempts": 0,
@@ -11908,12 +11908,12 @@
  ],
  "meta": {
   "earnings_full": "2026-12-24T21:11:11Z",
-  "earnings_quick": "2026-12-25T09:23:16Z",
+  "earnings_quick": "2026-12-25T11:23:45Z",
   "failures": 0,
   "feed_checked": "2026-12-25T10:58:24Z",
   "holidays_checked": "2026-12-21T22:47:09Z",
-  "odds_checked": "2026-12-25T05:20:11Z",
+  "odds_checked": "2026-12-25T11:23:45Z",
   "schedule_refreshed": "2026-12-21T22:47:24Z",
-  "site_hash": "39ff83b0d8857ec1e20eba681950928a3ad186a0e1f7dfd44353d7c6d38f75dc"
+  "site_hash": "6c54e074bc77a3765733802072760e1b08f4179043e2d7163002e66cc525e71a"
  }
 }

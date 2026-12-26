@@ -1695,8 +1695,8 @@
   "move_tried": true,
   "move": 4.13,
   "history_tries": 1,
-  "revenue_checked": "2026-12-23",
-  "revenue_tries": 20
+  "revenue_checked": "2026-12-26",
+  "revenue_tries": 21
  },
  "BMY-Sep2026": {
   "uid": "BMY-Sep2026",
@@ -1849,8 +1849,8 @@
   "move_tried": true,
   "move": -0.06,
   "history_tries": 1,
-  "revenue_checked": "2026-12-21",
-  "revenue_tries": 15
+  "revenue_checked": "2026-12-26",
+  "revenue_tries": 16
  },
  "BNY-Dec2026": {
   "uid": "BNY-Dec2026",
@@ -2495,8 +2495,8 @@
   "move_tried": true,
   "move": 3.42,
   "history_tries": 1,
-  "revenue_checked": "2026-12-24",
-  "revenue_tries": 20
+  "revenue_checked": "2026-12-26",
+  "revenue_tries": 21
  },
  "CMCSA-Sep2026": {
   "uid": "CMCSA-Sep2026",
@@ -3058,8 +3058,8 @@
   "move_tried": true,
   "move": -4.93,
   "history_tries": 1,
-  "revenue_checked": "2026-12-21",
-  "revenue_tries": 15
+  "revenue_checked": "2026-12-26",
+  "revenue_tries": 16
  },
  "CRWD-Oct2026": {
   "uid": "CRWD-Oct2026",
@@ -4879,7 +4879,8 @@
     "est": 0.39,
     "sur": 10.26
    }
-  ]
+  ],
+  "forecast_checked": "2026-12-26"
  },
  "HLT-Sep2026": {
   "uid": "HLT-Sep2026",
@@ -5123,7 +5124,8 @@
     "est": 0.38,
     "sur": -7.89
    }
-  ]
+  ],
+  "forecast_checked": "2026-12-26"
  },
  "ICE-Sep2026": {
   "uid": "ICE-Sep2026",
@@ -8728,7 +8730,8 @@
     "est": 4.23,
     "sur": 15.37
    }
-  ]
+  ],
+  "forecast_checked": "2026-12-26"
  },
  "PNC-Sep2026": {
   "uid": "PNC-Sep2026",
@@ -9238,8 +9241,8 @@
   "move_tried": true,
   "move": -0.48,
   "history_tries": 1,
-  "revenue_checked": "2026-12-24",
-  "revenue_tries": 20
+  "revenue_checked": "2026-12-26",
+  "revenue_tries": 21
  },
  "SAN-Sep2026": {
   "uid": "SAN-Sep2026",
@@ -10529,8 +10532,8 @@
   "move_tried": true,
   "move": -4.13,
   "history_tries": 1,
-  "revenue_checked": "2026-12-23",
-  "revenue_tries": 19
+  "revenue_checked": "2026-12-26",
+  "revenue_tries": 20
  },
  "TGT-Oct2026": {
   "uid": "TGT-Oct2026",
@@ -11406,7 +11409,8 @@
     "est": 1.19,
     "sur": 5.88
    }
-  ]
+  ],
+  "forecast_checked": "2026-12-26"
  },
  "USB-Sep2026": {
   "uid": "USB-Sep2026",

@@ -6688,11 +6688,74 @@
   {
    "attempts": 0,
    "doc_hashes": {},
-   "event_id": "us_claims",
+   "event_id": "us_fomc_minutes",
    "fields": [
     {
      "actual": null,
      "forecast": null,
+     "label": "Minutes",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "Federal Reserve",
+   "source_url": null,
+   "start": "2026-12-30T19:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "US FOMC Minutes",
+   "uid": "us_fomc_minutes-20261230",
+   "updated": "2026-12-27T06:15:25Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "cn_nbs_pmi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "49.3",
+     "label": "Manufacturing PMI",
+     "previous": "49.4",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": "49.7",
+     "label": "Non-manufacturing PMI",
+     "previous": "49.7",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "CN",
+   "source_name": "National Bureau of Statistics of China",
+   "source_url": null,
+   "start": "2026-12-31T01:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "feed",
+   "title": "CN NBS Manufacturing PMI",
+   "uid": "cn_nbs_pmi-20261231",
+   "updated": "2026-12-27T06:15:25Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_claims",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": "189K",
      "label": "Initial claims",
      "previous": "181K",
      "previous_revised": null
@@ -6708,10 +6771,10 @@
    "start": "2026-12-31T13:30:00Z",
    "status": "scheduled",
    "summary": [],
-   "time_source": "estimate",
+   "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261231",
-   "updated": "2026-12-04T05:09:45Z"
+   "updated": "2026-12-27T06:15:25Z"
   },
   {
    "attempts": 0,
@@ -7568,7 +7631,7 @@
    "odds": {
     "as_of": "2026-12-27",
     "cut": 2,
-    "hike": 78,
+    "hike": 75,
     "history": [
      {
       "cut": 34,
@@ -7633,11 +7696,11 @@
      {
       "cut": 2,
       "d": "2026-12-27",
-      "hike": 78,
-      "hold": 20
+      "hike": 75,
+      "hold": 23
      }
     ],
-    "hold": 20,
+    "hold": 23,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -7651,7 +7714,7 @@
    "time_source": "calendar",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20270204",
-   "updated": "2026-12-26T18:06:45Z"
+   "updated": "2026-12-27T06:15:25Z"
   },
   {
    "attempts": 0,
@@ -7839,7 +7902,7 @@
    "odds": {
     "as_of": "2026-12-27",
     "cut": 6,
-    "hike": 5,
+    "hike": 4,
     "history": [
      {
       "cut": 11,
@@ -7922,11 +7985,11 @@
      {
       "cut": 6,
       "d": "2026-12-27",
-      "hike": 5,
-      "hold": 89
+      "hike": 4,
+      "hold": 90
      }
     ],
-    "hold": 89,
+    "hold": 90,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionaustralia"
    },
@@ -7940,7 +8003,7 @@
    "time_source": "calendar",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20270209",
-   "updated": "2026-12-26T18:06:45Z"
+   "updated": "2026-12-27T06:15:25Z"
   },
   {
    "attempts": 0,
@@ -9906,7 +9969,7 @@
    "odds": {
     "as_of": "2026-12-27",
     "cut": 6,
-    "hike": 32,
+    "hike": 31,
     "history": [
      {
       "cut": 14,
@@ -9989,11 +10052,11 @@
      {
       "cut": 6,
       "d": "2026-12-27",
-      "hike": 32,
-      "hold": 62
+      "hike": 31,
+      "hold": 63
      }
     ],
-    "hold": 62,
+    "hold": 63,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -10007,7 +10070,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2026-12-26T18:06:45Z"
+   "updated": "2026-12-27T06:15:25Z"
   },
   {
    "attempts": 0,
@@ -10447,7 +10510,7 @@
    "markets": null,
    "odds": {
     "as_of": "2026-12-27",
-    "cut": 14,
+    "cut": 15,
     "hike": 6,
     "history": [
      {
@@ -10529,13 +10592,13 @@
       "hold": 80
      },
      {
-      "cut": 14,
+      "cut": 15,
       "d": "2026-12-27",
       "hike": 6,
-      "hold": 80
+      "hold": 79
      }
     ],
-    "hold": 80,
+    "hold": 79,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -10549,7 +10612,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270728",
-   "updated": "2026-12-26T18:06:45Z"
+   "updated": "2026-12-27T06:15:25Z"
   },
   {
    "attempts": 0,
@@ -11934,10 +11997,10 @@
   "earnings_full": "2026-12-26T13:25:53Z",
   "earnings_quick": "2026-12-27T05:39:14Z",
   "failures": 0,
-  "feed_checked": "2026-12-27T05:13:25Z",
+  "feed_checked": "2026-12-27T06:15:25Z",
   "holidays_checked": "2026-12-21T22:47:09Z",
-  "odds_checked": "2026-12-27T00:10:12Z",
+  "odds_checked": "2026-12-27T06:15:25Z",
   "schedule_refreshed": "2026-12-21T22:47:24Z",
-  "site_hash": "89d87898aba866e341f17aac9f083a20701ebe7f34717b0cb7cbd1c62a1c0d2d"
+  "site_hash": "1319a0eb984925798717886f51c5d7b7aa99614c6e7ce3fc029b5f42a9c959b7"
  }
 }

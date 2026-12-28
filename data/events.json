@@ -6813,6 +6813,34 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Job openings",
+     "previous": "7.7M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-01-05T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20270105",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "us_ism_services",
    "fields": [
@@ -6866,6 +6894,69 @@
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270107",
    "updated": "2026-12-04T05:09:45Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": "-6K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-01-08T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20270108",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-01-08T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20270108",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -6926,6 +7017,48 @@
   {
    "attempts": 0,
    "doc_hashes": {},
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-01-13T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20270113",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
    "event_id": "us_claims",
    "fields": [
     {
@@ -6950,6 +7083,41 @@
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270114",
    "updated": "2026-12-04T05:09:45Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-01-14T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20270114",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -7586,6 +7754,34 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Job openings",
+     "previous": "7.7M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-02-02T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20270202",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "us_ism_services",
    "fields": [
@@ -7909,6 +8105,69 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": "-6K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-02-05T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20270205",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-02-05T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20270205",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "au_rba",
    "fields": [
@@ -8032,6 +8291,48 @@
   {
    "attempts": 0,
    "doc_hashes": {},
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-02-11T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20270211",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
    "event_id": "us_claims",
    "fields": [
     {
@@ -8056,6 +8357,41 @@
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270211",
    "updated": "2026-12-04T05:09:45Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-02-12T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20270212",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -8466,6 +8802,139 @@
   {
    "attempts": 0,
    "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": "-6K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-03-05T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20270305",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-03-05T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20270305",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Job openings",
+     "previous": "7.7M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-03-09T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20270309",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-03-10T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20270310",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
    "event_id": "us_claims",
    "fields": [
     {
@@ -8490,6 +8959,41 @@
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270311",
    "updated": "2026-12-04T05:09:45Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-03-12T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20270312",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -8994,6 +9498,34 @@
   {
    "attempts": 0,
    "doc_hashes": {},
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Job openings",
+     "previous": "7.7M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-03-30T14:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20270330",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
    "event_id": "us_claims",
    "fields": [
     {
@@ -9056,6 +9588,69 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": "-6K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-04-02T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20270402",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-04-02T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20270402",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "us_ism_services",
    "fields": [
@@ -9109,6 +9704,83 @@
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270408",
    "updated": "2026-12-04T05:09:45Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-04-13T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20270413",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-04-14T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20270414",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -9669,6 +10341,34 @@
   {
    "attempts": 0,
    "doc_hashes": {},
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Job openings",
+     "previous": "7.7M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-05-04T14:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20270504",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
    "event_id": "us_ism_services",
    "fields": [
     {
@@ -9725,6 +10425,111 @@
   {
    "attempts": 0,
    "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": "-6K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-05-07T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20270507",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-05-07T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20270507",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-05-12T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20270512",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
    "event_id": "us_claims",
    "fields": [
     {
@@ -9749,6 +10554,41 @@
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20270513",
    "updated": "2026-12-04T05:09:45Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-05-13T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20270513",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -9976,6 +10816,97 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Job openings",
+     "previous": "7.7M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-06-02T14:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20270602",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": "-6K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-06-04T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20270604",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-06-04T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20270604",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "us_fed_rate",
    "fields": [
@@ -10162,6 +11093,48 @@
   {
    "attempts": 0,
    "doc_hashes": {},
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-06-10T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20270610",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
    "event_id": "ea_ecb_presser",
    "fields": [
     {
@@ -10186,6 +11159,41 @@
    "title": "EA ECB Press Conference",
    "uid": "ea_ecb_presser-20270610",
    "updated": "2026-11-30T17:19:09Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-06-11T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20270611",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -10347,6 +11355,174 @@
    "title": "US Durable Goods Orders",
    "uid": "us_durables-20270625",
    "updated": "2026-12-23T13:45:40Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Job openings",
+     "previous": "7.7M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-06-29T14:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20270629",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": "-6K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-07-02T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20270702",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-07-02T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20270702",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-07-14T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20270714",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-07-15T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20270715",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -10724,6 +11900,97 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Job openings",
+     "previous": "7.7M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-08-03T14:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20270803",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": "-6K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-08-06T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20270806",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-08-06T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20270806",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "au_rba",
    "fields": [
@@ -10749,6 +12016,83 @@
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20270810",
    "updated": "2026-12-08T03:46:01Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-08-10T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20270810",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-08-11T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20270811",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -10885,6 +12229,97 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Job openings",
+     "previous": "7.7M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-08-31T14:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20270831",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": "-6K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-09-03T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20270903",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-09-03T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20270903",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "ea_ecb",
    "fields": [
@@ -10945,6 +12380,83 @@
    "title": "EA ECB Press Conference",
    "uid": "ea_ecb_presser-20270909",
    "updated": "2026-11-30T17:19:09Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-09-10T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20270910",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-09-14T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20270914",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -11259,6 +12771,139 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Job openings",
+     "previous": "7.7M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-10-05T14:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20271005",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": "-6K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-10-08T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20271008",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-10-08T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20271008",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-10-14T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20271014",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "us_retail",
    "fields": [
@@ -11291,6 +12936,41 @@
    "title": "US Retail Sales MoM",
    "uid": "us_retail-20271015",
    "updated": "2026-12-01T08:06:36Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-10-15T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20271015",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -11605,6 +13285,34 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Job openings",
+     "previous": "7.7M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-11-02T14:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20271102",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "uk_boe",
    "fields": [
@@ -11630,6 +13338,146 @@
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20271104",
    "updated": "2026-12-01T08:06:36Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": "-6K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-11-05T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20271105",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-11-05T12:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20271105",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-11-10T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20271110",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-11-12T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20271112",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -11794,6 +13642,139 @@
   },
   {
    "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_jolts",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Job openings",
+     "previous": "7.7M",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-12-01T15:00:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US JOLTs Job Openings",
+   "uid": "us_jolts-20271201",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_nfp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Non-farm payrolls",
+     "previous": "-6K",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Avg hourly earnings m/m",
+     "previous": null,
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-12-03T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Non Farm Payrolls",
+   "uid": "us_nfp-20271203",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_unemp",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Unemployment rate",
+     "previous": "4.0%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-12-03T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Unemployment Rate",
+   "uid": "us_unemp-20271203",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_cpi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core CPI m/m",
+     "previous": "0.2%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "CPI y/y",
+     "previous": "3.7%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 3,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-12-10T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US Inflation Rate (CPI)",
+   "uid": "us_cpi-20271210",
+   "updated": "2026-12-28T22:54:55Z"
+  },
+  {
+   "attempts": 0,
    "doc_hash": null,
    "event_id": "au_rba",
    "fields": [
@@ -11854,6 +13835,41 @@
    "title": "US Retail Sales MoM",
    "uid": "us_retail-20271215",
    "updated": "2026-12-01T08:06:36Z"
+  },
+  {
+   "attempts": 0,
+   "doc_hashes": {},
+   "event_id": "us_ppi",
+   "fields": [
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "PPI m/m",
+     "previous": "-0.1%",
+     "previous_revised": null
+    },
+    {
+     "actual": null,
+     "forecast": null,
+     "label": "Core PPI m/m",
+     "previous": "0.4%",
+     "previous_revised": null
+    }
+   ],
+   "impact": 2,
+   "last_attempt": null,
+   "markets": null,
+   "period": null,
+   "region": "US",
+   "source_name": "U.S. Bureau of Labor Statistics",
+   "source_url": null,
+   "start": "2027-12-15T13:30:00Z",
+   "status": "scheduled",
+   "summary": [],
+   "time_source": "calendar",
+   "title": "US PPI",
+   "uid": "us_ppi-20271215",
+   "updated": "2026-12-28T22:54:55Z"
   },
   {
    "attempts": 0,
@@ -12022,9 +14038,9 @@
   "earnings_quick": "2026-12-28T21:52:39Z",
   "failures": 0,
   "feed_checked": "2026-12-28T22:29:17Z",
-  "holidays_checked": "2026-12-21T22:47:09Z",
+  "holidays_checked": "2026-12-28T22:54:36Z",
   "odds_checked": "2026-12-28T18:43:13Z",
-  "schedule_refreshed": "2026-12-21T22:47:24Z",
-  "site_hash": "bfb9e8194a5637bcc8058cb66eae65d4cb254522118d6d979cfc6fee47ff9b4d"
+  "schedule_refreshed": "2026-12-28T22:54:53Z",
+  "site_hash": "174004622d3c5623a48378732260fee025646ba2138b9903a307f7fc827504f6"
  }
 }

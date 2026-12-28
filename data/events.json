@@ -6720,7 +6720,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": "49.3",
+     "forecast": "49.4",
      "label": "Manufacturing PMI",
      "previous": "49.4",
      "previous_revised": null
@@ -6746,7 +6746,7 @@
    "time_source": "feed",
    "title": "CN NBS Manufacturing PMI",
    "uid": "cn_nbs_pmi-20261231",
-   "updated": "2026-12-27T06:15:25Z"
+   "updated": "2026-12-28T23:29:29Z"
   },
   {
    "attempts": 0,
@@ -6755,7 +6755,7 @@
    "fields": [
     {
      "actual": null,
-     "forecast": "189K",
+     "forecast": "188K",
      "label": "Initial claims",
      "previous": "181K",
      "previous_revised": null
@@ -6774,7 +6774,7 @@
    "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261231",
-   "updated": "2026-12-27T06:15:25Z"
+   "updated": "2026-12-28T23:29:29Z"
   },
   {
    "attempts": 0,
@@ -14037,10 +14037,10 @@
   "earnings_full": "2026-12-28T05:37:28Z",
   "earnings_quick": "2026-12-28T21:52:39Z",
   "failures": 0,
-  "feed_checked": "2026-12-28T22:29:17Z",
+  "feed_checked": "2026-12-28T23:29:29Z",
   "holidays_checked": "2026-12-28T22:54:36Z",
   "odds_checked": "2026-12-28T18:43:13Z",
   "schedule_refreshed": "2026-12-28T22:54:53Z",
-  "site_hash": "174004622d3c5623a48378732260fee025646ba2138b9903a307f7fc827504f6"
+  "site_hash": "07138cad19f994bc76d21c3f6a76a8f2bb2d207552cc9f2e510cb177a2311444"
  }
 }

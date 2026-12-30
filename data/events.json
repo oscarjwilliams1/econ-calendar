@@ -7827,7 +7827,7 @@
    "odds": {
     "as_of": "2026-12-30",
     "cut": 2,
-    "hike": 76,
+    "hike": 75,
     "history": [
      {
       "cut": 34,
@@ -7910,11 +7910,11 @@
      {
       "cut": 2,
       "d": "2026-12-30",
-      "hike": 76,
-      "hold": 22
+      "hike": 75,
+      "hold": 23
      }
     ],
-    "hold": 22,
+    "hold": 23,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -7928,7 +7928,7 @@
    "time_source": "calendar",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20270204",
-   "updated": "2026-12-29T19:18:32Z"
+   "updated": "2026-12-30T07:34:33Z"
   },
   {
    "attempts": 0,
@@ -14049,10 +14049,10 @@
   "earnings_full": "2026-12-29T21:46:55Z",
   "earnings_quick": "2026-12-30T05:57:56Z",
   "failures": 0,
-  "feed_checked": "2026-12-30T06:34:36Z",
+  "feed_checked": "2026-12-30T07:34:33Z",
   "holidays_checked": "2026-12-28T22:54:36Z",
-  "odds_checked": "2026-12-30T01:26:39Z",
+  "odds_checked": "2026-12-30T07:34:33Z",
   "schedule_refreshed": "2026-12-28T22:54:53Z",
-  "site_hash": "621d18033f2cc9d0b9bfd2990c9713d12b9717dd863593e5418ca1d92c5b07bb"
+  "site_hash": "b36562d65a42ff3f2310312f03c4857225622c0842932c0875571d6b748aa815"
  }
 }

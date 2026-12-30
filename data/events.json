@@ -6700,7 +6700,60 @@
    ],
    "impact": 3,
    "last_attempt": "2026-12-30T19:32:31Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-30T20:10:07Z",
+    "rows": [
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": -0.2,
+      "d60": -0.4,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": -0.01,
+      "d60": 0.05,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.01,
+      "d60": -0.05,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "December 2026",
    "region": "US",
    "source_kind": "official",
@@ -6715,7 +6768,7 @@
    "time_source": "feed",
    "title": "US FOMC Minutes",
    "uid": "us_fomc_minutes-20261230",
-   "updated": "2026-12-30T19:32:39Z"
+   "updated": "2026-12-30T20:10:07Z"
   },
   {
    "attempts": 0,
@@ -14057,6 +14110,6 @@
   "holidays_checked": "2026-12-28T22:54:36Z",
   "odds_checked": "2026-12-30T19:41:58Z",
   "schedule_refreshed": "2026-12-28T22:54:53Z",
-  "site_hash": "1d453d386f41d5f17a4f6e012d32b7a667a1c8d454baf59ac58d0052d8527e20"
+  "site_hash": "a21aca7cd64a7e011ae8783d6b52fcc3050af9d8410d16253ad8664250574177"
  }
 }

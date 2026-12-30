@@ -6686,7 +6686,7 @@
    "updated": "2026-12-24T14:41:05Z"
   },
   {
-   "attempts": 1,
+   "attempts": 2,
    "doc_hashes": {},
    "event_id": "us_fomc_minutes",
    "fields": [
@@ -6699,19 +6699,23 @@
     }
    ],
    "impact": 3,
-   "last_attempt": "2026-12-30T19:14:56Z",
+   "last_attempt": "2026-12-30T19:32:31Z",
    "markets": null,
-   "period": null,
+   "period": "December 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "Federal Reserve",
-   "source_url": null,
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
    "start": "2026-12-30T19:00:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "The Federal Open Market Committee released the minutes from its December 8-9 meeting, detailing the decision to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent. This action was approved by a unanimous 12 to 0 vote. Participants noted that economic activity continued to expand at a strong pace and the labor market remained stable, with the unemployment rate at 4.0 percent in November. However, inflation remained elevated relative to the central bank's 2 percent goal, with total personal consumption expenditures price inflation moving up to 3.8 percent in October and core inflation stepping up to 3.3 percent.",
+    "During the discussions, officials highlighted that price pressures were broad based and fueled by robust demand for inputs in the data center buildout, high energy prices, and earlier tariff increases. Financial conditions had tightened somewhat due to lower equity prices and higher borrowing costs, but were not viewed as restrictive overall. Regarding the future path of monetary policy, almost all participants judged that further increases in the target range would likely be appropriate under their baseline outlooks to ensure a timely return of inflation to the 2 percent target, while emphasizing that decisions would depend on incoming economic data and the evolving balance of risks."
+   ],
    "time_source": "feed",
    "title": "US FOMC Minutes",
    "uid": "us_fomc_minutes-20261230",
-   "updated": "2026-12-30T19:14:56Z"
+   "updated": "2026-12-30T19:32:39Z"
   },
   {
    "attempts": 0,
@@ -14053,6 +14057,6 @@
   "holidays_checked": "2026-12-28T22:54:36Z",
   "odds_checked": "2026-12-30T13:40:24Z",
   "schedule_refreshed": "2026-12-28T22:54:53Z",
-  "site_hash": "28fa41150e7d5da9a3b600fa9bd1c3f663afa20dd7b35701811fcf1d0f6e43a3"
+  "site_hash": "79a6e7c70cc84cbdb2c3f71e8e07dee16ff045f8170735d05c687253eb232749"
  }
 }

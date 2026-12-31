@@ -6771,7 +6771,7 @@
    "updated": "2026-12-30T20:10:07Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "cn_nbs_pmi",
    "fields": [
@@ -6791,19 +6791,19 @@
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-31T01:39:55Z",
    "markets": null,
    "period": null,
    "region": "CN",
    "source_name": "National Bureau of Statistics of China",
    "source_url": null,
    "start": "2026-12-31T01:30:00Z",
-   "status": "scheduled",
+   "status": "pending",
    "summary": [],
    "time_source": "feed",
    "title": "CN NBS Manufacturing PMI",
    "uid": "cn_nbs_pmi-20261231",
-   "updated": "2026-12-28T23:29:29Z"
+   "updated": "2026-12-31T01:39:55Z"
   },
   {
    "attempts": 0,
@@ -14110,6 +14110,6 @@
   "holidays_checked": "2026-12-28T22:54:36Z",
   "odds_checked": "2026-12-30T19:41:58Z",
   "schedule_refreshed": "2026-12-28T22:54:53Z",
-  "site_hash": "a21aca7cd64a7e011ae8783d6b52fcc3050af9d8410d16253ad8664250574177"
+  "site_hash": "7ce573903ce19577d02afa4800f5db3072d98d883e4e9b22b66e46884c97863a"
  }
 }

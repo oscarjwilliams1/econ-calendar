@@ -6856,7 +6856,60 @@
    ],
    "impact": 2,
    "last_attempt": "2026-12-31T13:43:50Z",
-   "markets": null,
+   "markets": {
+    "computed": "2026-12-31T14:41:20Z",
+    "rows": [
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "S&P 500",
+      "symbol": "ES=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Nasdaq 100",
+      "symbol": "NQ=F",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Dow",
+      "symbol": "YM=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.6,
+      "d60": 2.3,
+      "label": "US 10y",
+      "symbol": "^TNX",
+      "unit": "bp"
+     },
+     {
+      "d5": 0.44,
+      "d60": 0.44,
+      "label": "US dollar",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Gold",
+      "symbol": "GC=F",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.04,
+      "d60": 0.05,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": "Week ending December 26, 2026",
    "region": "US",
    "source_kind": "official",
@@ -6871,7 +6924,7 @@
    "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261231",
-   "updated": "2026-12-31T13:43:54Z"
+   "updated": "2026-12-31T14:41:21Z"
   },
   {
    "attempts": 0,
@@ -14150,6 +14203,6 @@
   "holidays_checked": "2026-12-28T22:54:36Z",
   "odds_checked": "2026-12-31T14:01:12Z",
   "schedule_refreshed": "2026-12-28T22:54:53Z",
-  "site_hash": "9c5dc377c989b32254352f94ea73e2b024db3926924e266684f3a71da9f122e7"
+  "site_hash": "d0ae945e3881da8308f846b7a0942c2809a9388d820851e6ecddbc2e8ab54e7d"
  }
 }

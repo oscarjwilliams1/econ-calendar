@@ -6771,7 +6771,7 @@
    "updated": "2026-12-30T20:10:07Z"
   },
   {
-   "attempts": 3,
+   "attempts": 4,
    "doc_hashes": {},
    "event_id": "cn_nbs_pmi",
    "fields": [
@@ -6791,8 +6791,40 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-31T02:17:24Z",
-   "markets": null,
+   "last_attempt": "2026-12-31T02:42:53Z",
+   "markets": {
+    "computed": "2026-12-31T02:42:53Z",
+    "rows": [
+     {
+      "d5": 0.07,
+      "d60": 0.03,
+      "label": "USD/CNH",
+      "symbol": "CNH=X",
+      "unit": "pct"
+     },
+     {
+      "d5": 0.03,
+      "d60": 0.01,
+      "label": "AUD/USD",
+      "symbol": "AUDUSD=X",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Hang Seng",
+      "symbol": "^HSI",
+      "unit": "pct"
+     },
+     {
+      "d5": "closed",
+      "d60": "closed",
+      "label": "Copper",
+      "symbol": "HG=F",
+      "unit": "pct"
+     }
+    ]
+   },
    "period": null,
    "region": "CN",
    "source_name": "National Bureau of Statistics of China",
@@ -6803,7 +6835,7 @@
    "time_source": "feed",
    "title": "CN NBS Manufacturing PMI",
    "uid": "cn_nbs_pmi-20261231",
-   "updated": "2026-12-31T01:39:55Z"
+   "updated": "2026-12-31T02:42:58Z"
   },
   {
    "attempts": 0,
@@ -14110,6 +14142,6 @@
   "holidays_checked": "2026-12-28T22:54:36Z",
   "odds_checked": "2026-12-31T01:48:54Z",
   "schedule_refreshed": "2026-12-28T22:54:53Z",
-  "site_hash": "082cc097f5b0dee57781b73fd807c055ff6927964d7eb18fdfd1f57286cd2427"
+  "site_hash": "381a0f7100fd116be359c54e7274d0c3235cdb7f8732fa872ee827826f647952"
  }
 }

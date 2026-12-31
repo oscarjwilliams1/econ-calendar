@@ -6771,19 +6771,19 @@
    "updated": "2026-12-30T20:10:07Z"
   },
   {
-   "attempts": 5,
+   "attempts": 6,
    "doc_hashes": {},
    "event_id": "cn_nbs_pmi",
    "fields": [
     {
-     "actual": null,
+     "actual": "49.5",
      "forecast": "49.4",
      "label": "Manufacturing PMI",
      "previous": "49.4",
      "previous_revised": null
     },
     {
-     "actual": null,
+     "actual": "50",
      "forecast": "49.7",
      "label": "Non-manufacturing PMI",
      "previous": "49.7",
@@ -6791,7 +6791,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-31T03:17:29Z",
+   "last_attempt": "2026-12-31T04:08:23Z",
    "markets": {
     "computed": "2026-12-31T02:42:53Z",
     "rows": [
@@ -6825,17 +6825,21 @@
      }
     ]
    },
-   "period": null,
+   "period": "December 2026",
    "region": "CN",
+   "source_kind": "news",
    "source_name": "National Bureau of Statistics of China",
-   "source_url": null,
+   "source_url": "https://news.google.com/rss/search?q=NBS%20Manufacturing%20PMI%20December%202026&hl=en-US&gl=US&ceid=US:en",
    "start": "2026-12-31T01:30:00Z",
-   "status": "pending",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "China's official manufacturing purchasing managers' index rose slightly to 49.5 in December, marking the third consecutive month that factory activity has remained in contraction territory. Despite the slight uptick from the previous reading of 49.4, overall industrial momentum continues to face ongoing pressures.",
+    "Meanwhile, the non-manufacturing PMI improved to 50 in December, advancing from the prior figure of 49.7. The latest data releases left major currency pairs relatively subdued as markets digested the mixed signals from the world's second-largest economy."
+   ],
    "time_source": "feed",
    "title": "CN NBS Manufacturing PMI",
    "uid": "cn_nbs_pmi-20261231",
-   "updated": "2026-12-31T02:42:58Z"
+   "updated": "2026-12-31T04:08:34Z"
   },
   {
    "attempts": 0,
@@ -14136,12 +14140,12 @@
  ],
  "meta": {
   "earnings_full": "2026-12-30T17:53:20Z",
-  "earnings_quick": "2026-12-31T02:06:16Z",
+  "earnings_quick": "2026-12-31T04:08:23Z",
   "failures": 0,
   "feed_checked": "2026-12-31T03:51:23Z",
   "holidays_checked": "2026-12-28T22:54:36Z",
   "odds_checked": "2026-12-31T01:48:54Z",
   "schedule_refreshed": "2026-12-28T22:54:53Z",
-  "site_hash": "381a0f7100fd116be359c54e7274d0c3235cdb7f8732fa872ee827826f647952"
+  "site_hash": "e44ba2b3cda12c2d9fc61e7a7ba08fa0d1bb9a418e191f976ceec0933ed7fd56"
  }
 }

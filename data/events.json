@@ -6771,7 +6771,7 @@
    "updated": "2026-12-30T20:10:07Z"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "doc_hashes": {},
    "event_id": "cn_nbs_pmi",
    "fields": [
@@ -6791,7 +6791,7 @@
     }
    ],
    "impact": 2,
-   "last_attempt": "2026-12-31T01:57:45Z",
+   "last_attempt": "2026-12-31T02:17:24Z",
    "markets": null,
    "period": null,
    "region": "CN",

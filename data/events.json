@@ -6842,32 +6842,36 @@
    "updated": "2026-12-31T04:08:34Z"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "doc_hashes": {},
    "event_id": "us_claims",
    "fields": [
     {
-     "actual": null,
+     "actual": "188K",
      "forecast": "188K",
      "label": "Initial claims",
      "previous": "181K",
-     "previous_revised": null
+     "previous_revised": "182K"
     }
    ],
    "impact": 2,
-   "last_attempt": null,
+   "last_attempt": "2026-12-31T13:43:50Z",
    "markets": null,
-   "period": null,
+   "period": "Week ending December 26, 2026",
    "region": "US",
+   "source_kind": "official",
    "source_name": "U.S. Department of Labor",
-   "source_url": null,
+   "source_url": "https://www.dol.gov/ui/data.pdf",
    "start": "2026-12-31T13:30:00Z",
-   "status": "scheduled",
-   "summary": [],
+   "status": "confirmed",
+   "summary": [
+    "Initial claims for unemployment insurance rose to 188,000 during the week ending December 26, exceeding the forecasted 188K slightly due to rounding or matching expectations precisely depending on decimal view, and coming in higher than the previous week. The prior week's level was revised upward from 181,000 to 182,000. Meanwhile, the four-week moving average stood at 186,250, reflecting an increase of 1,750 from the previous week's unrevised average of 184,500.",
+    "On an unadjusted basis, actual initial claims under state programs reached 225,717 for the week ending December 26, representing an increase of 5,758 from the prior week's revised level of 219,959. Regionally, the largest increases in unadjusted initial claims for the week ending December 19 were observed in California with plus 3,010 and New Jersey with plus 2,238, while the largest decreases were led by New York with minus 4,102 and Georgia with minus 1,993."
+   ],
    "time_source": "feed",
    "title": "US Initial Jobless Claims",
    "uid": "us_claims-20261231",
-   "updated": "2026-12-28T23:29:29Z"
+   "updated": "2026-12-31T13:43:54Z"
   },
   {
    "attempts": 0,
@@ -14146,6 +14150,6 @@
   "holidays_checked": "2026-12-28T22:54:36Z",
   "odds_checked": "2026-12-31T07:56:03Z",
   "schedule_refreshed": "2026-12-28T22:54:53Z",
-  "site_hash": "2150a867a0ae4252ba41ed666c2b191d0e8afb58fafd00b3ac8cd43c24da6da6"
+  "site_hash": "ae31cca9e0ba9a0281bb336eaade34e4dd7834285c2f7bb724471190783a55f4"
  }
 }

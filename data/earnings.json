@@ -1591,7 +1591,8 @@
   "updated": "2026-12-17T08:20:21Z",
   "sector": "Finance",
   "industry": "Investment Bankers/Brokers/Service",
-  "history_checked": "2026-12-21"
+  "history_checked": "2026-12-21",
+  "forecast_checked": "2027-01-01"
  },
  "BLK-Sep2026": {
   "uid": "BLK-Sep2026",
@@ -4637,7 +4638,8 @@
   "updated": "2026-12-17T08:20:21Z",
   "sector": "Finance",
   "industry": "Investment Bankers/Brokers/Service",
-  "history_checked": "2026-12-21"
+  "history_checked": "2026-12-21",
+  "forecast_checked": "2027-01-01"
  },
  "GS-Sep2026": {
   "uid": "GS-Sep2026",
@@ -5520,7 +5522,8 @@
    }
   ],
   "sector": "Health Care",
-  "industry": "Biotechnology: Pharmaceutical Preparations"
+  "industry": "Biotechnology: Pharmaceutical Preparations",
+  "forecast_checked": "2027-01-01"
  },
  "JNJ-Sep2026": {
   "uid": "JNJ-Sep2026",
@@ -7084,7 +7087,8 @@
   "last_year_eps": "2.68",
   "updated": "2026-12-17T08:20:21Z",
   "sector": "Finance",
-  "industry": "Investment Bankers/Brokers/Service"
+  "industry": "Investment Bankers/Brokers/Service",
+  "forecast_checked": "2027-01-01"
  },
  "MS-Sep2026": {
   "uid": "MS-Sep2026",
@@ -7550,7 +7554,8 @@
   "last_year_eps": "0.56",
   "updated": "2026-12-17T08:20:21Z",
   "sector": "Consumer Discretionary",
-  "industry": "Consumer Electronics/Video Chains"
+  "industry": "Consumer Electronics/Video Chains",
+  "forecast_checked": "2027-01-01"
  },
  "NFLX-Sep2026": {
   "uid": "NFLX-Sep2026",
@@ -8047,8 +8052,8 @@
   "surprise": 7.69,
   "move_tried": true,
   "history_tries": 1,
-  "revenue_checked": "2026-12-31",
-  "revenue_tries": 16,
+  "revenue_checked": "2027-01-01",
+  "revenue_tries": 17,
   "move": 9.86
  },
  "ORLY-Sep2026": {
@@ -8536,7 +8541,8 @@
   "last_year_eps": "1.44",
   "updated": "2026-12-17T08:20:21Z",
   "sector": "Real Estate",
-  "industry": "Real Estate Investment Trusts"
+  "industry": "Real Estate Investment Trusts",
+  "forecast_checked": "2027-01-01"
  },
  "PLD-Sep2026": {
   "uid": "PLD-Sep2026",
@@ -9485,7 +9491,8 @@
    }
   ],
   "sector": "Finance",
-  "industry": "Investment Bankers/Brokers/Service"
+  "industry": "Investment Bankers/Brokers/Service",
+  "forecast_checked": "2027-01-01"
  },
  "SCHW-Sep2026": {
   "uid": "SCHW-Sep2026",
@@ -10093,7 +10100,8 @@
     "est": -0.26,
     "sur": 65.38
    }
-  ]
+  ],
+  "forecast_checked": "2027-01-01"
  },
  "SPCX-Sep2026": {
   "uid": "SPCX-Sep2026",
@@ -10798,7 +10806,8 @@
   "last_year_eps": "11.13",
   "updated": "2026-12-17T08:20:21Z",
   "sector": "Finance",
-  "industry": "Property-Casualty Insurers"
+  "industry": "Property-Casualty Insurers",
+  "forecast_checked": "2027-01-01"
  },
  "TRV-Sep2026": {
   "uid": "TRV-Sep2026",

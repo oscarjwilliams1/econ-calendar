@@ -7977,7 +7977,7 @@
    "odds": {
     "as_of": "2027-01-02",
     "cut": 2,
-    "hike": 74,
+    "hike": 72,
     "history": [
      {
       "cut": 3,
@@ -8060,11 +8060,11 @@
      {
       "cut": 2,
       "d": "2027-01-02",
-      "hike": 74,
-      "hold": 24
+      "hike": 72,
+      "hold": 26
      }
     ],
-    "hold": 24,
+    "hold": 26,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -8078,7 +8078,7 @@
    "time_source": "calendar",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20270204",
-   "updated": "2027-01-01T14:11:29Z"
+   "updated": "2027-01-01T20:11:31Z"
   },
   {
    "attempts": 0,
@@ -8346,7 +8346,7 @@
    "markets": null,
    "odds": {
     "as_of": "2027-01-02",
-    "cut": 7,
+    "cut": 4,
     "hike": 4,
     "history": [
      {
@@ -8428,13 +8428,13 @@
       "hold": 89
      },
      {
-      "cut": 7,
+      "cut": 4,
       "d": "2027-01-02",
       "hike": 4,
-      "hold": 89
+      "hold": 92
      }
     ],
-    "hold": 89,
+    "hold": 92,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionaustralia"
    },
@@ -8448,7 +8448,7 @@
    "time_source": "calendar",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20270209",
-   "updated": "2027-01-01T14:11:29Z"
+   "updated": "2027-01-01T20:11:30Z"
   },
   {
    "attempts": 0,
@@ -11086,7 +11086,7 @@
    "odds": {
     "as_of": "2027-01-02",
     "cut": 8,
-    "hike": 44,
+    "hike": 45,
     "history": [
      {
       "cut": 13,
@@ -11169,11 +11169,11 @@
      {
       "cut": 8,
       "d": "2027-01-02",
-      "hike": 44,
-      "hold": 48
+      "hike": 45,
+      "hold": 47
      }
     ],
-    "hold": 48,
+    "hold": 47,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -11187,7 +11187,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2027-01-01T14:11:29Z"
+   "updated": "2027-01-01T20:11:30Z"
   },
   {
    "attempts": 0,
@@ -14201,8 +14201,8 @@
   "failures": 0,
   "feed_checked": "2027-01-01T19:54:51Z",
   "holidays_checked": "2026-12-28T22:54:36Z",
-  "odds_checked": "2027-01-01T14:11:29Z",
+  "odds_checked": "2027-01-01T20:11:31Z",
   "schedule_refreshed": "2026-12-28T22:54:53Z",
-  "site_hash": "066075bfb717d28bf717d2d165bd7c9755253f3af461fe8f7071594849c5cb5c"
+  "site_hash": "ae358a4efdeadf231c85a0576d500c8d145cddc3072601f4663f2e3e4bee4b14"
  }
 }

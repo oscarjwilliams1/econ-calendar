@@ -7977,7 +7977,7 @@
    "odds": {
     "as_of": "2027-01-02",
     "cut": 2,
-    "hike": 73,
+    "hike": 74,
     "history": [
      {
       "cut": 3,
@@ -8060,11 +8060,11 @@
      {
       "cut": 2,
       "d": "2027-01-02",
-      "hike": 73,
-      "hold": 25
+      "hike": 74,
+      "hold": 24
      }
     ],
-    "hold": 25,
+    "hold": 24,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -8078,7 +8078,7 @@
    "time_source": "calendar",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20270204",
-   "updated": "2027-01-02T02:18:44Z"
+   "updated": "2027-01-02T08:22:05Z"
   },
   {
    "attempts": 0,
@@ -8346,8 +8346,8 @@
    "markets": null,
    "odds": {
     "as_of": "2027-01-02",
-    "cut": 4,
-    "hike": 4,
+    "cut": 5,
+    "hike": 3,
     "history": [
      {
       "cut": 4,
@@ -8428,9 +8428,9 @@
       "hold": 89
      },
      {
-      "cut": 4,
+      "cut": 5,
       "d": "2027-01-02",
-      "hike": 4,
+      "hike": 3,
       "hold": 92
      }
     ],
@@ -8448,7 +8448,7 @@
    "time_source": "calendar",
    "title": "AU RBA Interest Rate Decision",
    "uid": "au_rba-20270209",
-   "updated": "2027-01-01T20:11:30Z"
+   "updated": "2027-01-02T08:22:05Z"
   },
   {
    "attempts": 0,
@@ -14201,8 +14201,8 @@
   "failures": 0,
   "feed_checked": "2027-01-02T07:46:04Z",
   "holidays_checked": "2026-12-28T22:54:36Z",
-  "odds_checked": "2027-01-02T02:18:44Z",
+  "odds_checked": "2027-01-02T08:22:05Z",
   "schedule_refreshed": "2026-12-28T22:54:53Z",
-  "site_hash": "3e0fdc0448681f4a883f9532866ae7d799a935a08e62020a97d3f44fe0cc8caa"
+  "site_hash": "8bc5cbf725151df5ca904624609e782ad6662923527f75beddd58a7b884097fb"
  }
 }

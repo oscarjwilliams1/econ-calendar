@@ -7977,7 +7977,7 @@
    "odds": {
     "as_of": "2027-01-02",
     "cut": 2,
-    "hike": 72,
+    "hike": 73,
     "history": [
      {
       "cut": 3,
@@ -8060,11 +8060,11 @@
      {
       "cut": 2,
       "d": "2027-01-02",
-      "hike": 72,
-      "hold": 26
+      "hike": 73,
+      "hold": 25
      }
     ],
-    "hold": 26,
+    "hold": 25,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisionengland"
    },
@@ -8078,7 +8078,7 @@
    "time_source": "calendar",
    "title": "GB BoE Interest Rate Decision",
    "uid": "uk_boe-20270204",
-   "updated": "2027-01-01T20:11:31Z"
+   "updated": "2027-01-02T02:18:44Z"
   },
   {
    "attempts": 0,
@@ -8106,7 +8106,7 @@
    "odds": {
     "as_of": "2027-01-02",
     "cut": 2,
-    "hike": 7,
+    "hike": 9,
     "history": [
      {
       "cut": 2,
@@ -8189,11 +8189,11 @@
      {
       "cut": 2,
       "d": "2027-01-02",
-      "hike": 7,
-      "hold": 91
+      "hike": 9,
+      "hold": 89
      }
     ],
-    "hold": 91,
+    "hold": 89,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxcbdecisioneu"
    },
@@ -8207,7 +8207,7 @@
    "time_source": "calendar",
    "title": "EA ECB Interest Rate Decision",
    "uid": "ea_ecb-20270204",
-   "updated": "2027-01-01T14:11:29Z"
+   "updated": "2027-01-02T02:18:44Z"
   },
   {
    "attempts": 0,
@@ -9246,7 +9246,7 @@
    "odds": {
     "as_of": "2027-01-02",
     "cut": 3,
-    "hike": 72,
+    "hike": 73,
     "history": [
      {
       "cut": 6,
@@ -9329,11 +9329,11 @@
      {
       "cut": 3,
       "d": "2027-01-02",
-      "hike": 72,
-      "hold": 25
+      "hike": 73,
+      "hold": 24
      }
     ],
-    "hold": 25,
+    "hold": 24,
     "source": "Kalshi",
     "url": "https://kalshi.com/markets/kxfeddecision"
    },
@@ -9347,7 +9347,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270317",
-   "updated": "2027-01-01T14:11:29Z"
+   "updated": "2027-01-02T02:18:44Z"
   },
   {
    "attempts": 0,
@@ -11085,8 +11085,8 @@
    "markets": null,
    "odds": {
     "as_of": "2027-01-02",
-    "cut": 8,
-    "hike": 45,
+    "cut": 7,
+    "hike": 46,
     "history": [
      {
       "cut": 13,
@@ -11167,9 +11167,9 @@
       "hold": 46
      },
      {
-      "cut": 8,
+      "cut": 7,
       "d": "2027-01-02",
-      "hike": 45,
+      "hike": 46,
       "hold": 47
      }
     ],
@@ -11187,7 +11187,7 @@
    "time_source": "calendar",
    "title": "US Fed Interest Rate Decision",
    "uid": "us_fed_rate-20270609",
-   "updated": "2027-01-01T20:11:30Z"
+   "updated": "2027-01-02T02:18:44Z"
   },
   {
    "attempts": 0,
@@ -14201,8 +14201,8 @@
   "failures": 0,
   "feed_checked": "2027-01-02T01:53:11Z",
   "holidays_checked": "2026-12-28T22:54:36Z",
-  "odds_checked": "2027-01-01T20:11:31Z",
+  "odds_checked": "2027-01-02T02:18:44Z",
   "schedule_refreshed": "2026-12-28T22:54:53Z",
-  "site_hash": "ae358a4efdeadf231c85a0576d500c8d145cddc3072601f4663f2e3e4bee4b14"
+  "site_hash": "3e0fdc0448681f4a883f9532866ae7d799a935a08e62020a97d3f44fe0cc8caa"
  }
 }
